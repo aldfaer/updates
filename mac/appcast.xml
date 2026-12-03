@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:aldfaer="https://updates.aldfaer.net/xml-namespaces/aldfaer" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Aldfaer</title>
+        <link>https://updates.aldfaer.net/mac/</link>
+        <description>Updates van Aldfaer voor Mac</description>
+        <language>nl</language>
+        <item>
+            <title>Aldfaer 12.1 (release candidate)</title>
+            <link>https://updates.aldfaer.net/mac/</link>
+            <pubDate>Thu, 03 Dec 2026 14:01:07 +0100</pubDate>
+            <sparkle:channel>rc</sparkle:channel>
+            <sparkle:version>20261203.1328</sparkle:version>
+            <sparkle:shortVersionString>12.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Eerste versie met optionele updates (Release Candidate).
+
+- **Nieuw:** Aldfaer kan op verzoek controleren of er een nieuwere versie is. Je vindt dit onder Aldfaer › Zoeken naar updates… en in Instellingen › Updates. Automatisch zoeken staat standaard uit; er worden geen gegevens uit je stamboom verstuurd.
+- **Nieuw:** in Instellingen › Updates kies je of je alleen definitieve versies wilt, of ook Release Candidates.
+- **Gewijzigd:** het informatievenster toont de namen van het team in willekeurige volgorde, en de laatste regel van de gebruiksvoorwaarden verwijst naar www.aldfaer.net.
+- **Let op:** deze versie heeft een nieuw programma-id. Instellingen en recente bestanden van eerdere testversies worden niet overgenomen; je stambomen open je gewoon opnieuw.
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261203.1328/Aldfaer-12.1-20261203.1328.dmg" length="31362782" type="application/octet-stream" sparkle:edSignature="NBEzIJF7sVgNlybNFU5amWRfsL2B2EWrI1omzfjVya2d9MN874qD/5iKDIJo8upK933EADhIkNfckyrRP9zcBg=="></enclosure>
+            <aldfaer:sha256>b862415a4c3276884db20147c1869603110f1778af0eff0414eeb206dae2f7bd</aldfaer:sha256>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: bh7sQ0YJCmWzUqfY6GEhMS/Pgs5zu96o1UsYsjRt4UsjoYqgLqMbKKxRKOtMzbkz7gvj4WPWvH21zH5dUZuNAQ==
+length: 2405
+-->

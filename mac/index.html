@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aldfaer voor Mac: downloaden</title>
+<link rel="alternate" type="application/rss+xml" title="Aldfaer updates" href="https://updates.aldfaer.net/mac/appcast.xml">
+<style>
+:root { --bg:#fbfaf7; --fg:#1d1d1f; --muted:#5f6368; --line:#e3e0d8; --accent:#7a4b1e; --card:#ffffff; }
+@media (prefers-color-scheme: dark) { :root { --bg:#1c1b19; --fg:#ecebe8; --muted:#a6a39c; --line:#3a3833; --accent:#e0a96d; --card:#262522; } }
+body { background:var(--bg); color:var(--fg); font:16px/1.5 -apple-system, "Segoe UI", sans-serif; margin:0; }
+main { max-width:46rem; margin:0 auto; padding:1.5rem 1rem 3rem; }
+h1 { font-size:1.7rem; margin:.2rem 0 .3rem; }
+.lead { color:var(--muted); margin-top:0; }
+.release { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:1rem 1.2rem; margin:1.2rem 0; }
+.release.rc { border-style:dashed; }
+.button { display:inline-block; background:var(--accent); color:var(--bg); padding:.55rem 1rem; border-radius:8px; text-decoration:none; font-weight:600; overflow-wrap:anywhere; }
+dl { display:grid; gap:.2rem; margin:.8rem 0; }
+dl div { display:flex; gap:.6rem; flex-wrap:wrap; }
+dt { color:var(--muted); min-width:6rem; }
+dd { margin:0; }
+code { font-family:ui-monospace, Menlo, monospace; font-size:.9em; }
+code.sha { overflow-wrap:anywhere; }
+pre { background:var(--bg); border:1px solid var(--line); padding:.6rem; border-radius:6px; overflow-x:auto; }
+table { border-collapse:collapse; width:100%; font-size:.95em; }
+td, th { border-bottom:1px solid var(--line); padding:.3rem .4rem; text-align:left; }
+a { color:var(--accent); }
+summary { cursor:pointer; font-weight:600; }
+footer { color:var(--muted); font-size:.9em; margin-top:2rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Aldfaer voor Mac</h1>
+<p class="lead">Genealogieprogramma Aldfaer voor macOS. Download de schijfkopie (DMG), open hem en sleep Aldfaer naar Programma's.</p>
+<section class="release"><h2>Nieuwste versie</h2><p>Er is nog geen definitieve versie.</p></section>
+<section class="release rc">
+  <h2>Release candidate (testversie)</h2>
+  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261203.1328/Aldfaer-12.1-20261203.1328.dmg">Download Aldfaer-12.1-20261203.1328.dmg</a></p>
+  <dl><div><dt>Versie</dt><dd>12.1 (build 20261203.1328)</dd></div>
+<div><dt>Datum</dt><dd>3 december 2026</dd></div>
+<div><dt>Vereist</dt><dd>macOS 14.0 of nieuwer</dd></div>
+<div><dt>Grootte</dt><dd>31.4 MB</dd></div>
+<div><dt>SHA-256</dt><dd><code class="sha">b862415a4c3276884db20147c1869603110f1778af0eff0414eeb206dae2f7bd</code></dd></div></dl>
+  <details open><summary>Wat is er nieuw</summary>
+<p>Eerste versie met optionele updates (Release Candidate).</p>
+<ul>
+<li><strong>Nieuw:</strong> Aldfaer kan op verzoek controleren of er een nieuwere versie is. Je vindt dit onder Aldfaer › Zoeken naar updates… en in Instellingen › Updates. Automatisch zoeken staat standaard uit; er worden geen gegevens uit je stamboom verstuurd.</li>
+<li><strong>Nieuw:</strong> in Instellingen › Updates kies je of je alleen definitieve versies wilt, of ook Release Candidates.</li>
+<li><strong>Gewijzigd:</strong> het informatievenster toont de namen van het team in willekeurige volgorde, en de laatste regel van de gebruiksvoorwaarden verwijst naar www.aldfaer.net.</li>
+<li><strong>Let op:</strong> deze versie heeft een nieuw programma-id. Instellingen en recente bestanden van eerdere testversies worden niet overgenomen; je stambomen open je gewoon opnieuw.</li>
+</ul>
+  </details>
+</section>
+<section>
+<h2>Download controleren</h2>
+<p>Elke DMG is ondertekend met een Developer ID en door Apple genotariseerd. Controle in Terminal:</p>
+<pre>shasum -a 256 ~/Downloads/Aldfaer-12.1-20261203.1328.dmg
+spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-12.1-20261203.1328.dmg</pre>
+<p>Het eerste getal moet gelijk zijn aan de SHA-256 hierboven; de tweede opdracht moet <code>accepted</code> en <code>source=Notarized Developer ID</code> melden.</p>
+<p>Updates die de app zelf ophaalt, worden bovendien gecontroleerd met een eigen digitale handtekening (EdDSA) voordat ze worden geïnstalleerd.</p>
+</section>
+
+<footer><p>Updatefeed voor de app: <a href="https://updates.aldfaer.net/mac/appcast.xml">https://updates.aldfaer.net/mac/appcast.xml</a>. Release candidates zijn testversies vóór een definitieve versie; je krijgt ze in de app alleen als je dat in de instellingen aanzet.</p></footer>
+</main>
+</body>
+</html>
