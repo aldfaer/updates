@@ -9,6 +9,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>Aldfaer 12.1 (release candidate)</title>
             <link>https://updates.aldfaer.net/mac/</link>
+            <pubDate>Fri, 04 Dec 2026 07:03:13 +0100</pubDate>
+            <sparkle:channel>rc</sparkle:channel>
+            <sparkle:version>20261203.2347</sparkle:version>
+            <sparkle:shortVersionString>12.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Tweede Release Candidate: vooral reparaties die voorkomen dat je wijzigingen kwijtraakt.
+
+- **Opgelost:** wijzigingen en getypte tekst gaan niet meer verloren in een reeks zeldzame situaties: als de Mac net wakker wordt, als een andere computer of Aldfaer voor Windows de stamboom intussen opent of bewaart, bij een stroomstoring vlak na het bewaren, en bij het terugzetten van een eerdere versie. In zulke gevallen krijg je nu een melding en bewaar je je werk als kopie.
+- **Opgelost:** ⌘Z direct na het verlaten van een veld maakt die wijziging ongedaan, en niet meer een eerdere.
+- **Opgelost:** een stamboom met een heel lange bestandsnaam kan weer bewaard worden.
+- **Gewijzigd:** een ongeldige invoer (bijvoorbeeld "abc" in een datum) verdwijnt niet meer als je naar een andere persoon of tab gaat: het veld blijft rood tot je de invoer verbetert of met Esc terugzet.
+- **Gewijzigd:** bij Verplaats en Overschrijven van materiaal gaan de originelen pas naar de Prullenmand als je de stamboom bewaart; met ⌘Z of Niet bewaren blijven ze staan.
+- **Nieuw:** bij automatisch bewaren komt er hoogstens één reservekopie per 10 minuten bij (in te stellen in Instellingen › Bewerken), zodat oudere versies niet te snel verdwijnen.
+- **Nieuw:** in het informatievenster zet een klik op de regel "Aldfaer-versie" het versie- en buildnummer op het klembord (#137). Boven links wordt de muisaanwijzer een handje, en de laatste regel van de korte voorwaarden opent de volledige gebruiksvoorwaarden in de app (#115).
+- **Gewijzigd:** de Friese teksten zijn nagekeken door een moedertaalspreker en op veel plaatsen verbeterd.
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261203.2347/Aldfaer-12.1-20261203.2347.dmg" length="31565105" type="application/octet-stream" sparkle:edSignature="vhH0xLZWoq09nUDx12ax+fPId+aGJmQcp/aaV6HkP6RVV0ArOORr7WV89yld8hyN8YRXuD97c9yfI1xDSkejAQ=="></enclosure>
+            <aldfaer:sha256>d0732d5e7c926be4f1047b316a519030ec9d3ec5d85c5063b8a8aeb4321569a4</aldfaer:sha256>
+        </item>
+        <item>
+            <title>Aldfaer 12.1 (release candidate)</title>
+            <link>https://updates.aldfaer.net/mac/</link>
             <pubDate>Thu, 03 Dec 2026 14:01:07 +0100</pubDate>
             <sparkle:channel>rc</sparkle:channel>
             <sparkle:version>20261203.1328</sparkle:version>
@@ -26,6 +48,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: bh7sQ0YJCmWzUqfY6GEhMS/Pgs5zu96o1UsYsjRt4UsjoYqgLqMbKKxRKOtMzbkz7gvj4WPWvH21zH5dUZuNAQ==
-length: 2405
+edSignature: OHIRzllCp69joj1igLy8VcUNPZZcQsr59vQy5bu/F/rH8RthysmXY79YR9WoWoMELCSkd//oTntjoG7DIvaQAw==
+length: 4998
 -->
