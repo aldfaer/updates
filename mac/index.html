@@ -36,35 +36,36 @@ footer { color:var(--muted); font-size:.9em; margin-top:2rem; }
 <section class="release"><h2>Nieuwste versie</h2><p>Er is nog geen definitieve versie.</p></section>
 <section class="release rc">
   <h2>Release candidate (testversie)</h2>
-  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261203.2347/Aldfaer-12.1-20261203.2347.dmg">Download Aldfaer-12.1-20261203.2347.dmg</a></p>
-  <dl><div><dt>Versie</dt><dd>12.1 (build 20261203.2347)</dd></div>
-<div><dt>Datum</dt><dd>4 december 2026</dd></div>
+  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261204.2037/Aldfaer-12.1-20261204.2037.dmg">Download Aldfaer-12.1-20261204.2037.dmg</a></p>
+  <dl><div><dt>Versie</dt><dd>12.1 (build 20261204.2037)</dd></div>
+<div><dt>Datum</dt><dd>5 december 2026</dd></div>
 <div><dt>Vereist</dt><dd>macOS 14.0 of nieuwer</dd></div>
-<div><dt>Grootte</dt><dd>31.6 MB</dd></div>
-<div><dt>SHA-256</dt><dd><code class="sha">d0732d5e7c926be4f1047b316a519030ec9d3ec5d85c5063b8a8aeb4321569a4</code></dd></div></dl>
+<div><dt>Grootte</dt><dd>31.5 MB</dd></div>
+<div><dt>SHA-256</dt><dd><code class="sha">e836d40b07261c206667af866cba10ae8994dbb8de9bd3fbb6e637502f1439a9</code></dd></div></dl>
   <details open><summary>Wat is er nieuw</summary>
-<p>Tweede Release Candidate: vooral reparaties die voorkomen dat je wijzigingen kwijtraakt.</p>
+<p>Derde Release Candidate: snelzoeken in Materiaal, nieuwe instellingen voor aanspreekvorm en gebruikersgegevens, en een stamboom in iCloud Drive werkt weer vlot.</p>
 <ul>
-<li><strong>Opgelost:</strong> wijzigingen en getypte tekst gaan niet meer verloren in een reeks zeldzame situaties: als de Mac net wakker wordt, als een andere computer of Aldfaer voor Windows de stamboom intussen opent of bewaart, bij een stroomstoring vlak na het bewaren, en bij het terugzetten van een eerdere versie. In zulke gevallen krijg je nu een melding en bewaar je je werk als kopie.</li>
-<li><strong>Opgelost:</strong> ⌘Z direct na het verlaten van een veld maakt die wijziging ongedaan, en niet meer een eerdere.</li>
-<li><strong>Opgelost:</strong> een stamboom met een heel lange bestandsnaam kan weer bewaard worden.</li>
-<li><strong>Gewijzigd:</strong> een ongeldige invoer (bijvoorbeeld "abc" in een datum) verdwijnt niet meer als je naar een andere persoon of tab gaat: het veld blijft rood tot je de invoer verbetert of met Esc terugzet.</li>
-<li><strong>Gewijzigd:</strong> bij Verplaats en Overschrijven van materiaal gaan de originelen pas naar de Prullenmand als je de stamboom bewaart; met ⌘Z of Niet bewaren blijven ze staan.</li>
-<li><strong>Nieuw:</strong> bij automatisch bewaren komt er hoogstens één reservekopie per 10 minuten bij (in te stellen in Instellingen › Bewerken), zodat oudere versies niet te snel verdwijnen.</li>
-<li><strong>Nieuw:</strong> in het informatievenster zet een klik op de regel "Aldfaer-versie" het versie- en buildnummer op het klembord (#137). Boven links wordt de muisaanwijzer een handje, en de laatste regel van de korte voorwaarden opent de volledige gebruiksvoorwaarden in de app (#115).</li>
-<li><strong>Gewijzigd:</strong> de Friese teksten zijn nagekeken door een moedertaalspreker en op veel plaatsen verbeterd.</li>
+<li><strong>Nieuw:</strong> het venster Materiaal heeft snelzoeken zoals in Windows: klik op een kolomkop om de lijst op die kolom te sorteren (standaard Naam) en typ in het veld boven de lijst; de lijst springt naar het eerste bestand dat past, er verdwijnt niets uit de lijst. In de kolom Omschrijving vult de tekst zich aan. Dit vervangt het filterveld "Zoek op naam of omschrijving".</li>
+<li><strong>Opgelost:</strong> een stamboom in iCloud Drive openen en bewaren kon blijven hangen (gezien in de TestFlight-versie), omdat Aldfaer wachtte op een toestemming van macOS. Nu is zo'n stamboom na hoogstens 8 seconden bewerkbaar en is bewaren weer binnen een fractie van een seconde klaar.</li>
+<li><strong>Nieuw:</strong> kan Aldfaer niet nagaan of de stamboom ook in Aldfaer voor Windows openstaat (bijvoorbeeld op een netwerkschijf zonder rechten), dan staat er één keer een rustige melding boven de stamboom; bewaren blijft gewoon mogelijk.</li>
+<li><strong>Nieuw:</strong> Instellingen › Algemeen › Aanspreekvorm: kies of Aldfaer je aanspreekt met je (standaard) of met u. Dit geldt voor de Nederlandse teksten, nadat je Aldfaer opnieuw hebt gestart; de handleiding en de gebruiksvoorwaarden blijven bij je.</li>
+<li><strong>Nieuw:</strong> Instellingen › Gebruiker, zoals in Aldfaer voor Windows: je eigen naam, adres en contactgegevens. Ze komen als inzender in de GEDCOM-export, onder de overzichten van Aldfaer en in rapporten die erom vragen, en staan alleen in de instellingen op deze Mac, niet in de stamboom. Importeer instellingen gebruiker in het venster GEDCOM-Import werkt nu ook.</li>
+<li><strong>Gewijzigd:</strong> de uitleg bij "Toon verwantschapsgraad indien omschrijving ontbreekt" (Instellingen › Weergave › Verwanten) noemt nu ook het Leeftijdoverzicht; de instelling gold daar al.</li>
+<li><strong>Opgelost:</strong> het stoppen van een rapport kon in zeldzame gevallen misgaan (#142).</li>
+<li><strong>Opgelost:</strong> bij ondertrouw en kerkelijk huwelijk valt materiaal terug naar de relatie als de relatievorm Geen is, en bij een GEDCOM-import van andere software komt een NOTE onder een geboorte- of overlijdensaangifte niet meer als gewone notitieregel in de notitie, zoals in Windows (#139).</li>
 </ul>
   </details>
 </section>
 <section>
 <h2>Download controleren</h2>
 <p>Elke DMG is ondertekend met een Developer ID en door Apple genotariseerd. Controle in Terminal:</p>
-<pre>shasum -a 256 ~/Downloads/Aldfaer-12.1-20261203.2347.dmg
-spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-12.1-20261203.2347.dmg</pre>
+<pre>shasum -a 256 ~/Downloads/Aldfaer-12.1-20261204.2037.dmg
+spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-12.1-20261204.2037.dmg</pre>
 <p>Het eerste getal moet gelijk zijn aan de SHA-256 hierboven; de tweede opdracht moet <code>accepted</code> en <code>source=Notarized Developer ID</code> melden.</p>
 <p>Updates die de app zelf ophaalt, worden bovendien gecontroleerd met een eigen digitale handtekening (EdDSA) voordat ze worden geïnstalleerd.</p>
 </section>
 <section><h2>Eerdere versies</h2><table><thead><tr><th>Versie</th><th>Build</th><th>Datum</th><th></th></tr></thead><tbody>
+<tr><td>12.1 (RC)</td><td>20261203.2347</td><td>4 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261203.2347/Aldfaer-12.1-20261203.2347.dmg">DMG</a></td></tr>
 <tr><td>12.1 (RC)</td><td>20261203.1328</td><td>3 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261203.1328/Aldfaer-12.1-20261203.1328.dmg">DMG</a></td></tr>
 </tbody></table></section>
 <footer><p>Updatefeed voor de app: <a href="https://updates.aldfaer.net/mac/appcast.xml">https://updates.aldfaer.net/mac/appcast.xml</a>. Release candidates zijn testversies vóór een definitieve versie; je krijgt ze in de app alleen als je dat in de instellingen aanzet.</p></footer>
