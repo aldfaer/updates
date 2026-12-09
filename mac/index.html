@@ -56,6 +56,26 @@ footer { color:var(--muted); font-size:.9em; margin-top:2rem; }
 </ul>
   </details>
 </section>
+<section class="release rc beta">
+  <h2>Beta (testversie)</h2>
+  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261209.1447/Aldfaer-M26.12.09-Beta-20261209.1447.dmg">Download Aldfaer-M26.12.09-Beta-20261209.1447.dmg</a></p>
+  <dl><div><dt>Versie</dt><dd>M26.12.09 Beta (build 20261209.1447)</dd></div>
+<div><dt>Datum</dt><dd>9 december 2026</dd></div>
+<div><dt>Vereist</dt><dd>macOS 14.0 of nieuwer</dd></div>
+<div><dt>Grootte</dt><dd>31.8 MB</dd></div>
+<div><dt>SHA-256</dt><dd><code class="sha">e48ff7128b2b466930637fb61a63a713a6af6ade0bb2c8f705b6bcc9ac1477d2</code></dd></div></dl>
+  <details open><summary>Wat is er nieuw</summary>
+<h3>Aldfaer M26.12.09 Beta</h3>
+<p>De eerste bèta met de nieuwe versienaam: de datum van de build met de fase erachter. Deze versie staat in het nieuwe bètaspoor van de updates.</p>
+<p><strong>Let op, dit is een bèta:</strong> elke stamboom die je met deze versie bewaart, is gemarkeerd als testbestand. De gewone versie van Aldfaer voor Windows vraagt bij het openen van zo'n bestand of het toch geopend mag worden ("gemarkeerd als testbestand, mogelijk gegevensverlies"). Werk bij voorkeur in een kopie van je stamboom.</p>
+<ul>
+<li><strong>Nieuw:</strong> een versienaam met de datum van de build en de fase (#199). Help › Informatie toont bij "Aldfaer-versie" nu <code>M26.12.09 Beta</code> (M = Mac, dan jaar, maand en dag van de build, dan de fase) met het buildnummer erachter; een klik op die regel kopieert <code>M26.12.09 Beta (20261209.1447)</code>. Dezelfde naam staat onder de overzichten, in de gebruiksvoorwaarden en in het slotbestand. Dit vervangt het nummer 12.1 van de eerdere testversies.</li>
+<li><strong>Nieuw:</strong> bèta- en RC-versies gedragen zich zoals in Aldfaer voor Windows (#199, #224). Een bèta markeert elke stamboom die ze bewaart als testbestand (ook een nieuwe stamboom en een GEDCOM-import), en vraagt bij het openen van een stamboom die niet als testbestand gemarkeerd is eerst of je hem toch wilt openen (Ja / Nee), met de teksten van Windows.</li>
+<li><strong>Nieuw:</strong> een bètaspoor in de updates (#10). In Instellingen › Updates kies je bij <strong>Welke versies</strong> nu ook <strong>Ook Beta-versies en Release Candidates</strong>; dan biedt Aldfaer ook bèta's aan, en daarnaast Release Candidates en definitieve versies als die nieuwer zijn. <strong>Ook Release Candidates</strong> krijgt geen bèta's en <strong>Alleen definitieve versies</strong> (standaard) alleen definitieve versies. Wie eerder <strong>Ook Release Candidates</strong> koos, houdt die keuze en ziet deze bèta dus niet: kies <strong>Ook Beta-versies en Release Candidates</strong> en daarna Aldfaer › Zoeken naar updates… om hem te krijgen. De Engelse, Friese en Limburgse teksten van deze instelling zijn nog niet door een moedertaalspreker nagekeken (#12).</li>
+<li><strong>Voor de ontwikkeling:</strong> de bouw- en publicatiescripts volgen de nieuwe versienamen en het architectuurdocument is bijgewerkt. Voor de gebruiker verandert daar niets aan.</li>
+</ul>
+  </details>
+</section>
 <section>
 <h2>Download controleren</h2>
 <p>Elke DMG is ondertekend met een Developer ID en door Apple genotariseerd. Controle in Terminal:</p>
@@ -68,7 +88,7 @@ spctl --assess --type open --context context:primary-signature -v ~/Downloads/Al
 <tr><td>12.1 (RC)</td><td>20261203.2347</td><td>4 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261203.2347/Aldfaer-12.1-20261203.2347.dmg">DMG</a></td></tr>
 <tr><td>12.1 (RC)</td><td>20261203.1328</td><td>3 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261203.1328/Aldfaer-12.1-20261203.1328.dmg">DMG</a></td></tr>
 </tbody></table></section>
-<footer><p>Updatefeed voor de app: <a href="https://updates.aldfaer.net/mac/appcast.xml">https://updates.aldfaer.net/mac/appcast.xml</a>. Release candidates zijn testversies vóór een definitieve versie; je krijgt ze in de app alleen als je dat in de instellingen aanzet.</p></footer>
+<footer><p>Updatefeed voor de app: <a href="https://updates.aldfaer.net/mac/appcast.xml">https://updates.aldfaer.net/mac/appcast.xml</a>. Release candidates zijn testversies vóór een definitieve versie; je krijgt ze in de app alleen als je dat in de instellingen aanzet. Beta-versies zijn vroegere testversies met de nieuwste wijzigingen; ook die krijg je alleen als je dat aanzet.</p></footer>
 </main>
 </body>
 </html>

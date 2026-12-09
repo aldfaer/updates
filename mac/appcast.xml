@@ -7,6 +7,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer voor Mac</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer M26.12.09 Beta</title>
+            <link>https://updates.aldfaer.net/mac/</link>
+            <pubDate>Wed, 09 Dec 2026 15:34:23 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261209.1447</sparkle:version>
+            <sparkle:shortVersionString>M26.12.09 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.09 Beta
+
+De eerste bèta met de nieuwe versienaam: de datum van de build met de fase erachter. Deze versie staat in het nieuwe bètaspoor van de updates.
+
+**Let op, dit is een bèta:** elke stamboom die je met deze versie bewaart, is gemarkeerd als testbestand. De gewone versie van Aldfaer voor Windows vraagt bij het openen van zo'n bestand of het toch geopend mag worden ("gemarkeerd als testbestand, mogelijk gegevensverlies"). Werk bij voorkeur in een kopie van je stamboom.
+
+- **Nieuw:** een versienaam met de datum van de build en de fase (#199). Help › Informatie toont bij "Aldfaer-versie" nu `M26.12.09 Beta` (M = Mac, dan jaar, maand en dag van de build, dan de fase) met het buildnummer erachter; een klik op die regel kopieert `M26.12.09 Beta (20261209.1447)`. Dezelfde naam staat onder de overzichten, in de gebruiksvoorwaarden en in het slotbestand. Dit vervangt het nummer 12.1 van de eerdere testversies.
+- **Nieuw:** bèta- en RC-versies gedragen zich zoals in Aldfaer voor Windows (#199, #224). Een bèta markeert elke stamboom die ze bewaart als testbestand (ook een nieuwe stamboom en een GEDCOM-import), en vraagt bij het openen van een stamboom die niet als testbestand gemarkeerd is eerst of je hem toch wilt openen (Ja / Nee), met de teksten van Windows.
+- **Nieuw:** een bètaspoor in de updates (#10). In Instellingen › Updates kies je bij **Welke versies** nu ook **Ook Beta-versies en Release Candidates**; dan biedt Aldfaer ook bèta's aan, en daarnaast Release Candidates en definitieve versies als die nieuwer zijn. **Ook Release Candidates** krijgt geen bèta's en **Alleen definitieve versies** (standaard) alleen definitieve versies. Wie eerder **Ook Release Candidates** koos, houdt die keuze en ziet deze bèta dus niet: kies **Ook Beta-versies en Release Candidates** en daarna Aldfaer › Zoeken naar updates… om hem te krijgen. De Engelse, Friese en Limburgse teksten van deze instelling zijn nog niet door een moedertaalspreker nagekeken (#12).
+- **Voor de ontwikkeling:** de bouw- en publicatiescripts volgen de nieuwe versienamen en het architectuurdocument is bijgewerkt. Voor de gebruiker verandert daar niets aan.
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261209.1447/Aldfaer-M26.12.09-Beta-20261209.1447.dmg" length="31763707" type="application/octet-stream" sparkle:edSignature="WJlx2zJ8CxF+uJKzYSJpSSRFbBNtpj1vlhCemP++MCOUe94r8msyRcAlBYBhzRUiuvut+nU4/zLUkwuf3Q4RCQ=="></enclosure>
+            <aldfaer:sha256>e48ff7128b2b466930637fb61a63a713a6af6ade0bb2c8f705b6bcc9ac1477d2</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer 12.1 (release candidate)</title>
             <link>https://updates.aldfaer.net/mac/</link>
             <pubDate>Sat, 05 Dec 2026 08:38:54 +0100</pubDate>
@@ -70,6 +92,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ArZFTg2FtLPJQilZKjb929el1ZxEjGj77wHG6uXVOC2xO361c5Y81lJ1hWE72nLKXtp22im68MTmDsetxNauDw==
-length: 8213
+edSignature: CVOXFLd6clReuqmfiTEBduxDgEe8J5S39u4CYa9Cn+K9nt4uLmI1tq9CUKfRSVbYqQahodviagW8hklvMWfIAQ==
+length: 11376
 -->
