@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aldfaer Beta voor Mac: downloaden</title>
+<link rel="alternate" type="application/rss+xml" title="Aldfaer updates" href="https://updates.aldfaer.net/mac/beta/appcast.xml">
+<style>
+:root { --bg:#fbfaf7; --fg:#1d1d1f; --muted:#5f6368; --line:#e3e0d8; --accent:#7a4b1e; --card:#ffffff; }
+@media (prefers-color-scheme: dark) { :root { --bg:#1c1b19; --fg:#ecebe8; --muted:#a6a39c; --line:#3a3833; --accent:#e0a96d; --card:#262522; } }
+body { background:var(--bg); color:var(--fg); font:16px/1.5 -apple-system, "Segoe UI", sans-serif; margin:0; }
+main { max-width:46rem; margin:0 auto; padding:1.5rem 1rem 3rem; }
+h1 { font-size:1.7rem; margin:.2rem 0 .3rem; }
+.lead { color:var(--muted); margin-top:0; }
+.release { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:1rem 1.2rem; margin:1.2rem 0; }
+.release.rc { border-style:dashed; }
+.button { display:inline-block; background:var(--accent); color:var(--bg); padding:.55rem 1rem; border-radius:8px; text-decoration:none; font-weight:600; overflow-wrap:anywhere; }
+dl { display:grid; gap:.2rem; margin:.8rem 0; }
+dl div { display:flex; gap:.6rem; flex-wrap:wrap; }
+dt { color:var(--muted); min-width:6rem; }
+dd { margin:0; }
+code { font-family:ui-monospace, Menlo, monospace; font-size:.9em; }
+code.sha { overflow-wrap:anywhere; }
+pre { background:var(--bg); border:1px solid var(--line); padding:.6rem; border-radius:6px; overflow-x:auto; }
+table { border-collapse:collapse; width:100%; font-size:.95em; }
+td, th { border-bottom:1px solid var(--line); padding:.3rem .4rem; text-align:left; }
+a { color:var(--accent); }
+summary { cursor:pointer; font-weight:600; }
+footer { color:var(--muted); font-size:.9em; margin-top:2rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Aldfaer Beta voor Mac</h1>
+<p class="lead">Aldfaer Beta is de vroege testversie van Aldfaer voor macOS, met de nieuwste wijzigingen. Het is een aparte app naast Aldfaer, met eigen instellingen. Download de schijfkopie (DMG), open hem en sleep Aldfaer Beta naar Programma's.</p>
+<section class="release"><h2>Nieuwste versie</h2><p>Er is nog geen definitieve versie.</p></section>
+<section class="release rc beta">
+  <h2>Beta (testversie)</h2>
+  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261212.1951/Aldfaer-M26.12.12-Beta-20261212.1951.dmg">Download Aldfaer-M26.12.12-Beta-20261212.1951.dmg</a></p>
+  <dl><div><dt>Versie</dt><dd>M26.12.12 Beta (build 20261212.1951)</dd></div>
+<div><dt>Datum</dt><dd>12 december 2026</dd></div>
+<div><dt>Vereist</dt><dd>macOS 14.0 of nieuwer</dd></div>
+<div><dt>Grootte</dt><dd>38.6 MB</dd></div>
+<div><dt>SHA-256</dt><dd><code class="sha">a9ce8fc5cf1e54791530a1ed0ed5d27f6ed13132e53350b357063a493ae76a71</code></dd></div></dl>
+  <details open><summary>Wat is er nieuw</summary>
+<h3>Aldfaer M26.12.12 Beta</h3>
+<h5>Nieuw</h5>
+<ul>
+<li><strong>Drie aparte apps</strong>, zoals in Windows: <strong>Aldfaer Beta</strong>, <strong>Aldfaer RC</strong> en <strong>Aldfaer</strong>, naast elkaar te installeren, elk met een eigen naam, icoon, instellingen, standaardmap (Aldfaer beta, Aldfaer RC, Aldfaer) en updatefeed (#297).</li>
+<li><strong>Eigen icoon voor de Beta en de RC</strong>: het Aldfaer-icoon met een zachtgele achtergrond en een bruine balk BETA, of een zachtblauwe achtergrond en een marineblauwe balk RC; de definitieve versie houdt het huidige icoon (#297).</li>
+<li><strong>BETA of RC in de titelbalk</strong>: een klein gekleurd label rechts in de titelbalk van het hoofdvenster en onder het logo in Help › Informatie, in de kleuren van het icoon (ook in donkere modus goed leesbaar); de definitieve versie toont niets (#297).</li>
+<li><strong>Icoonstijl</strong> in Aldfaer Beta en Aldfaer RC: kies welk icoon het Dock en de appkiezer tonen (gekleurd met donkere balk, grijs met gekleurde balk, alleen gekleurd, of zoals de definitieve versie), in Instellingen › Updates (DMG) of Instellingen › Algemeen (TestFlight) (#297).</li>
+<li><strong>Wat is nieuw</strong> na een update in de DMG-versie: bij de eerste start van een nieuwe versie toont Aldfaer één keer een venster met wat er in die versie nieuw is.</li>
+<li><strong>Berichten van Aldfaer</strong>, zoals de calamiteitenmelding van Aldfaer voor Windows (#301).</li>
+<li>Knop <strong>Nieuwe stamboom…</strong> in het startvenster, naast Open stamboom… (#309).</li>
+<li>In Help › Versiebeheer invoegtoepassingen kun je een invoegtoepassing <strong>verwijderen</strong> (knop − onder de lijst of rechtsklik; de map gaat na een vraag naar de prullenmand) en, als er een nieuwere versie is, <strong>bijwerken</strong> via de rechtsklik (#314).</li>
+<li><strong>Grijze hints</strong> in de lege naamvelden van het basisblok (Achternaam, Tussenvoegsel, Voornamen, Roepnaam), zoals in Persoon toevoegen (#318).</li>
+<li>Aldfaer houdt per stamboom een logboek bij, zoals Windows, maar zonder persoonsgegevens: openen, sluiten, bewaren (met de duur), veiligheidskopieën, onderhoud, controles, rapporten, GEDCOM, de privacyvraag en fouten, met alleen aantallen, tijden en soorten (#257).</li>
+</ul>
+<h5>Gewijzigd</h5>
+<ul>
+<li><strong>Updates per app</strong> (DMG): Aldfaer Beta krijgt alleen Beta-versies en Aldfaer RC alleen RC's, elk uit een eigen updatefeed; is er een nieuwere RC of definitieve versie, dan meldt Aldfaer dat met een link naar die app, zonder iets te installeren (#297).</li>
+<li>De gebruiksvoorwaarden (concept) spreken zichzelf niet meer tegen over de meegeleverde sjablonen.</li>
+<li><strong>Persoon › Nieuw…</strong> opent nu hetzelfde venster als koppelen, zoals in Windows: onderaan de personenlijst (wat je typt selecteert de eerste persoon die past, zo zie je een mogelijke dubbele persoon), met <strong>Levenloos</strong>, <strong>Wis invoer</strong> en <strong>Volgende toevoegen</strong>; kiezen uit de lijst kan hier niet (#317).</li>
+<li>Het venster voor koppelen en Persoon › Nieuw… is <strong>groter en kleiner te maken</strong> en opent weer in de laatst gebruikte grootte (#316).</li>
+<li>De melding na Archief › Nieuw… zegt nu dat je de eerste persoon toevoegt via Persoon › Nieuw… (#310).</li>
+</ul>
+<p>En 13 andere wijzigingen; zie Builds.md.</p>
+  </details>
+</section>
+<section>
+<h2>Download controleren</h2>
+<p>Elke DMG is ondertekend met een Developer ID en door Apple genotariseerd. Controle in Terminal:</p>
+<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.12-Beta-20261212.1951.dmg
+spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.12-Beta-20261212.1951.dmg</pre>
+<p>Het eerste getal moet gelijk zijn aan de SHA-256 hierboven; de tweede opdracht moet <code>accepted</code> en <code>source=Notarized Developer ID</code> melden.</p>
+<p>Updates die de app zelf ophaalt, worden bovendien gecontroleerd met een eigen digitale handtekening (EdDSA) voordat ze worden geïnstalleerd.</p>
+</section>
+
+<footer><p>Updatefeed voor de app: <a href="https://updates.aldfaer.net/mac/beta/appcast.xml">https://updates.aldfaer.net/mac/beta/appcast.xml</a>. Aldfaer Beta krijgt via deze feed alleen zijn eigen nieuwe versies; een nieuwere versie van een andere app meldt hij met een link naar de pagina van die app.</p></footer>
+</main>
+</body>
+</html>

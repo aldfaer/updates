@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:aldfaer="https://updates.aldfaer.net/xml-namespaces/aldfaer" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Aldfaer Beta</title>
+        <link>https://updates.aldfaer.net/mac/beta/</link>
+        <description>Updates van Aldfaer Beta voor Mac</description>
+        <language>nl</language>
+        <item>
+            <title>Aldfaer M26.12.12 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Sat, 12 Dec 2026 20:06:45 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261212.1951</sparkle:version>
+            <sparkle:shortVersionString>M26.12.12 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.12 Beta
+
+### Nieuw
+
+- **Drie aparte apps**, zoals in Windows: **Aldfaer Beta**, **Aldfaer RC** en **Aldfaer**, naast elkaar te installeren, elk met een eigen naam, icoon, instellingen, standaardmap (Aldfaer beta, Aldfaer RC, Aldfaer) en updatefeed (#297).
+- **Eigen icoon voor de Beta en de RC**: het Aldfaer-icoon met een zachtgele achtergrond en een bruine balk BETA, of een zachtblauwe achtergrond en een marineblauwe balk RC; de definitieve versie houdt het huidige icoon (#297).
+- **BETA of RC in de titelbalk**: een klein gekleurd label rechts in de titelbalk van het hoofdvenster en onder het logo in Help › Informatie, in de kleuren van het icoon (ook in donkere modus goed leesbaar); de definitieve versie toont niets (#297).
+- **Icoonstijl** in Aldfaer Beta en Aldfaer RC: kies welk icoon het Dock en de appkiezer tonen (gekleurd met donkere balk, grijs met gekleurde balk, alleen gekleurd, of zoals de definitieve versie), in Instellingen › Updates (DMG) of Instellingen › Algemeen (TestFlight) (#297).
+- **Wat is nieuw** na een update in de DMG-versie: bij de eerste start van een nieuwe versie toont Aldfaer één keer een venster met wat er in die versie nieuw is.
+- **Berichten van Aldfaer**, zoals de calamiteitenmelding van Aldfaer voor Windows (#301).
+- Knop **Nieuwe stamboom…** in het startvenster, naast Open stamboom… (#309).
+- In Help › Versiebeheer invoegtoepassingen kun je een invoegtoepassing **verwijderen** (knop − onder de lijst of rechtsklik; de map gaat na een vraag naar de prullenmand) en, als er een nieuwere versie is, **bijwerken** via de rechtsklik (#314).
+- **Grijze hints** in de lege naamvelden van het basisblok (Achternaam, Tussenvoegsel, Voornamen, Roepnaam), zoals in Persoon toevoegen (#318).
+- Aldfaer houdt per stamboom een logboek bij, zoals Windows, maar zonder persoonsgegevens: openen, sluiten, bewaren (met de duur), veiligheidskopieën, onderhoud, controles, rapporten, GEDCOM, de privacyvraag en fouten, met alleen aantallen, tijden en soorten (#257).
+
+### Gewijzigd
+
+- **Updates per app** (DMG): Aldfaer Beta krijgt alleen Beta-versies en Aldfaer RC alleen RC's, elk uit een eigen updatefeed; is er een nieuwere RC of definitieve versie, dan meldt Aldfaer dat met een link naar die app, zonder iets te installeren (#297).
+- De gebruiksvoorwaarden (concept) spreken zichzelf niet meer tegen over de meegeleverde sjablonen.
+- **Persoon › Nieuw…** opent nu hetzelfde venster als koppelen, zoals in Windows: onderaan de personenlijst (wat je typt selecteert de eerste persoon die past, zo zie je een mogelijke dubbele persoon), met **Levenloos**, **Wis invoer** en **Volgende toevoegen**; kiezen uit de lijst kan hier niet (#317).
+- Het venster voor koppelen en Persoon › Nieuw… is **groter en kleiner te maken** en opent weer in de laatst gebruikte grootte (#316).
+- De melding na Archief › Nieuw… zegt nu dat je de eerste persoon toevoegt via Persoon › Nieuw… (#310).
+
+En 13 andere wijzigingen; zie Builds.md.
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261212.1951/Aldfaer-M26.12.12-Beta-20261212.1951.dmg" length="38574883" type="application/octet-stream" sparkle:edSignature="tEtGBKyrYJIW1FkxjlzqVC+YYizqbaqEJFXNTWttKLFWdjQ66ZhmMpp2ezI7x+wzGzLiEIw/zMmV09Pzkn/BAA=="></enclosure>
+            <aldfaer:sha256>a9ce8fc5cf1e54791530a1ed0ed5d27f6ed13132e53350b357063a493ae76a71</aldfaer:sha256>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: eNz+owe/ER3fHvEF11wyVwnZlBQNIrlqta3QvkU/EVtVTJ+vF9+Ni9FNRqHzfjwD5eP5x5nDmkF/CXTCoYYmDg==
+length: 4673
+-->
