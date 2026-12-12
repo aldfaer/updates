@@ -9,6 +9,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>Aldfaer M26.12.12 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Sat, 12 Dec 2026 22:33:55 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261212.2221</sparkle:version>
+            <sparkle:shortVersionString>M26.12.12 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.12 Beta
+
+### Nieuw
+
+- **Profielen voor de instellingen**, zoals de profielen van Aldfaer voor Windows maar op de Mac-manier: bovenaan het venster Instellingen staat **Profiel: naam** met een menu om een bewaarde set instellingen in één keer te kiezen, de huidige instellingen te bewaren met **Opslaan als profiel…** (bestaat de naam al, dan vraagt Aldfaer of het profiel overschreven mag worden), **Profiel bijwerken** (naast het menu staat **gewijzigd** als de instellingen afwijken), **Profiel verwijderen…**, **Exporteren…** en **Importeren…** (een profiel als bestand, bijvoorbeeld voor een andere Mac) (#255).
+
+### Gewijzigd
+
+- De handleiding (Help) toont bij Feiten en Verwanten nieuwe afbeeldingen in de compacte weergave, zoals de app er nu uitziet.
+
+### Opgelost
+
+- De korte tekst in Help › Informatie noemt nu ook de controle op Berichten van Aldfaer bij het opstarten, die standaard aan staat en uit te zetten is.
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261212.2221/Aldfaer-M26.12.12-Beta-20261212.2221.dmg" length="38248746" type="application/octet-stream" sparkle:edSignature="93LQ7xWoQoXAdMPfqGigG5RLj+IWrfkMpDAfUfNHuBzdIYqCsZ3IIpQc9XNNi5pX+cWBRxazxIGjXN0BRWeZDQ=="></enclosure>
+            <aldfaer:sha256>b0bacc6bbb31816a041ae02d5fc20ceb9fa85aedf5031c5b0b67870ebef027a7</aldfaer:sha256>
+        </item>
+        <item>
+            <title>Aldfaer M26.12.12 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Sat, 12 Dec 2026 20:06:45 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261212.1951</sparkle:version>
@@ -44,6 +69,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: eNz+owe/ER3fHvEF11wyVwnZlBQNIrlqta3QvkU/EVtVTJ+vF9+Ni9FNRqHzfjwD5eP5x5nDmkF/CXTCoYYmDg==
-length: 4673
+edSignature: 6urzLNLA+vtuwgLmQ3K4UXBHffhpB6wogW2HwuTOT+S6vM/kHxZuZLHtgC88F94e6j29C8gck97DBwSFgbwgAw==
+length: 6612
 -->
