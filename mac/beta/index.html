@@ -36,37 +36,35 @@ footer { color:var(--muted); font-size:.9em; margin-top:2rem; }
 <section class="release"><h2>Nieuwste versie</h2><p>Er is nog geen definitieve versie.</p></section>
 <section class="release rc beta">
   <h2>Beta (testversie)</h2>
-  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261212.2221/Aldfaer-M26.12.12-Beta-20261212.2221.dmg">Download Aldfaer-M26.12.12-Beta-20261212.2221.dmg</a></p>
-  <dl><div><dt>Versie</dt><dd>M26.12.12 Beta (build 20261212.2221)</dd></div>
-<div><dt>Datum</dt><dd>12 december 2026</dd></div>
+  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261213.0933/Aldfaer-M26.12.13-Beta-20261213.0933.dmg">Download Aldfaer-M26.12.13-Beta-20261213.0933.dmg</a></p>
+  <dl><div><dt>Versie</dt><dd>M26.12.13 Beta (build 20261213.0933)</dd></div>
+<div><dt>Datum</dt><dd>13 december 2026</dd></div>
 <div><dt>Vereist</dt><dd>macOS 14.0 of nieuwer</dd></div>
-<div><dt>Grootte</dt><dd>38.2 MB</dd></div>
-<div><dt>SHA-256</dt><dd><code class="sha">b0bacc6bbb31816a041ae02d5fc20ceb9fa85aedf5031c5b0b67870ebef027a7</code></dd></div></dl>
+<div><dt>Grootte</dt><dd>38.4 MB</dd></div>
+<div><dt>SHA-256</dt><dd><code class="sha">772bc3c7d3962dbe298bcf8b794493e596cd7af0a3c1886a1dbef133c02bad42</code></dd></div></dl>
   <details open><summary>Wat is er nieuw</summary>
-<h3>Aldfaer M26.12.12 Beta</h3>
-<h5>Nieuw</h5>
-<ul>
-<li><strong>Profielen voor de instellingen</strong>, zoals de profielen van Aldfaer voor Windows maar op de Mac-manier: bovenaan het venster Instellingen staat <strong>Profiel: naam</strong> met een menu om een bewaarde set instellingen in één keer te kiezen, de huidige instellingen te bewaren met <strong>Opslaan als profiel…</strong> (bestaat de naam al, dan vraagt Aldfaer of het profiel overschreven mag worden), <strong>Profiel bijwerken</strong> (naast het menu staat <strong>gewijzigd</strong> als de instellingen afwijken), <strong>Profiel verwijderen…</strong>, <strong>Exporteren…</strong> en <strong>Importeren…</strong> (een profiel als bestand, bijvoorbeeld voor een andere Mac) (#255).</li>
-</ul>
+<h3>Aldfaer M26.12.13 Beta</h3>
 <h5>Gewijzigd</h5>
 <ul>
-<li>De handleiding (Help) toont bij Feiten en Verwanten nieuwe afbeeldingen in de compacte weergave, zoals de app er nu uitziet.</li>
+<li>Een bèta (of RC) die een stamboom opent die niet als testbestand gemarkeerd is, toont nu één rustige melding in plaats van twee: <strong>Je gebruikt een bètaversie</strong>, met uitleg en de knoppen <strong>Reservekopie maken en openen</strong> (standaard), <strong>Openen zonder reservekopie</strong> en <strong>Annuleren</strong> (#337).</li>
 </ul>
 <h5>Opgelost</h5>
 <ul>
-<li>De korte tekst in Help › Informatie noemt nu ook de controle op Berichten van Aldfaer bij het opstarten, die standaard aan staat en uit te zetten is.</li>
+<li>Elk stamboombestand heeft nu zijn eigen logboek (#257).</li>
+<li>Een bèta (of RC) gebruikt bij de vraag naar de standaardmappen niet meer ongemerkt de map <strong>Aldfaer</strong> van de gewone versie; eerder deelde hij daarna Stambomen, Veiligheidskopieën en Invoegtoepassingen met die versie (#336).</li>
 </ul>
   </details>
 </section>
 <section>
 <h2>Download controleren</h2>
 <p>Elke DMG is ondertekend met een Developer ID en door Apple genotariseerd. Controle in Terminal:</p>
-<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.12-Beta-20261212.2221.dmg
-spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.12-Beta-20261212.2221.dmg</pre>
+<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.13-Beta-20261213.0933.dmg
+spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.13-Beta-20261213.0933.dmg</pre>
 <p>Het eerste getal moet gelijk zijn aan de SHA-256 hierboven; de tweede opdracht moet <code>accepted</code> en <code>source=Notarized Developer ID</code> melden.</p>
 <p>Updates die de app zelf ophaalt, worden bovendien gecontroleerd met een eigen digitale handtekening (EdDSA) voordat ze worden geïnstalleerd.</p>
 </section>
 <section><h2>Eerdere versies</h2><table><thead><tr><th>Versie</th><th>Build</th><th>Datum</th><th></th></tr></thead><tbody>
+<tr><td>M26.12.12 Beta</td><td>20261212.2221</td><td>12 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261212.2221/Aldfaer-M26.12.12-Beta-20261212.2221.dmg">DMG</a></td></tr>
 <tr><td>M26.12.12 Beta</td><td>20261212.1951</td><td>12 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261212.1951/Aldfaer-M26.12.12-Beta-20261212.1951.dmg">DMG</a></td></tr>
 </tbody></table></section>
 <footer><p>Updatefeed voor de app: <a href="https://updates.aldfaer.net/mac/beta/appcast.xml">https://updates.aldfaer.net/mac/beta/appcast.xml</a>. Aldfaer Beta krijgt via deze feed alleen zijn eigen nieuwe versies; een nieuwere versie van een andere app meldt hij met een link naar de pagina van die app.</p></footer>
