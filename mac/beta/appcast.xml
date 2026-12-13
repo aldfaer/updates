@@ -9,6 +9,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>Aldfaer M26.12.13 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Sun, 13 Dec 2026 15:42:59 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261213.1529</sparkle:version>
+            <sparkle:shortVersionString>M26.12.13 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.13 Beta
+
+### Gewijzigd
+
+- Het logboek van een stamboom staat nu, als de stamboom in de map Aldfaer staat (meestal in Stambomen), naast het stamboombestand met dezelfde naam, zoals in Windows (bij Stambomen/familie.aldf hoort Stambomen/familie.log, in de codering van Windows, zodat Aldfaer voor Windows hetzelfde logboek verder aanvult) (#257).
+- In Help › Versiebeheer invoegtoepassingen staat de knop om een invoegtoepassing te verwijderen nu bovenaan de lijst, als het pictogram van een invoegtoepassing met een rood bolletje, zoals in Windows (eerder een klein '−' onder de lijst) (#314).
+
+### Opgelost
+
+- Het pijltje naast de knop Rapporten toont een rapport dat je net gestart hebt nu meteen bovenaan de lijst met recente rapporten (#344).
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261213.1529/Aldfaer-M26.12.13-Beta-20261213.1529.dmg" length="38441643" type="application/octet-stream" sparkle:edSignature="y83u5KMCbJeWW4NEn0vecyGHW6iRq+JjX9N60K15jj5Bha9T3cO2SQk6iliPP42/VCcUBmr4m02xu2BC1Y1SBA=="></enclosure>
+            <aldfaer:sha256>2432d103f0eea50f0c0b1bbd0d2e90677c09d36679ccc383a030b725b3cb67e8</aldfaer:sha256>
+        </item>
+        <item>
+            <title>Aldfaer M26.12.13 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Sun, 13 Dec 2026 09:45:04 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261213.0933</sparkle:version>
@@ -91,6 +113,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Mj8B3YkAyLnkv/SHSq2hRv0OjKZKe5F3yduqPkKJ0DT0ZwTgDZ/V+3ukWHIWftT0ZQszeFsNTFVlG4zfZLJbCA==
-length: 8233
+edSignature: w+gsTQJG4tqVkRmoEEVnhRkFT3dc/2hCG8T951/FX9pPuyD6Cdps88bahbkeIC7KoSOA2LKFMMow5Osebpr7AA==
+length: 9985
 -->
