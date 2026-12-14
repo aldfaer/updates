@@ -9,6 +9,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>Aldfaer M26.12.13 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Mon, 14 Dec 2026 04:07:10 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261213.1840</sparkle:version>
+            <sparkle:shortVersionString>M26.12.13 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.13 Beta
+
+### Gewijzigd
+
+- Op het tabblad Geboorte staat **Levenloos geboren** nu direct na de geboorteplaats, op de eerste rij naast Datum en Plaats (in de lijst zonder compacte weergave direct onder Plaats); eerder stond het als laatste op een eigen rij (#347).
+- Na **Rol wijzigen** of een andere **zekerheid** bij de betrokkenen (onder meer getuigen) verschijnt geen melding "Rol gewijzigd in …" of "Zekerheid: …" meer in de meldingenbalk, zoals in Windows: de lijst toont de nieuwe rol of zekerheid al (#348).
+- Onder de schakelaar **Berichten van Aldfaer ophalen bij het opstarten** in Instellingen › Algemeen staat nu eerst: "Aanbevolen: laat dit aan staan. Stichting Aldfaer kan hiermee een ernstige fout in de programmatuur melden, bijvoorbeeld een waarschuwing dat je een bepaalde versie niet meer moet gebruiken. Zet je dit uit, dan mis je zo'n waarschuwing. Er gaat geen informatie over jou of je stambomen naar Stichting Aldfaer." (#301).
+- **Extra › Taal** is nu een submenu, zoals in Windows: **Nederlands** en elke vertaling van de bonusrapporten (bijvoorbeeld Dansk, Deutsch, English, Frysk), met een vinkje bij de vertaling die rapporten nu gebruiken (#345).
+- Voor wie Aldfaer **voor het eerst** gebruikt, begint het hoofdvenster nu zoals Windows: de navigatiekolom met de personenlijst is dicht (⌃⌘S of het vergrootglas opent hem; de stand wordt onthouden), en **Kleine knoppen** en **Titel niet in de knoppenbalk** staan aan, zodat er meer knoppengroepen passen (bij 1000 punten breed 6 van de 9 in plaats van 3, vanaf 1280 punten alle 9) (#354).
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261213.1840/Aldfaer-M26.12.13-Beta-20261213.1840.dmg" length="38445029" type="application/octet-stream" sparkle:edSignature="03twlP8hsfvQLKWr2TtNEX+4/1BEM7X57u90aXiwNthBxqkAicb/VUhpZM5j8VOw2htxpaAH0GCSyZaSS4KXAw=="></enclosure>
+            <aldfaer:sha256>2e1af93c4b23706b7baf9756bdbbb51e6f2dd816a93922279a733d172092d0f3</aldfaer:sha256>
+        </item>
+        <item>
+            <title>Aldfaer M26.12.13 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Sun, 13 Dec 2026 15:42:59 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261213.1529</sparkle:version>
@@ -113,6 +134,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: w+gsTQJG4tqVkRmoEEVnhRkFT3dc/2hCG8T951/FX9pPuyD6Cdps88bahbkeIC7KoSOA2LKFMMow5Osebpr7AA==
-length: 9985
+edSignature: A3aCOyyWV2d8jBzsQ8AZAW3iES+cnrj84yy8wywjcRNNX6qmHRPd4cnNeCsSrS57WdIY7EHNFZWlL6mU9kdJBw==
+length: 12566
 -->

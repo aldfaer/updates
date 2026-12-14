@@ -36,34 +36,34 @@ footer { color:var(--muted); font-size:.9em; margin-top:2rem; }
 <section class="release"><h2>Nieuwste versie</h2><p>Er is nog geen definitieve versie.</p></section>
 <section class="release rc beta">
   <h2>Beta (testversie)</h2>
-  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261213.1529/Aldfaer-M26.12.13-Beta-20261213.1529.dmg">Download Aldfaer-M26.12.13-Beta-20261213.1529.dmg</a></p>
-  <dl><div><dt>Versie</dt><dd>M26.12.13 Beta (build 20261213.1529)</dd></div>
-<div><dt>Datum</dt><dd>13 december 2026</dd></div>
+  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261213.1840/Aldfaer-M26.12.13-Beta-20261213.1840.dmg">Download Aldfaer-M26.12.13-Beta-20261213.1840.dmg</a></p>
+  <dl><div><dt>Versie</dt><dd>M26.12.13 Beta (build 20261213.1840)</dd></div>
+<div><dt>Datum</dt><dd>14 december 2026</dd></div>
 <div><dt>Vereist</dt><dd>macOS 14.0 of nieuwer</dd></div>
 <div><dt>Grootte</dt><dd>38.4 MB</dd></div>
-<div><dt>SHA-256</dt><dd><code class="sha">2432d103f0eea50f0c0b1bbd0d2e90677c09d36679ccc383a030b725b3cb67e8</code></dd></div></dl>
+<div><dt>SHA-256</dt><dd><code class="sha">2e1af93c4b23706b7baf9756bdbbb51e6f2dd816a93922279a733d172092d0f3</code></dd></div></dl>
   <details open><summary>Wat is er nieuw</summary>
 <h3>Aldfaer M26.12.13 Beta</h3>
 <h5>Gewijzigd</h5>
 <ul>
-<li>Het logboek van een stamboom staat nu, als de stamboom in de map Aldfaer staat (meestal in Stambomen), naast het stamboombestand met dezelfde naam, zoals in Windows (bij Stambomen/familie.aldf hoort Stambomen/familie.log, in de codering van Windows, zodat Aldfaer voor Windows hetzelfde logboek verder aanvult) (#257).</li>
-<li>In Help › Versiebeheer invoegtoepassingen staat de knop om een invoegtoepassing te verwijderen nu bovenaan de lijst, als het pictogram van een invoegtoepassing met een rood bolletje, zoals in Windows (eerder een klein '−' onder de lijst) (#314).</li>
-</ul>
-<h5>Opgelost</h5>
-<ul>
-<li>Het pijltje naast de knop Rapporten toont een rapport dat je net gestart hebt nu meteen bovenaan de lijst met recente rapporten (#344).</li>
+<li>Op het tabblad Geboorte staat <strong>Levenloos geboren</strong> nu direct na de geboorteplaats, op de eerste rij naast Datum en Plaats (in de lijst zonder compacte weergave direct onder Plaats); eerder stond het als laatste op een eigen rij (#347).</li>
+<li>Na <strong>Rol wijzigen</strong> of een andere <strong>zekerheid</strong> bij de betrokkenen (onder meer getuigen) verschijnt geen melding "Rol gewijzigd in …" of "Zekerheid: …" meer in de meldingenbalk, zoals in Windows: de lijst toont de nieuwe rol of zekerheid al (#348).</li>
+<li>Onder de schakelaar <strong>Berichten van Aldfaer ophalen bij het opstarten</strong> in Instellingen › Algemeen staat nu eerst: "Aanbevolen: laat dit aan staan. Stichting Aldfaer kan hiermee een ernstige fout in de programmatuur melden, bijvoorbeeld een waarschuwing dat je een bepaalde versie niet meer moet gebruiken. Zet je dit uit, dan mis je zo'n waarschuwing. Er gaat geen informatie over jou of je stambomen naar Stichting Aldfaer." (#301).</li>
+<li><strong>Extra › Taal</strong> is nu een submenu, zoals in Windows: <strong>Nederlands</strong> en elke vertaling van de bonusrapporten (bijvoorbeeld Dansk, Deutsch, English, Frysk), met een vinkje bij de vertaling die rapporten nu gebruiken (#345).</li>
+<li>Voor wie Aldfaer <strong>voor het eerst</strong> gebruikt, begint het hoofdvenster nu zoals Windows: de navigatiekolom met de personenlijst is dicht (⌃⌘S of het vergrootglas opent hem; de stand wordt onthouden), en <strong>Kleine knoppen</strong> en <strong>Titel niet in de knoppenbalk</strong> staan aan, zodat er meer knoppengroepen passen (bij 1000 punten breed 6 van de 9 in plaats van 3, vanaf 1280 punten alle 9) (#354).</li>
 </ul>
   </details>
 </section>
 <section>
 <h2>Download controleren</h2>
 <p>Elke DMG is ondertekend met een Developer ID en door Apple genotariseerd. Controle in Terminal:</p>
-<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.13-Beta-20261213.1529.dmg
-spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.13-Beta-20261213.1529.dmg</pre>
+<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.13-Beta-20261213.1840.dmg
+spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.13-Beta-20261213.1840.dmg</pre>
 <p>Het eerste getal moet gelijk zijn aan de SHA-256 hierboven; de tweede opdracht moet <code>accepted</code> en <code>source=Notarized Developer ID</code> melden.</p>
 <p>Updates die de app zelf ophaalt, worden bovendien gecontroleerd met een eigen digitale handtekening (EdDSA) voordat ze worden geïnstalleerd.</p>
 </section>
 <section><h2>Eerdere versies</h2><table><thead><tr><th>Versie</th><th>Build</th><th>Datum</th><th></th></tr></thead><tbody>
+<tr><td>M26.12.13 Beta</td><td>20261213.1529</td><td>13 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261213.1529/Aldfaer-M26.12.13-Beta-20261213.1529.dmg">DMG</a></td></tr>
 <tr><td>M26.12.13 Beta</td><td>20261213.0933</td><td>13 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261213.0933/Aldfaer-M26.12.13-Beta-20261213.0933.dmg">DMG</a></td></tr>
 <tr><td>M26.12.12 Beta</td><td>20261212.2221</td><td>12 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261212.2221/Aldfaer-M26.12.12-Beta-20261212.2221.dmg">DMG</a></td></tr>
 <tr><td>M26.12.12 Beta</td><td>20261212.1951</td><td>12 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261212.1951/Aldfaer-M26.12.12-Beta-20261212.1951.dmg">DMG</a></td></tr>
