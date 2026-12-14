@@ -9,6 +9,42 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>Aldfaer M26.12.14 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Tue, 15 Dec 2026 00:07:21 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261214.2300</sparkle:version>
+            <sparkle:shortVersionString>M26.12.14 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.14 Beta
+
+### Nieuw
+
+- Kan een geopende stamboom niet zelf bewerkt worden (vergrendeld, geen schrijfrechten, map of schijf alleen-lezen, alleen leesrechten gekregen, of de reservekopie van de Windows-versie), dan staat er meteen bij het openen een balk "Alleen-lezen: …" met de reden en de knop **Bewerkbare kopie maken…**; bij alleen leesrechten ook **Toegang geven…**, waarna de stamboom zonder herladen zelf bewerkt kan worden en ook via Open recente bewerkbaar blijft (#410).
+- **Weergave › Alle vensters op standaardformaat** (⌃⌥⌘0; met de Windows-functietoetsen aan ook ⇧F11, zoals Shift+F11 in Windows) zet het hoofdvenster en alle open vensters terug op hun standaardformaat en -plaats van het huidige profiel, zichtbaar op een aangesloten scherm, ook uit volledig scherm en uit het Dock; de Personenlijst en het hoofdvenster krijgen daarbij hun Standaardinstelling, de Kalender zijn standaardkolommen, en bewaarde plaatsen van gesloten vensters worden vergeten (#416).
+- Met **Windows-sneltoetsen** aan (Instellingen › Toetsenbord) werken ook **F4** (de algemene zoekpagina van het CBG op cbg.nl met de achternaam van de getoonde persoon), **F12** (afdrukken: het afdrukvenster van macOS en een afbeelding van de inhoud van het hoofdvenster, zonder titelbalk en knoppenbalk, passend op één pagina), **⇧F1 tot en met ⇧F9** (naar kind 1 tot en met 9, volgorde van het paneel Kinderen) en **F5** in het venster Groepen (Vernieuwen), zoals in Windows (#416).
+- Vensters die open waren toen de stamboom sloot of Aldfaer stopte (Personenlijst, Kalender, Rapporten, Groepen, Materiaal, Aantekeningen, Onderhoud, Verwantschap, Uitgesloten dubbelen) gaan weer open zodra een stamboom geopend is, met het tabblad van toen, zoals in Windows (#419).
+- Een stamboom van Aldfaer 7 opent via **Archief › Open…**: Aldfaer legt uit wat er gebeurt, zet hem om naar een nieuwe stamboom van versie 12 (je kiest naam en plaats, voorstel "naam (versie 12).aldf") en opent die; het oorspronkelijke bestand blijft ongewijzigd.
+- Het venster **Materiaal** heeft, zoals Windows, de kolommen **Pad** en **Grootte (kB)**, een kolomkeuze (rechtsklik op de kolomkoppen of de knop **Kolommen**, met **Standaardinstelling**), het menu **Selecteer al het materiaal** / **Overzicht van geselecteerd materiaal…** en het slotje **Sortering vastzetten**; Materiaal# staat standaard uit, zoals Windows.
+- Opties uit Windows in Instellingen: **Toon alle dialogen**, **Hints zichtbaar** en **Automatisch internetadressen herkennen** (⌘-klik opent een www- of http-adres uit een veld of notitie) bij Algemeen; **Doop- en begrafenisveld altijd zichtbaar**, **Zekerheid zichtbaar**, **Geslachtsaanduiding zichtbaar**, **Automatisch tabbladen selecteren** en **Kopteksten van de tabbladen op één regel** bij Weergave › Hoofdvenster, elk met de Windows-standaard.
+- ⌘-klik op een adres in het venster Feit en in Instellingen › Gebruiker opent Google Maps, en op het tabblad Feiten staat bij een adres **Toon adres in Google Maps** in het menu van de regel; in het Windows-profiel doet ook Control-klik in de plaats-, naam- en adresvelden (hoofdvenster, venster Feit, Instellingen › Gebruiker) wat Ctrl+klik in Windows doet (#211).
+
+### Gewijzigd
+
+- In **Archief › Open recente** en onder het pijltje naast **Open stamboom** staat achter een naam die twee of meer keer in de lijst voorkomt de map waarin het bestand staat (ingekort tot de mapnamen die ze onderscheiden); de volledige padnaam staat in de tooltip (#424).
+- De foto van het mediapaneel (tabblad Persoon) en de kaarten op het tabblad Media reageren zoals in Windows: een gewone klik doet niets, **dubbelklik** opent Snelle weergave (spatiebalk en Return blijven werken), **⇧-klik** toont het volledige pad met **Toon in Finder**, **⌘-klik** opent het bestand in het standaardprogramma, in het Windows-profiel ook **Control-klik**; het menu ⋯ en de rechtsklik hebben **Toon pad…** en **Open in standaardprogramma** (#431).
+- De hulp opent nu bij het venster dat vooraan staat, zoals in Windows: **Help › Documentatie…** (⌘?), **F1** (met de Windows-functietoetsen aan) en de knop **Help** in de knoppenbalk tonen de handleiding bij het tabblad dat in het hoofdvenster open is (Persoon, Geboorte, Huwelijk, Overlijden, Feiten, Verwanten, Groepen, Diversen of Media), bij de pagina die in Instellingen open is, of bij de uitleg over het venster zelf (onder meer Personenlijst, Groepen, Kalender, Verwantschap, Rapporten, Onderhoud, Controleer gegevens, Samenvoegen, GEDCOM-export en -import, Aantekeningen en Materiaal) (#434).
+- Instellingen › Toetsenbord legt uit dat F1 en F2 op een Mac-toetsenbord de helderheidstoetsen zijn (fn erbij, of de macOS-instelling "Gebruik F1, F2 enz. als standaardfunctietoetsen"), met de knop **Open toetsenbordinstellingen**; de sneltoetsentabel noemt de nieuwe toetsen (#416).
+- Het keuzevenster **Kies de indeling van Aldfaer** noemt per profiel wat je in het dagelijks gebruik merkt: de sneltoetsen (in het Windows-profiel ook de Windows-functietoetsen zoals F1, F2, F3 en F9, op een Mac meestal met fn), de knoppenbalk, de titel, de weergave, of open vensters bij de volgende start weer opengaan, het vergrootglas en ⌘F, en of een wijziging in Instellingen meteen geldt of pas na Opslaan; eronder staat dat het profiel een startpunt is en wat je los kunt instellen (Instellingen › Toetsenbord en Instellingen › Weergave); de knop **Kies dit profiel** staat naast de naam van het profiel, zodat alles zonder schuiven in beeld staat.
+- Een stamboom van Aldfaer 6 of ouder geeft bij openen een nieuwe uitleg: Aldfaer voor Mac en Aldfaer 12 voor Windows openen zo'n bestand niet rechtstreeks; open en bewaar het eerst in Aldfaer 7 voor Windows (daarna zet Aldfaer voor Mac het om), of lees een GEDCOM-bestand in.
+- De kolomkoppen van alle personenlijsten zijn die van Windows: **Intern#**, **M/V**, **\*Geboren/~gedoopt/^besneden**, **\*Plaats geboren/~gedoopt/^besneden**, **†Overleden/[]begraven** en **†Plaats overleden/[]begraven**; de kolomkeuze (rechtsklik op de kop) noemt ze zoals Windows "Intern nummer", "Geboren/gedoopt" enzovoort.
+
+En 26 andere wijzigingen; zie Builds.md.
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261214.2300/Aldfaer-M26.12.14-Beta-20261214.2300.dmg" length="46897990" type="application/octet-stream" sparkle:edSignature="M3MFtEPj85l5qabX/8E2jkU2hkmCarEZB+P6XfDhlwbANWvRI+jOOZ/EN+KJuzvbO861hd/Jmb8F6PiZXpuuDA=="></enclosure>
+            <aldfaer:sha256>94eb54a98ea93a2d7a2027900b48a4dfddd3cc018e499d948c2e2d3e8811391b</aldfaer:sha256>
+        </item>
+        <item>
+            <title>Aldfaer M26.12.14 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Mon, 14 Dec 2026 14:04:10 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261214.1342</sparkle:version>
@@ -170,6 +206,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Wyf8CzZWnB4S9mA3wbqYFhCAsQLKbMHiiawbNEeLGCJOfPUFU0jrcns6mzi4OwqdS8cENnBkCjmnOh4AzTHRCw==
-length: 16169
+edSignature: YXhMUtz/2aL7yJxkyGMvI62JAZGciYvFTjd4zy2GlMg3S/daEjH501HAC/2o5F9ZA6U4+yFe6jvt1q+PP2pcCA==
+length: 23383
 -->
