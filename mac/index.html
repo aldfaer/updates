@@ -41,9 +41,18 @@ footer a { overflow-wrap:anywhere; }
 .app h3 { margin:0 0 .2rem; font-size:1.15rem; }
 .app p { margin:.2rem 0 .6rem; }
 </style>
+<style>
+.test-warning { --warn-bg:#fff3d6; --warn-fg:#7a1a00; --warn-line:#c2410c; background:var(--warn-bg); color:var(--warn-fg); border:3px solid var(--warn-line); border-radius:10px; padding:.7rem 1rem; margin:0 0 1.2rem; font-weight:700; overflow-wrap:anywhere; }
+@media (prefers-color-scheme: dark) { .test-warning { --warn-bg:#3b2406; --warn-fg:#ffd9a8; --warn-line:#f59e0b; } }
+.test-warning p { margin:.15rem 0; }
+</style>
 </head>
 <body>
 <main>
+<div class="test-warning" role="note" aria-label="Waarschuwing">
+<p>TEST ALLEEN MET EEN KOPIE VAN JE ORIGINELE GEGEVENS</p>
+<p>GEBRUIK DE TESTVERSIE NIET VOOR HET BIJHOUDEN VAN JE ORIGINELE GEGEVENS</p>
+</div>
 <h1>Aldfaer voor Mac</h1>
 <p class="lead">Genealogieprogramma Aldfaer voor macOS.</p>
 <section class="notice">
