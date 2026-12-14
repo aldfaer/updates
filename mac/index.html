@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aldfaer voor Mac: downloaden</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/aldfaer-beta-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="img/aldfaer-beta-64.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/aldfaer-beta-180.png">
 <link rel="alternate" type="application/rss+xml" title="Aldfaer updates" href="https://updates.aldfaer.net/mac/appcast.xml">
 <style>
 :root { --bg:#fbfaf7; --fg:#1d1d1f; --muted:#5f6368; --line:#e3e0d8; --accent:#7a4b1e; --card:#ffffff; }
@@ -28,91 +31,30 @@ a { color:var(--accent); }
 summary { cursor:pointer; font-weight:600; }
 footer { color:var(--muted); font-size:.9em; margin-top:2rem; }
 </style>
+<style>
+.notice { background:var(--card); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; padding:1rem 1.2rem; margin:1.2rem 0; }
+.notice h2 { margin-top:0; }
+.app { display:flex; gap:1rem; align-items:center; flex-wrap:wrap; border-top:1px solid var(--line); padding-top:1rem; margin-top:1rem; }
+.app img { width:96px; height:96px; flex:none; }
+.app > div { flex:1 1 14rem; }
+footer a { overflow-wrap:anywhere; }
+.app h3 { margin:0 0 .2rem; font-size:1.15rem; }
+.app p { margin:.2rem 0 .6rem; }
+</style>
 </head>
 <body>
 <main>
 <h1>Aldfaer voor Mac</h1>
-<p class="lead">Genealogieprogramma Aldfaer voor macOS. Download de schijfkopie (DMG), open hem en sleep Aldfaer naar Programma's.</p>
-<section class="release"><h2>Nieuwste versie</h2><p>Er is nog geen definitieve versie.</p></section>
-<section class="release rc">
-  <h2>Release candidate (testversie)</h2>
-  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261204.2037/Aldfaer-12.1-20261204.2037.dmg">Download Aldfaer-12.1-20261204.2037.dmg</a></p>
-  <dl><div><dt>Versie</dt><dd>12.1 (build 20261204.2037)</dd></div>
-<div><dt>Datum</dt><dd>5 december 2026</dd></div>
-<div><dt>Vereist</dt><dd>macOS 14.0 of nieuwer</dd></div>
-<div><dt>Grootte</dt><dd>31.5 MB</dd></div>
-<div><dt>SHA-256</dt><dd><code class="sha">e836d40b07261c206667af866cba10ae8994dbb8de9bd3fbb6e637502f1439a9</code></dd></div></dl>
-  <details open><summary>Wat is er nieuw</summary>
-<p>Derde Release Candidate: snelzoeken in Materiaal, nieuwe instellingen voor aanspreekvorm en gebruikersgegevens, en een stamboom in iCloud Drive werkt weer vlot.</p>
-<ul>
-<li><strong>Nieuw:</strong> het venster Materiaal heeft snelzoeken zoals in Windows: klik op een kolomkop om de lijst op die kolom te sorteren (standaard Naam) en typ in het veld boven de lijst; de lijst springt naar het eerste bestand dat past, er verdwijnt niets uit de lijst. In de kolom Omschrijving vult de tekst zich aan. Dit vervangt het filterveld "Zoek op naam of omschrijving".</li>
-<li><strong>Opgelost:</strong> een stamboom in iCloud Drive openen en bewaren kon blijven hangen (gezien in de TestFlight-versie), omdat Aldfaer wachtte op een toestemming van macOS. Nu is zo'n stamboom na hoogstens 8 seconden bewerkbaar en is bewaren weer binnen een fractie van een seconde klaar.</li>
-<li><strong>Nieuw:</strong> kan Aldfaer niet nagaan of de stamboom ook in Aldfaer voor Windows openstaat (bijvoorbeeld op een netwerkschijf zonder rechten), dan staat er één keer een rustige melding boven de stamboom; bewaren blijft gewoon mogelijk.</li>
-<li><strong>Nieuw:</strong> Instellingen › Algemeen › Aanspreekvorm: kies of Aldfaer je aanspreekt met je (standaard) of met u. Dit geldt voor de Nederlandse teksten, nadat je Aldfaer opnieuw hebt gestart; de handleiding en de gebruiksvoorwaarden blijven bij je.</li>
-<li><strong>Nieuw:</strong> Instellingen › Gebruiker, zoals in Aldfaer voor Windows: je eigen naam, adres en contactgegevens. Ze komen als inzender in de GEDCOM-export, onder de overzichten van Aldfaer en in rapporten die erom vragen, en staan alleen in de instellingen op deze Mac, niet in de stamboom. Importeer instellingen gebruiker in het venster GEDCOM-Import werkt nu ook.</li>
-<li><strong>Gewijzigd:</strong> de uitleg bij "Toon verwantschapsgraad indien omschrijving ontbreekt" (Instellingen › Weergave › Verwanten) noemt nu ook het Leeftijdoverzicht; de instelling gold daar al.</li>
-<li><strong>Opgelost:</strong> het stoppen van een rapport kon in zeldzame gevallen misgaan (#142).</li>
-<li><strong>Opgelost:</strong> bij ondertrouw en kerkelijk huwelijk valt materiaal terug naar de relatie als de relatievorm Geen is, en bij een GEDCOM-import van andere software komt een NOTE onder een geboorte- of overlijdensaangifte niet meer als gewone notitieregel in de notitie, zoals in Windows (#139).</li>
-</ul>
-  </details>
+<p class="lead">Genealogieprogramma Aldfaer voor macOS.</p>
+<section class="notice">
+<h2>Voorlopig alleen de Beta beschikbaar</h2>
+<p>Aldfaer voor Mac is nog in testfase. Op dit moment is alleen de Beta beschikbaar: Aldfaer Beta is een aparte app naast Aldfaer, met eigen instellingen. De definitieve versie en de Release Candidate komen later op deze pagina.</p>
+<div class="app">
+  <img src="img/aldfaer-beta-256.png" srcset="img/aldfaer-beta-256.png 1x, img/aldfaer-beta-512.png 2x" width="96" height="96" alt="">
+  <div><h3>Aldfaer Beta</h3><p>De vroege testversie, met de nieuwste wijzigingen.</p><p><a class="button" href="https://updates.aldfaer.net/mac/beta/">Naar de Beta-pagina</a></p></div>
+</div>
 </section>
-<section class="release rc beta">
-  <h2>Beta (testversie)</h2>
-  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261211.0750/Aldfaer-M26.12.11-Beta-20261211.0750.dmg">Download Aldfaer-M26.12.11-Beta-20261211.0750.dmg</a></p>
-  <dl><div><dt>Versie</dt><dd>M26.12.11 Beta (build 20261211.0750)</dd></div>
-<div><dt>Datum</dt><dd>11 december 2026</dd></div>
-<div><dt>Vereist</dt><dd>macOS 14.0 of nieuwer</dd></div>
-<div><dt>Grootte</dt><dd>37.9 MB</dd></div>
-<div><dt>SHA-256</dt><dd><code class="sha">ae14226c76cf05d0003a8ff1e8060e1b36682f369ff89176a2c428588c17b5b9</code></dd></div></dl>
-  <details open><summary>Wat is er nieuw</summary>
-<h3>Aldfaer M26.12.11 Beta</h3>
-<p>Een bèta met de complete bonusset, klikken zoals in Windows en een reeks nieuwe weergave-instellingen, plus het pakket van Paul rond rapporten en vensters. Deze versie staat in het bètaspoor van de updates: kies in Instellingen › Updates bij <strong>Welke versies</strong> de keuze <strong>Ook Beta-versies en Release Candidates</strong> en daarna Aldfaer › Zoeken naar updates…</p>
-<p><strong>Let op, dit is een bèta:</strong> zoals bij de vorige bèta is elke stamboom die je met deze versie bewaart gemarkeerd als testbestand. De gewone versie van Aldfaer voor Windows vraagt bij het openen van zo'n bestand of het toch geopend mag worden ("gemarkeerd als testbestand, mogelijk gegevensverlies"). Werk bij voorkeur in een kopie van je stamboom.</p>
-<ul>
-<li><strong>Nieuw:</strong> de complete bonusset (#235): Bonus rapporten 12.06 en Alle invoegtoepassingen B_team 2.40 komen bij de eerste start in de map Invoegtoepassingen. Eigen bestanden worden nooit overschreven. De app is daardoor ongeveer 5,9 MB groter.</li>
-<li><strong>Nieuw:</strong> de standaardmap heet per fase, voor deze bèta "Aldfaer beta" (#238).</li>
-<li><strong>Gewijzigd:</strong> in de panelen Partners, Kinderen, Ouders en Gezin selecteert een enkele klik en opent een dubbelklik, zoals in Windows (#262).</li>
-<li><strong>Gewijzigd:</strong> bij het koppelen van een kind staan alle personen in de lijst (#259).</li>
-<li><strong>Gewijzigd:</strong> je antwoord "Ja" op de vraag over het bestandstype wordt per bestand onthouden (#258).</li>
-<li><strong>Nieuw:</strong> de instelling <strong>Volledig pad in de titelbalk</strong> (#256).</li>
-<li><strong>Gewijzigd:</strong> de privacyvraag heeft de knoppen Ja, Nee en Annuleer, en Esc werkt (#267).</li>
-<li><strong>Nieuw:</strong> de kopieerbalk heeft een knop Verbergen (#269).</li>
-<li><strong>Nieuw:</strong> de naam van de actieve stamboom staat in het menu Archief (#272).</li>
-<li><strong>Gewijzigd:</strong> kleinere kopjes binnen de tabbladen (#270).</li>
-<li><strong>Nieuw:</strong> Instellingen › Weergave › Knoppenbalk met <strong>Kleine knoppen</strong> en <strong>Titel niet in de knoppenbalk</strong> (#268, #263).</li>
-<li><strong>Nieuw:</strong> Instellingen › Weergave › Hoofdvenster › <strong>Compacte weergave zoals Windows</strong> (#266, #271).</li>
-<li><strong>Nieuw:</strong> het aantal personen van de stamboom staat onder de naam in de titelbalk (#279).</li>
-<li><strong>Nieuw:</strong> houd bij het starten van een rapport ⌘ ingedrukt, dan blijft het rapportvenster open, zoals Ctrl in Windows (#280).</li>
-<li><strong>Opgelost:</strong> de voortgangsbalk bij een rapport loopt weer geleidelijk vol (#281).</li>
-<li><strong>Opgelost:</strong> na een rapport uit Weergave › Rapporten kom je terug in het venster Rapporten (#284).</li>
-<li><strong>Gewijzigd:</strong> het menu Venster noemt de open vensters van Aldfaer; met de Windows-functietoetsen aan opent F9 de lijst met vensters (#286).</li>
-<li><strong>Nieuw:</strong> de knop Rapporten heeft een pijltje met de laatst gebruikte sjablonen (#268).</li>
-</ul>
-<p>De nieuwe instellingen en het nieuwe klikgedrag zijn tot nu toe alleen met automatische tests gecontroleerd. Probeer ze vooral uit, en meld wat niet goed gaat.</p>
-  </details>
-</section>
-<section>
-<h2>Download controleren</h2>
-<p>Elke DMG is ondertekend met een Developer ID en door Apple genotariseerd. Controle in Terminal:</p>
-<pre>shasum -a 256 ~/Downloads/Aldfaer-12.1-20261204.2037.dmg
-spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-12.1-20261204.2037.dmg</pre>
-<p>Het eerste getal moet gelijk zijn aan de SHA-256 hierboven; de tweede opdracht moet <code>accepted</code> en <code>source=Notarized Developer ID</code> melden.</p>
-<p>Updates die de app zelf ophaalt, worden bovendien gecontroleerd met een eigen digitale handtekening (EdDSA) voordat ze worden geïnstalleerd.</p>
-</section>
-<section><h2>Eerdere versies</h2><table><thead><tr><th>Versie</th><th>Build</th><th>Datum</th><th></th></tr></thead><tbody>
-<tr><td>M26.12.10 Beta</td><td>20261210.0000</td><td>10 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261210.0000/Aldfaer-M26.12.10-Beta-20261210.0000.dmg">DMG</a></td></tr>
-<tr><td>M26.12.09 Beta</td><td>20261209.1447</td><td>9 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261209.1447/Aldfaer-M26.12.09-Beta-20261209.1447.dmg">DMG</a></td></tr>
-<tr><td>12.1 (RC)</td><td>20261203.2347</td><td>4 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261203.2347/Aldfaer-12.1-20261203.2347.dmg">DMG</a></td></tr>
-<tr><td>12.1 (RC)</td><td>20261203.1328</td><td>3 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261203.1328/Aldfaer-12.1-20261203.1328.dmg">DMG</a></td></tr>
-</tbody></table></section>
-<section><h2>Andere apps</h2><ul>
-<li><a href="https://updates.aldfaer.net/mac/beta/">Nieuwe versie van Aldfaer Beta: M26.12.13 Beta</a> (14 december 2026)</li>
-<li><a href="https://updates.aldfaer.net/mac/beta/">Nieuwe versie van Aldfaer Beta: M26.12.13 Beta</a> (13 december 2026)</li>
-<li><a href="https://updates.aldfaer.net/mac/beta/">Nieuwe versie van Aldfaer Beta: M26.12.13 Beta</a> (13 december 2026)</li>
-<li><a href="https://updates.aldfaer.net/mac/beta/">Nieuwe versie van Aldfaer Beta: M26.12.12 Beta</a> (12 december 2026)</li>
-<li><a href="https://updates.aldfaer.net/mac/beta/">Nieuwe versie van Aldfaer Beta: M26.12.12 Beta</a> (12 december 2026)</li>
-</ul></section>
-<footer><p>Updatefeed voor de app: <a href="https://updates.aldfaer.net/mac/appcast.xml">https://updates.aldfaer.net/mac/appcast.xml</a>. Release candidates zijn testversies vóór een definitieve versie; je krijgt ze in de app alleen als je dat in de instellingen aanzet. Beta-versies zijn vroegere testversies met de nieuwste wijzigingen; ook die krijg je alleen als je dat aanzet.</p></footer>
+<footer><p>Updatefeed voor de app: <a href="https://updates.aldfaer.net/mac/appcast.xml">https://updates.aldfaer.net/mac/appcast.xml</a>.</p></footer>
 </main>
 </body>
 </html>
