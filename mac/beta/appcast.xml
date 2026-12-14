@@ -7,6 +7,42 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer Beta voor Mac</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer M26.12.14 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Mon, 14 Dec 2026 14:04:10 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261214.1342</sparkle:version>
+            <sparkle:shortVersionString>M26.12.14 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.14 Beta
+
+### Nieuw
+
+- Twee profielen, het **Mac-profiel** en het **Windows-profiel** (#354, #296, #218).
+- De Windows-functietoetsen staan standaard aan in het Windows-profiel; de schakelaar blijft apart bestaan.
+- In het Windows-profiel staat de titel van het hoofdvenster op een eigen regel boven de knoppenbalk, met het pad, het aantal personen, de hoofdpersoon en het kwartiernummer tussen rechte haken; alle negen knoppengroepen passen bij 1000 punten (#368, #380).
+
+### Gewijzigd
+
+- Het tabblad **Diversen** zoals in Windows: Uitzoeken, Presentatie en Uitsluiten van controleer gegevens naast elkaar, Privacy eronder; "Mogelijk dubbele personen" is te bewerken (#369).
+- Het tabblad **Huwelijk** zoals in Windows: de relatievorm als kop (klik om te wijzigen), echte tabbladen Ondertrouw, Kerkelijk huwelijk en Beëindiging (per relatievorm), geen partnerkop meer.
+- De tabbladen **Geboorte** en **Overlijden** zoals in Windows: Aangifte eerst, geen dubbele datum en plaats, de veldnamen Lengte (cm) en Gewicht (gr), en de lijkbezorging met de vorm als titel.
+- De kleuren van referentiepersoon, voorgeslacht en nageslacht staan ook in de panelen, het Leeftijdoverzicht en het tabblad Verwanten (#366).
+- De panelen Partners, Kinderen, Ouders en Gezin tonen het zekerheidsteken, de personaliaregel van Windows, de titel "Huwelijk datum plaats" en "Kinderen (n)".
+- **Kleine knoppen** staat standaard uit in het Mac-profiel en aan in het Windows-profiel; de schakelaar werkt direct, ook op macOS 14 (#385, #354, #268, #263).
+- Het stamboomsymbool in de knoppenbalk toont bij aanwijzen de naam van de stamboom en het aantal personen (#354).
+- Het Windows-profiel heeft een compactere indeling: rijen van ongeveer 20 punten, dunne velden, kopjes in gewone tekstgrootte en kleinere marges (#387, #266, #270).
+- In het Windows-profiel selecteert een klik in het Leeftijdoverzicht een persoon en gaat een dubbelklik naar die persoon (#388, #262).
+- In het Windows-profiel openen het vergrootglas en ⌘F het venster Zoeken met selectieregel; ⌥⌘F gaat naar het zoekveld van de lijst (#382).
+- In het Windows-profiel heeft Instellingen de knoppen **Opslaan** en **Annuleer**, zoals in Windows, voor de gewone schakelaars en keuzes; de taal en aanspreekvorm, Gebruiker, Uitvoer, Privacy, de vensterkleuren, het kalenderfilter, de mappen, Updates, het profiel en de instellingenprofielen gelden nog direct (#390, #255).
+- In het Windows-profiel staan vier vaste panelen, elk met een eigen schuifbalk, één regel per persoon en een kolombreedte van 350 (#391).
+
+En 5 andere wijzigingen; zie Builds.md.
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261214.1342/Aldfaer-M26.12.14-Beta-20261214.1342.dmg" length="48796015" type="application/octet-stream" sparkle:edSignature="cnbE+Y61rFCA1yxODiFTo733fi9PIzUZgsbtYxHWc1BtjZLjQUWzdiJRdmThr1b26um0CsuuC7jxksevatbBAg=="></enclosure>
+            <aldfaer:sha256>6391c4370679d2c1759fa6409386e0c38627e829c8369048e34764b79f7d1a97</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer M26.12.13 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Mon, 14 Dec 2026 04:07:10 +0100</pubDate>
@@ -134,6 +170,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: A3aCOyyWV2d8jBzsQ8AZAW3iES+cnrj84yy8wywjcRNNX6qmHRPd4cnNeCsSrS57WdIY7EHNFZWlL6mU9kdJBw==
-length: 12566
+edSignature: Wyf8CzZWnB4S9mA3wbqYFhCAsQLKbMHiiawbNEeLGCJOfPUFU0jrcns6mzi4OwqdS8cENnBkCjmnOh4AzTHRCw==
+length: 16169
 -->
