@@ -7,6 +7,42 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer Beta voor Mac</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer M26.12.15 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Tue, 15 Dec 2026 19:54:53 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261215.1929</sparkle:version>
+            <sparkle:shortVersionString>M26.12.15 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.15 Beta
+
+### Nieuw
+
+- Een andere taal gaat meteen in, zoals in Windows: na een keuze in Instellingen › Algemeen › Taal (of Aanspreekvorm, of "Ja" bij de vraag van Extra › Taal) volgen de menu's, alle open vensters, de knoppenbalk, de kolomkoppen en wat VoiceOver zegt de nieuwe taal, zonder Aldfaer opnieuw te starten (#466).
+- Stambomen van **Aldfaer 6** openen.
+- Bij het starten meldt Aldfaer, zoals Windows, hooguit één keer per dag als er van een geïnstalleerde invoegtoepassing een nieuwere versie is ("Nieuwe versie beschikbaar", met Bijwerken… en Annuleer); uit te zetten in Instellingen › Algemeen › Bij het starten (standaard aan) (#460).
+- **Help › Versiebeheer Aldfaer…** (op dezelfde plek als in Windows) toont welke versies je hebt: Aldfaer zelf (versie met buildnummer en of het een Beta-versie, Release Candidate of definitieve versie is), de handleiding (datum "Laatst bijgewerkt"), de Rapporten (Aldfaer-sjablonen) en de Bonus rapporten (geïnstalleerd tegenover meegeleverd, met een waarschuwing als de meegeleverde versie nieuwer is) (#313).
+
+### Gewijzigd
+
+- De vragen aan aldfaer.net voor invoegtoepassingen (versiebestanden, informatiepagina, pakket) sturen geen app-versie, macOS-versie of taallijst meer mee (alleen "Aldfaer"); Gebruiksvoorwaarden, Informatie, handleiding en de privacytekst van de website zeggen nu precies wat er meegaat.
+- Bij het opstarten kijkt Aldfaer, zoals Windows, alleen naar invoegtoepassingen met `checkautoupdate = true`; een start zonder internet telt niet als de controle van die dag, en een melding die nog niet getoond was komt bij de volgende start die dag terug; de melding wacht zolang je in een tekstveld typt.
+- Een nieuwere versie van een invoegtoepassing die voor een nieuwere Aldfaer gemaakt is, wordt niet meer aangeboden (niet vet, geen melding, Installeer weigert); onder de lijst staat dat die versie hier niet geïnstalleerd kan worden, zoals Windows.
+- Na het omzetten van een Aldfaer 6-stamboom met letters als é of ë zegt Aldfaer in één zin dat de teksten als West-Europees (Windows-1252) gelezen zijn; handleiding en PARITEIT beschrijven de tekenset nu juist.
+- Een taalwissel wacht ook op een veld waarin je typt in Instellingen of een ander venster, zodat getypte cijfers niet verdwijnen.
+- De notitie onder Taal en Aanspreekvorm zegt nu waarop de keuze wacht: een dialoogvenster of veld, Opslaan (Windows-profiel), of, als Aldfaer in een andere taal is gestart dan je keuze, de nieuwe knop Gebruik nu.
+- De GEDCOM-export schrijft verwijzingsnummers vanaf 2^31 als negatief getal, net als Windows, zodat beide exports gelijk zijn.
+- Dat GEDCOM heen en terug een gat laat in de volgorde van materiaal (een niet openbare materiaalkoppeling wordt niet geëxporteerd), is nu vastgelegd als gelijk aan Windows.
+- Het inlezen van stambomen van Aldfaer 7 is vergeleken met een echte omzetting door Aldfaer 8.0 voor Windows (de Oranje-stamboom): de inhoud is gelijk, de enige byteverschillen zijn verklaard; een nieuwe test legt vast dat een GEDCOM-export met het privacyfilter de geopende stamboom en het bestand niet verandert, ook niet na het uitzetten van het filter en Bestandscontrole en -reparatie.
+- Nieuwe verzonnen Teststamboom voor de vergelijking van rapporten, GEDCOM en bestanden met Windows (129 personen, 16 generaties, alle rollen, feitsoorten, relatievormen, soorten kinderen en datumvarianten), met een hulpprogramma dat hem steeds gelijk opnieuw maakt en tests die de dekking bewaken; nog niet in Windows geopend (#467).
+- Stambomen van Aldfaer 8 en 9 zijn nu getest met echte bestanden (de Oranje-stamboom, bewaard door Aldfaer 8.0 en 9.0): ze openen zonder omzetting, Controleer bestand vindt niets, de inhoud is gelijk aan dezelfde stamboom in versie 12 en bij bewaren worden ze versie 12.
+
+En 32 andere wijzigingen; zie Builds.md.
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261215.1929/Aldfaer-M26.12.15-Beta-20261215.1929.dmg" length="49024322" type="application/octet-stream" sparkle:edSignature="7LwTXf/NsSlKFXOc3auJF7u68Ew6BqtG3pODK+642Pwn8nlnKCZtetjZ1p/HezYnQxeTy2ujGDmJEItPpY43Aw=="></enclosure>
+            <aldfaer:sha256>19372f8274889e4084f86211b5a72c069ec19a568c34aff08463a8ba7aeb0061</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer M26.12.14 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Tue, 15 Dec 2026 00:07:21 +0100</pubDate>
@@ -206,6 +242,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YXhMUtz/2aL7yJxkyGMvI62JAZGciYvFTjd4zy2GlMg3S/daEjH501HAC/2o5F9ZA6U4+yFe6jvt1q+PP2pcCA==
-length: 23383
+edSignature: YAKyRKZJkE7mXSnZsSQ1jn58UDHHw6IMCRUr5NtiPar8SeElojuZqzaDOJe6Kp+wxRQysoKH1oXxl1F7z7dzDQ==
+length: 28233
 -->
