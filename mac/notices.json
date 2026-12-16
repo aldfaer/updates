@@ -1,5 +1,5 @@
 {
  "format": 1,
- "payload": "{\"format\":1,\"notices\":[{\"body\":{\"nl\":\"Dit is een test van de berichtenfunctie van Aldfaer Beta. Je hoeft niets te doen; het bericht verdwijnt vanzelf.\"},\"id\":\"test-2026-12-16\",\"phases\":[\"beta\"],\"title\":{\"nl\":\"Test van de berichtenfunctie\"},\"urgent\":false,\"validUntil\":\"2026-12-16\"}]}",
- "signature": "DuyUei/ZqGB69wKc/H80VF3lNq27ENuXy4MgjiC0u9LDMOzLBe/5Oskt3+QOmOixLiweekwPYFAFwtDlZWIcDQ=="
+ "payload": "{\"format\":1,\"notices\":[]}",
+ "signature": "ZjvvCBkPLlaBHvNdGKPZtvTzQ48jIUeN5iiIrJhu4Qa1mt8juS1gMMhn413bgx7obgIlFqdfq4VY6nScSq87DQ=="
 }
