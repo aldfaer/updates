@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T10:48:09+01:00",
+ "generated_at": "2026-12-16T12:49:49+01:00",
+ "vanaf": "2026-12-16",
  "bron": "GitHub: download_count van de DMG-bijlage van elke release in aldfaer/updates",
  "uitleg": "Downloads via de browser en updates via de app (Sparkle) halen hetzelfde bestand op en worden samen geteld. Alleen totalen per bestand; geen persoonsgegevens.",
- "totaal": 228,
+ "totaal": 12,
  "per_fase": {
-  "beta": 167,
-  "rc": 61
+  "beta": 12
  },
  "releases": [
   {
@@ -23,118 +23,6 @@
    "fase": "beta",
    "datum": "2026-12-16",
    "downloads": 6
-  },
-  {
-   "tag": "mac-20261215.1929",
-   "versie": "M26.12.15 Beta",
-   "build": "20261215.1929",
-   "fase": "beta",
-   "datum": "2026-12-15",
-   "downloads": 10
-  },
-  {
-   "tag": "mac-20261214.2300",
-   "versie": "M26.12.14 Beta",
-   "build": "20261214.2300",
-   "fase": "beta",
-   "datum": "2026-12-15",
-   "downloads": 10
-  },
-  {
-   "tag": "mac-20261214.1342",
-   "versie": "M26.12.14 Beta",
-   "build": "20261214.1342",
-   "fase": "beta",
-   "datum": "2026-12-14",
-   "downloads": 13
-  },
-  {
-   "tag": "mac-20261213.1840",
-   "versie": "M26.12.13 Beta",
-   "build": "20261213.1840",
-   "fase": "beta",
-   "datum": "2026-12-14",
-   "downloads": 12
-  },
-  {
-   "tag": "mac-20261213.1529",
-   "versie": "M26.12.13 Beta",
-   "build": "20261213.1529",
-   "fase": "beta",
-   "datum": "2026-12-13",
-   "downloads": 12
-  },
-  {
-   "tag": "mac-20261213.0933",
-   "versie": "M26.12.13 Beta",
-   "build": "20261213.0933",
-   "fase": "beta",
-   "datum": "2026-12-13",
-   "downloads": 14
-  },
-  {
-   "tag": "mac-20261212.2221",
-   "versie": "M26.12.12 Beta",
-   "build": "20261212.2221",
-   "fase": "beta",
-   "datum": "2026-12-12",
-   "downloads": 15
-  },
-  {
-   "tag": "mac-20261212.1951",
-   "versie": "M26.12.12 Beta",
-   "build": "20261212.1951",
-   "fase": "beta",
-   "datum": "2026-12-12",
-   "downloads": 17
-  },
-  {
-   "tag": "mac-20261211.0750",
-   "versie": "M26.12.11 Beta",
-   "build": "20261211.0750",
-   "fase": "beta",
-   "datum": "2026-12-11",
-   "downloads": 17
-  },
-  {
-   "tag": "mac-20261210.0000",
-   "versie": "M26.12.10 Beta",
-   "build": "20261210.0000",
-   "fase": "beta",
-   "datum": "2026-12-10",
-   "downloads": 17
-  },
-  {
-   "tag": "mac-20261209.1447",
-   "versie": "M26.12.09 Beta",
-   "build": "20261209.1447",
-   "fase": "beta",
-   "datum": "2026-12-09",
-   "downloads": 18
-  },
-  {
-   "tag": "mac-20261204.2037",
-   "versie": "12.1 RC",
-   "build": "20261204.2037",
-   "fase": "rc",
-   "datum": "2026-12-05",
-   "downloads": 20
-  },
-  {
-   "tag": "mac-20261203.2347",
-   "versie": "12.1 RC",
-   "build": "20261203.2347",
-   "fase": "rc",
-   "datum": "2026-12-04",
-   "downloads": 20
-  },
-  {
-   "tag": "mac-20261203.1328",
-   "versie": "12.1 RC",
-   "build": "20261203.1328",
-   "fase": "rc",
-   "datum": "2026-12-03",
-   "downloads": 21
   }
  ]
 }
