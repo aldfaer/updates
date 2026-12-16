@@ -166,43 +166,36 @@ html.kerst .kerst-deco { display:block; position:fixed; inset:0; z-index:-1; poi
 <p class="lead">Aldfaer Beta is de vroege testversie van Aldfaer voor macOS, met de nieuwste wijzigingen. Het is een aparte app naast Aldfaer, met eigen instellingen. Download de schijfkopie (DMG), open hem en sleep Aldfaer Beta naar Programma's.</p>
 <section class="release rc beta">
   <h2>Beta (testversie)</h2>
-  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261216.0513/Aldfaer-M26.12.16-Beta-20261216.0513.dmg">Download Aldfaer-M26.12.16-Beta-20261216.0513.dmg</a></p>
-  <dl><div><dt>Versie</dt><dd>M26.12.16 Beta (build 20261216.0513)</dd></div>
+  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261216.0750/Aldfaer-M26.12.16-Beta-20261216.0750.dmg">Download Aldfaer-M26.12.16-Beta-20261216.0750.dmg</a></p>
+  <dl><div><dt>Versie</dt><dd>M26.12.16 Beta (build 20261216.0750)</dd></div>
 <div><dt>Datum</dt><dd>16 december 2026</dd></div>
 <div><dt>Vereist</dt><dd>macOS 14.0 of nieuwer</dd></div>
 <div><dt>Grootte</dt><dd>54.6 MB</dd></div>
-<div><dt>SHA-256</dt><dd><code class="sha">609d7bd7249634d0a774375679456ff76dd75dad07390756a6debd67f511bd7e</code></dd></div></dl>
+<div><dt>SHA-256</dt><dd><code class="sha">e87b880f57dd3ceb62ddb0ee5365400dccc8a8b16e989a41a09eeeb504f13ae4</code></dd></div></dl>
   <details open><summary>Wat is er nieuw</summary>
 <h3>Aldfaer M26.12.16 Beta</h3>
-<h5><span aria-hidden="true">✨</span> Nieuw</h5>
-<ul>
-<li>⌃⌘F zet een venster schermvullend en weer terug, net als fn-F (de toets die het menu Weergave › Schakel schermvullende weergave in toont); zo werken beide toetsen, zoals in Safari.</li>
-</ul>
 <h5><span aria-hidden="true">🔄</span> Gewijzigd</h5>
 <ul>
-<li>Houd je Control ingedrukt boven een persoon, dan verschijnt het gele kaartje met de samenvatting nu ook boven de panelen Ouders, Partners, Kinderen en Gezin van het hoofdvenster, op het tabblad Verwanten en in de vensters Zoekresultaat, Groepen (de personen van een groep), Onderhoud (personen die een tekst gebruiken), Controle en de kwartierlijsten van Verwantschap; Control+Shift opent het venster Samenvatting van die persoon (#489).</li>
-<li>Aldfaer Beta levert nu de bètaversie van de bonusrapporten mee (Bonus rapporten 12.04 bèta van 12-12-2026, kanaal bonus_beta.html), zoals de bètafase in Windows; Aldfaer RC en Aldfaer houden de gewone versie 12.06 (#277).</li>
-<li>Het venster Aldfaer › Gebruiksvoorwaarden… heeft geen oranje balk "CONCEPT" meer, de korte tekst onderaan het informatievenster begint met "Gebruiksvoorwaarden" (zonder "(concept)") en de slotregel van de volledige voorwaarden luidt "Gebruiksvoorwaarden van 22 november 2026, horend bij Aldfaer voor Mac …" (Engels: "Terms of Use of 22 November 2026, …"), in alle programmatalen (#127).</li>
-<li>De open plekken tussen vierkante haken zijn uit de Gebruiksvoorwaarden gehaald (Kamer van Koophandel-nummer nog controleren, datum van de toestemming, bevestiging door de auteurs van de Bonus rapporten, contactadres) (#127).</li>
-<li>De Teststamboom (testbestand) bevat nu ook elk veld van het persoons- en relatierecord dat Windows kan vastleggen: de overige uitsluitingen van Controleer gegevens, personen uit een GEDCOM-import, data voor Christus en met onbekend jaar, alle datumvarianten bij relaties, relaties van hetzelfde geslacht, een partner van onbekend geslacht en hetzelfde paar twee keer; de negen grafische standaardrapporten worden erop getest (#467).</li>
+<li>De fase van de app bepaalt de bonusset; een set uit een ander kanaal wordt vervangen (#326).</li>
+<li>In de gebruiksvoorwaarden (Aldfaer › Gebruiksvoorwaarden…, Nederlands en Engels) vervalt artikel 9 (Verbondenheid); het oude artikel 10 (Algemeen) is nu artikel 9 (#127).</li>
 </ul>
 <h5><span aria-hidden="true">🔧</span> Opgelost</h5>
 <ul>
-<li>Staat er een internetadres (www.… of http…) in een notitie of bronveld, dan toont de muis erboven nu de hint "⌘-klik voor koppeling naar …", zoals de Ctrl+klik-hint in Windows; de notitievelden onder Persoon, Geboorte, Huwelijk en Overlijden herkennen het adres nu ook (#490).</li>
-<li>In Help › Versiebeheer invoegtoepassingen bleef de knop Installeer na het bijwerken actief terwijl er niets meer te installeren was.</li>
-<li>De informatiepagina in Versiebeheer invoegtoepassingen volgt de donkere weergave waar dat kan: de rand rond de pagina volgt het venster; de pagina zelf houdt de kleuren die aldfaer.net vastlegt (witte en cyaan tabelcellen, blauwe links), omdat die anders onleesbaar worden.</li>
+<li>Na <strong>Weergave › Grotere tekst</strong> (⌘+) voorbij 16 punt verdwenen alle knoppen uit de knoppenbalk, en ⌘0 bracht ze niet terug (alleen het venster sluiten en weer openen).</li>
+<li>Werd het venster groter gemaakt of schermvullend, dan bleven groepen knoppen achter » staan terwijl er rechts nog veel ruimte was; ze kwamen pas in een veel breder venster terug (#296).</li>
 </ul>
   </details>
 </section>
 <section>
 <h2>Download controleren</h2>
 <p>Elke DMG is ondertekend met een Developer ID en door Apple genotariseerd. Controle in Terminal:</p>
-<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.16-Beta-20261216.0513.dmg
-spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.16-Beta-20261216.0513.dmg</pre>
+<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.16-Beta-20261216.0750.dmg
+spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.16-Beta-20261216.0750.dmg</pre>
 <p>Het eerste getal moet gelijk zijn aan de SHA-256 hierboven; de tweede opdracht moet <code>accepted</code> en <code>source=Notarized Developer ID</code> melden.</p>
 <p>Updates die de app zelf ophaalt, worden bovendien gecontroleerd met een eigen digitale handtekening (EdDSA) voordat ze worden geïnstalleerd.</p>
 </section>
 <section><h2>Eerdere versies</h2><table><thead><tr><th>Versie</th><th>Build</th><th>Datum</th><th></th></tr></thead><tbody>
+<tr><td>M26.12.16 Beta</td><td>20261216.0513</td><td>16 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261216.0513/Aldfaer-M26.12.16-Beta-20261216.0513.dmg">DMG</a></td></tr>
 <tr><td>M26.12.15 Beta</td><td>20261215.1929</td><td>15 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261215.1929/Aldfaer-M26.12.15-Beta-20261215.1929.dmg">DMG</a></td></tr>
 <tr><td>M26.12.14 Beta</td><td>20261214.2300</td><td>15 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261214.2300/Aldfaer-M26.12.14-Beta-20261214.2300.dmg">DMG</a></td></tr>
 <tr><td>M26.12.14 Beta</td><td>20261214.1342</td><td>14 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261214.1342/Aldfaer-M26.12.14-Beta-20261214.1342.dmg">DMG</a></td></tr>

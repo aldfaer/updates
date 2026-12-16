@@ -9,6 +9,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>Aldfaer M26.12.16 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Wed, 16 Dec 2026 08:14:31 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261216.0750</sparkle:version>
+            <sparkle:shortVersionString>M26.12.16 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.16 Beta
+
+### Gewijzigd
+
+- De fase van de app bepaalt de bonusset; een set uit een ander kanaal wordt vervangen (#326).
+- In de gebruiksvoorwaarden (Aldfaer › Gebruiksvoorwaarden…, Nederlands en Engels) vervalt artikel 9 (Verbondenheid); het oude artikel 10 (Algemeen) is nu artikel 9 (#127).
+
+### Opgelost
+
+- Na **Weergave › Grotere tekst** (⌘+) voorbij 16 punt verdwenen alle knoppen uit de knoppenbalk, en ⌘0 bracht ze niet terug (alleen het venster sluiten en weer openen).
+- Werd het venster groter gemaakt of schermvullend, dan bleven groepen knoppen achter » staan terwijl er rechts nog veel ruimte was; ze kwamen pas in een veel breder venster terug (#296).
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261216.0750/Aldfaer-M26.12.16-Beta-20261216.0750.dmg" length="54581640" type="application/octet-stream" sparkle:edSignature="wFVDVBiDPe22e23ApFFNKgeTSZHJKb9LFFkGGVDXt5nW4cWtkPSup0tS4widHDLeGqgfBlFyc7ThbXRUepf5BQ=="></enclosure>
+            <aldfaer:sha256>e87b880f57dd3ceb62ddb0ee5365400dccc8a8b16e989a41a09eeeb504f13ae4</aldfaer:sha256>
+        </item>
+        <item>
+            <title>Aldfaer M26.12.16 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Wed, 16 Dec 2026 06:31:25 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261216.0513</sparkle:version>
@@ -273,6 +296,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: D9uYPOERMR2ydXy+RCNgrZxKwD22EZY49mcFKFUjtmrX35tvHebfZH5f+Jc0mbPOANSLSniuvNNnh/97FruXDQ==
-length: 31901
+edSignature: vAgNca4ryc65RnL429AAJo1jUMyA/7UA7dQBHZp95i2WqNPHYGts1ro/YasZIEL8R0QzLzXD9gz6LqZ3U3xLBQ==
+length: 33579
 -->
