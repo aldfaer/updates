@@ -166,47 +166,44 @@ html.kerst .kerst-deco { display:block; position:fixed; inset:0; z-index:-1; poi
 <p class="lead">Aldfaer Beta is de vroege testversie van Aldfaer voor macOS, met de nieuwste wijzigingen. Het is een aparte app naast Aldfaer, met eigen instellingen. Download de schijfkopie (DMG), open hem en sleep Aldfaer Beta naar Programma's.</p>
 <section class="release rc beta">
   <h2>Beta (testversie)</h2>
-  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261215.1929/Aldfaer-M26.12.15-Beta-20261215.1929.dmg">Download Aldfaer-M26.12.15-Beta-20261215.1929.dmg</a></p>
-  <dl><div><dt>Versie</dt><dd>M26.12.15 Beta (build 20261215.1929)</dd></div>
-<div><dt>Datum</dt><dd>15 december 2026</dd></div>
+  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261216.0513/Aldfaer-M26.12.16-Beta-20261216.0513.dmg">Download Aldfaer-M26.12.16-Beta-20261216.0513.dmg</a></p>
+  <dl><div><dt>Versie</dt><dd>M26.12.16 Beta (build 20261216.0513)</dd></div>
+<div><dt>Datum</dt><dd>16 december 2026</dd></div>
 <div><dt>Vereist</dt><dd>macOS 14.0 of nieuwer</dd></div>
-<div><dt>Grootte</dt><dd>49.0 MB</dd></div>
-<div><dt>SHA-256</dt><dd><code class="sha">19372f8274889e4084f86211b5a72c069ec19a568c34aff08463a8ba7aeb0061</code></dd></div></dl>
+<div><dt>Grootte</dt><dd>54.6 MB</dd></div>
+<div><dt>SHA-256</dt><dd><code class="sha">609d7bd7249634d0a774375679456ff76dd75dad07390756a6debd67f511bd7e</code></dd></div></dl>
   <details open><summary>Wat is er nieuw</summary>
-<h3>Aldfaer M26.12.15 Beta</h3>
+<h3>Aldfaer M26.12.16 Beta</h3>
 <h5>Nieuw</h5>
 <ul>
-<li>Een andere taal gaat meteen in, zoals in Windows: na een keuze in Instellingen › Algemeen › Taal (of Aanspreekvorm, of "Ja" bij de vraag van Extra › Taal) volgen de menu's, alle open vensters, de knoppenbalk, de kolomkoppen en wat VoiceOver zegt de nieuwe taal, zonder Aldfaer opnieuw te starten (#466).</li>
-<li>Stambomen van <strong>Aldfaer 6</strong> openen.</li>
-<li>Bij het starten meldt Aldfaer, zoals Windows, hooguit één keer per dag als er van een geïnstalleerde invoegtoepassing een nieuwere versie is ("Nieuwe versie beschikbaar", met Bijwerken… en Annuleer); uit te zetten in Instellingen › Algemeen › Bij het starten (standaard aan) (#460).</li>
-<li><strong>Help › Versiebeheer Aldfaer…</strong> (op dezelfde plek als in Windows) toont welke versies je hebt: Aldfaer zelf (versie met buildnummer en of het een Beta-versie, Release Candidate of definitieve versie is), de handleiding (datum "Laatst bijgewerkt"), de Rapporten (Aldfaer-sjablonen) en de Bonus rapporten (geïnstalleerd tegenover meegeleverd, met een waarschuwing als de meegeleverde versie nieuwer is) (#313).</li>
+<li>⌃⌘F zet een venster schermvullend en weer terug, net als fn-F (de toets die het menu Weergave › Schakel schermvullende weergave in toont); zo werken beide toetsen, zoals in Safari.</li>
 </ul>
 <h5>Gewijzigd</h5>
 <ul>
-<li>De vragen aan aldfaer.net voor invoegtoepassingen (versiebestanden, informatiepagina, pakket) sturen geen app-versie, macOS-versie of taallijst meer mee (alleen "Aldfaer"); Gebruiksvoorwaarden, Informatie, handleiding en de privacytekst van de website zeggen nu precies wat er meegaat.</li>
-<li>Bij het opstarten kijkt Aldfaer, zoals Windows, alleen naar invoegtoepassingen met <code>checkautoupdate = true</code>; een start zonder internet telt niet als de controle van die dag, en een melding die nog niet getoond was komt bij de volgende start die dag terug; de melding wacht zolang je in een tekstveld typt.</li>
-<li>Een nieuwere versie van een invoegtoepassing die voor een nieuwere Aldfaer gemaakt is, wordt niet meer aangeboden (niet vet, geen melding, Installeer weigert); onder de lijst staat dat die versie hier niet geïnstalleerd kan worden, zoals Windows.</li>
-<li>Na het omzetten van een Aldfaer 6-stamboom met letters als é of ë zegt Aldfaer in één zin dat de teksten als West-Europees (Windows-1252) gelezen zijn; handleiding en PARITEIT beschrijven de tekenset nu juist.</li>
-<li>Een taalwissel wacht ook op een veld waarin je typt in Instellingen of een ander venster, zodat getypte cijfers niet verdwijnen.</li>
-<li>De notitie onder Taal en Aanspreekvorm zegt nu waarop de keuze wacht: een dialoogvenster of veld, Opslaan (Windows-profiel), of, als Aldfaer in een andere taal is gestart dan je keuze, de nieuwe knop Gebruik nu.</li>
-<li>De GEDCOM-export schrijft verwijzingsnummers vanaf 2^31 als negatief getal, net als Windows, zodat beide exports gelijk zijn.</li>
-<li>Dat GEDCOM heen en terug een gat laat in de volgorde van materiaal (een niet openbare materiaalkoppeling wordt niet geëxporteerd), is nu vastgelegd als gelijk aan Windows.</li>
-<li>Het inlezen van stambomen van Aldfaer 7 is vergeleken met een echte omzetting door Aldfaer 8.0 voor Windows (de Oranje-stamboom): de inhoud is gelijk, de enige byteverschillen zijn verklaard; een nieuwe test legt vast dat een GEDCOM-export met het privacyfilter de geopende stamboom en het bestand niet verandert, ook niet na het uitzetten van het filter en Bestandscontrole en -reparatie.</li>
-<li>Nieuwe verzonnen Teststamboom voor de vergelijking van rapporten, GEDCOM en bestanden met Windows (129 personen, 16 generaties, alle rollen, feitsoorten, relatievormen, soorten kinderen en datumvarianten), met een hulpprogramma dat hem steeds gelijk opnieuw maakt en tests die de dekking bewaken; nog niet in Windows geopend (#467).</li>
-<li>Stambomen van Aldfaer 8 en 9 zijn nu getest met echte bestanden (de Oranje-stamboom, bewaard door Aldfaer 8.0 en 9.0): ze openen zonder omzetting, Controleer bestand vindt niets, de inhoud is gelijk aan dezelfde stamboom in versie 12 en bij bewaren worden ze versie 12.</li>
+<li>Houd je Control ingedrukt boven een persoon, dan verschijnt het gele kaartje met de samenvatting nu ook boven de panelen Ouders, Partners, Kinderen en Gezin van het hoofdvenster, op het tabblad Verwanten en in de vensters Zoekresultaat, Groepen (de personen van een groep), Onderhoud (personen die een tekst gebruiken), Controle en de kwartierlijsten van Verwantschap; Control+Shift opent het venster Samenvatting van die persoon (#489).</li>
+<li>Aldfaer Beta levert nu de bètaversie van de bonusrapporten mee (Bonus rapporten 12.04 bèta van 12-12-2026, kanaal bonus_beta.html), zoals de bètafase in Windows; Aldfaer RC en Aldfaer houden de gewone versie 12.06 (#277).</li>
+<li>Het venster Aldfaer › Gebruiksvoorwaarden… heeft geen oranje balk "CONCEPT" meer, de korte tekst onderaan het informatievenster begint met "Gebruiksvoorwaarden" (zonder "(concept)") en de slotregel van de volledige voorwaarden luidt "Gebruiksvoorwaarden van 22 november 2026, horend bij Aldfaer voor Mac …" (Engels: "Terms of Use of 22 November 2026, …"), in alle programmatalen (#127).</li>
+<li>De open plekken tussen vierkante haken zijn uit de Gebruiksvoorwaarden gehaald (Kamer van Koophandel-nummer nog controleren, datum van de toestemming, bevestiging door de auteurs van de Bonus rapporten, contactadres) (#127).</li>
+<li>De Teststamboom (testbestand) bevat nu ook elk veld van het persoons- en relatierecord dat Windows kan vastleggen: de overige uitsluitingen van Controleer gegevens, personen uit een GEDCOM-import, data voor Christus en met onbekend jaar, alle datumvarianten bij relaties, relaties van hetzelfde geslacht, een partner van onbekend geslacht en hetzelfde paar twee keer; de negen grafische standaardrapporten worden erop getest (#467).</li>
 </ul>
-<p>En 32 andere wijzigingen; zie Builds.md.</p>
+<h5>Opgelost</h5>
+<ul>
+<li>Staat er een internetadres (www.… of http…) in een notitie of bronveld, dan toont de muis erboven nu de hint "⌘-klik voor koppeling naar …", zoals de Ctrl+klik-hint in Windows; de notitievelden onder Persoon, Geboorte, Huwelijk en Overlijden herkennen het adres nu ook (#490).</li>
+<li>In Help › Versiebeheer invoegtoepassingen bleef de knop Installeer na het bijwerken actief terwijl er niets meer te installeren was.</li>
+<li>De informatiepagina in Versiebeheer invoegtoepassingen volgt de donkere weergave waar dat kan: de rand rond de pagina volgt het venster; de pagina zelf houdt de kleuren die aldfaer.net vastlegt (witte en cyaan tabelcellen, blauwe links), omdat die anders onleesbaar worden.</li>
+</ul>
   </details>
 </section>
 <section>
 <h2>Download controleren</h2>
 <p>Elke DMG is ondertekend met een Developer ID en door Apple genotariseerd. Controle in Terminal:</p>
-<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.15-Beta-20261215.1929.dmg
-spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.15-Beta-20261215.1929.dmg</pre>
+<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.16-Beta-20261216.0513.dmg
+spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.16-Beta-20261216.0513.dmg</pre>
 <p>Het eerste getal moet gelijk zijn aan de SHA-256 hierboven; de tweede opdracht moet <code>accepted</code> en <code>source=Notarized Developer ID</code> melden.</p>
 <p>Updates die de app zelf ophaalt, worden bovendien gecontroleerd met een eigen digitale handtekening (EdDSA) voordat ze worden geïnstalleerd.</p>
 </section>
 <section><h2>Eerdere versies</h2><table><thead><tr><th>Versie</th><th>Build</th><th>Datum</th><th></th></tr></thead><tbody>
+<tr><td>M26.12.15 Beta</td><td>20261215.1929</td><td>15 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261215.1929/Aldfaer-M26.12.15-Beta-20261215.1929.dmg">DMG</a></td></tr>
 <tr><td>M26.12.14 Beta</td><td>20261214.2300</td><td>15 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261214.2300/Aldfaer-M26.12.14-Beta-20261214.2300.dmg">DMG</a></td></tr>
 <tr><td>M26.12.14 Beta</td><td>20261214.1342</td><td>14 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261214.1342/Aldfaer-M26.12.14-Beta-20261214.1342.dmg">DMG</a></td></tr>
 <tr><td>M26.12.13 Beta</td><td>20261213.1840</td><td>14 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261213.1840/Aldfaer-M26.12.13-Beta-20261213.1840.dmg">DMG</a></td></tr>

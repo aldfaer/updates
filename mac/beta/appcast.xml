@@ -7,6 +7,37 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer Beta voor Mac</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer M26.12.16 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Wed, 16 Dec 2026 06:31:25 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261216.0513</sparkle:version>
+            <sparkle:shortVersionString>M26.12.16 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.16 Beta
+
+### Nieuw
+
+- ⌃⌘F zet een venster schermvullend en weer terug, net als fn-F (de toets die het menu Weergave › Schakel schermvullende weergave in toont); zo werken beide toetsen, zoals in Safari.
+
+### Gewijzigd
+
+- Houd je Control ingedrukt boven een persoon, dan verschijnt het gele kaartje met de samenvatting nu ook boven de panelen Ouders, Partners, Kinderen en Gezin van het hoofdvenster, op het tabblad Verwanten en in de vensters Zoekresultaat, Groepen (de personen van een groep), Onderhoud (personen die een tekst gebruiken), Controle en de kwartierlijsten van Verwantschap; Control+Shift opent het venster Samenvatting van die persoon (#489).
+- Aldfaer Beta levert nu de bètaversie van de bonusrapporten mee (Bonus rapporten 12.04 bèta van 12-12-2026, kanaal bonus_beta.html), zoals de bètafase in Windows; Aldfaer RC en Aldfaer houden de gewone versie 12.06 (#277).
+- Het venster Aldfaer › Gebruiksvoorwaarden… heeft geen oranje balk "CONCEPT" meer, de korte tekst onderaan het informatievenster begint met "Gebruiksvoorwaarden" (zonder "(concept)") en de slotregel van de volledige voorwaarden luidt "Gebruiksvoorwaarden van 22 november 2026, horend bij Aldfaer voor Mac …" (Engels: "Terms of Use of 22 November 2026, …"), in alle programmatalen (#127).
+- De open plekken tussen vierkante haken zijn uit de Gebruiksvoorwaarden gehaald (Kamer van Koophandel-nummer nog controleren, datum van de toestemming, bevestiging door de auteurs van de Bonus rapporten, contactadres) (#127).
+- De Teststamboom (testbestand) bevat nu ook elk veld van het persoons- en relatierecord dat Windows kan vastleggen: de overige uitsluitingen van Controleer gegevens, personen uit een GEDCOM-import, data voor Christus en met onbekend jaar, alle datumvarianten bij relaties, relaties van hetzelfde geslacht, een partner van onbekend geslacht en hetzelfde paar twee keer; de negen grafische standaardrapporten worden erop getest (#467).
+
+### Opgelost
+
+- Staat er een internetadres (www.… of http…) in een notitie of bronveld, dan toont de muis erboven nu de hint "⌘-klik voor koppeling naar …", zoals de Ctrl+klik-hint in Windows; de notitievelden onder Persoon, Geboorte, Huwelijk en Overlijden herkennen het adres nu ook (#490).
+- In Help › Versiebeheer invoegtoepassingen bleef de knop Installeer na het bijwerken actief terwijl er niets meer te installeren was.
+- De informatiepagina in Versiebeheer invoegtoepassingen volgt de donkere weergave waar dat kan: de rand rond de pagina volgt het venster; de pagina zelf houdt de kleuren die aldfaer.net vastlegt (witte en cyaan tabelcellen, blauwe links), omdat die anders onleesbaar worden.
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261216.0513/Aldfaer-M26.12.16-Beta-20261216.0513.dmg" length="54578240" type="application/octet-stream" sparkle:edSignature="n+3nWfQSunyqGsh3LYHzBQVwJYRp1vPQ+H/tl9dG3F9GszlTXsVNGMaSU2EarHabyStwVR19xniRzSvzcMGZCg=="></enclosure>
+            <aldfaer:sha256>609d7bd7249634d0a774375679456ff76dd75dad07390756a6debd67f511bd7e</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer M26.12.15 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Tue, 15 Dec 2026 19:54:53 +0100</pubDate>
@@ -242,6 +273,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YAKyRKZJkE7mXSnZsSQ1jn58UDHHw6IMCRUr5NtiPar8SeElojuZqzaDOJe6Kp+wxRQysoKH1oXxl1F7z7dzDQ==
-length: 28233
+edSignature: D9uYPOERMR2ydXy+RCNgrZxKwD22EZY49mcFKFUjtmrX35tvHebfZH5f+Jc0mbPOANSLSniuvNNnh/97FruXDQ==
+length: 31901
 -->
