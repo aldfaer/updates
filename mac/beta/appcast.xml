@@ -9,6 +9,25 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>Aldfaer M26.12.16 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Thu, 17 Dec 2026 04:08:14 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261216.2204</sparkle:version>
+            <sparkle:shortVersionString>M26.12.16 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.16 Beta
+
+### Opgelost
+
+- 'Bonus updates' in Aldfaer Beta en Aldfaer RC kiest nu de pagina van de eigen fase (bèta- of RC-overzicht in plaats van dat van de gewone versie) (#517).
+- Na een GEDCOM-import krijgt een kind bij beide ouders hetzelfde volgnummer (het persoonsnummer, zoals in Windows), zodat verschuiven van kinderen of kinderen overnemen geen "Volgnummers kinderen gelijk" meer oplevert in Controleer gegevens (#521).
+- Houd je ⌘ ingedrukt bij een klik op een standaardrapport in de knoppenbalk van het hoofdvenster (Voorgeslacht, Persoonskaart, Nageslacht), dan blijft het rapportvenster met de meldingen nu ook staan, zoals bij de andere startpunten; eerder nam de knoppenbalk de ⌘-klik op als het verslepen van de knop (#280).
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261216.2204/Aldfaer-M26.12.16-Beta-20261216.2204.dmg" length="54581446" type="application/octet-stream" sparkle:edSignature="DDqJtkiIHlm6AN8BUJqQtJ3JbPAH1L/M208VZ8hdLvUPOy8yLhyMwTm2P6PCpTNHxoPrforkPk7hMlvl+gsaBg=="></enclosure>
+            <aldfaer:sha256>7e7b0b47e217cfc9c7b3b6efb21a0e42b2c804fb0c435107b823464c388c13ec</aldfaer:sha256>
+        </item>
+        <item>
+            <title>Aldfaer M26.12.16 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Wed, 16 Dec 2026 08:14:31 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261216.0750</sparkle:version>
@@ -296,6 +315,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: vAgNca4ryc65RnL429AAJo1jUMyA/7UA7dQBHZp95i2WqNPHYGts1ro/YasZIEL8R0QzLzXD9gz6LqZ3U3xLBQ==
-length: 33579
+edSignature: lyZNDkQvR6RAo+s5uyBGDvvG6BUNtIGtcenLi8f26L3c6pUDpTl6yNPlTrZ78VZhO4yNH9whqekS8ARhde4uDw==
+length: 35327
 -->

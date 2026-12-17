@@ -166,35 +166,33 @@ html.kerst .kerst-deco { display:block; position:fixed; inset:0; z-index:-1; poi
 <p class="lead">Aldfaer Beta is de vroege testversie van Aldfaer voor macOS, met de nieuwste wijzigingen. Het is een aparte app naast Aldfaer, met eigen instellingen. Download de schijfkopie (DMG), open hem en sleep Aldfaer Beta naar Programma's.</p>
 <section class="release rc beta">
   <h2>Beta (testversie)</h2>
-  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261216.0750/Aldfaer-M26.12.16-Beta-20261216.0750.dmg">Download Aldfaer-M26.12.16-Beta-20261216.0750.dmg</a></p>
-  <dl><div><dt>Versie</dt><dd>M26.12.16 Beta (build 20261216.0750)</dd></div>
-<div><dt>Datum</dt><dd>16 december 2026</dd></div>
+  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261216.2204/Aldfaer-M26.12.16-Beta-20261216.2204.dmg">Download Aldfaer-M26.12.16-Beta-20261216.2204.dmg</a></p>
+  <dl><div><dt>Versie</dt><dd>M26.12.16 Beta (build 20261216.2204)</dd></div>
+<div><dt>Datum</dt><dd>17 december 2026</dd></div>
 <div><dt>Vereist</dt><dd>macOS 14.0 of nieuwer</dd></div>
 <div><dt>Grootte</dt><dd>54.6 MB</dd></div>
-<div><dt>SHA-256</dt><dd><code class="sha">e87b880f57dd3ceb62ddb0ee5365400dccc8a8b16e989a41a09eeeb504f13ae4</code></dd></div></dl>
+<div><dt>SHA-256</dt><dd><code class="sha">7e7b0b47e217cfc9c7b3b6efb21a0e42b2c804fb0c435107b823464c388c13ec</code></dd></div></dl>
   <details open><summary>Wat is er nieuw</summary>
 <h3>Aldfaer M26.12.16 Beta</h3>
-<h5><span aria-hidden="true">🔄</span> Gewijzigd</h5>
-<ul>
-<li>De fase van de app bepaalt de bonusset; een set uit een ander kanaal wordt vervangen (#326).</li>
-<li>In de gebruiksvoorwaarden (Aldfaer › Gebruiksvoorwaarden…, Nederlands en Engels) vervalt artikel 9 (Verbondenheid); het oude artikel 10 (Algemeen) is nu artikel 9 (#127).</li>
-</ul>
 <h5><span aria-hidden="true">🔧</span> Opgelost</h5>
 <ul>
-<li>Na <strong>Weergave › Grotere tekst</strong> (⌘+) voorbij 16 punt verdwenen alle knoppen uit de knoppenbalk, en ⌘0 bracht ze niet terug (alleen het venster sluiten en weer openen).</li>
-<li>Werd het venster groter gemaakt of schermvullend, dan bleven groepen knoppen achter » staan terwijl er rechts nog veel ruimte was; ze kwamen pas in een veel breder venster terug (#296).</li>
+<li>'Bonus updates' in Aldfaer Beta en Aldfaer RC kiest nu de pagina van de eigen fase (bèta- of RC-overzicht in plaats van dat van de gewone versie) (#517).</li>
+<li>Na een GEDCOM-import krijgt een kind bij beide ouders hetzelfde volgnummer (het persoonsnummer, zoals in Windows), zodat verschuiven van kinderen of kinderen overnemen geen "Volgnummers kinderen gelijk" meer oplevert in Controleer gegevens (#521).</li>
+<li>Houd je ⌘ ingedrukt bij een klik op een standaardrapport in de knoppenbalk van het hoofdvenster (Voorgeslacht, Persoonskaart, Nageslacht), dan blijft het rapportvenster met de meldingen nu ook staan, zoals bij de andere startpunten; eerder nam de knoppenbalk de ⌘-klik op als het verslepen van de knop (#280).</li>
 </ul>
   </details>
 </section>
 <section>
 <h2>Download controleren</h2>
 <p>Elke DMG is ondertekend met een Developer ID en door Apple genotariseerd. Controle in Terminal:</p>
-<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.16-Beta-20261216.0750.dmg
-spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.16-Beta-20261216.0750.dmg</pre>
+<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.16-Beta-20261216.2204.dmg
+spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.16-Beta-20261216.2204.dmg</pre>
 <p>Het eerste getal moet gelijk zijn aan de SHA-256 hierboven; de tweede opdracht moet <code>accepted</code> en <code>source=Notarized Developer ID</code> melden.</p>
 <p>Updates die de app zelf ophaalt, worden bovendien gecontroleerd met een eigen digitale handtekening (EdDSA) voordat ze worden geïnstalleerd.</p>
 </section>
-
+<section><h2>Eerdere versies</h2><table><thead><tr><th>Versie</th><th>Build</th><th>Datum</th><th></th></tr></thead><tbody>
+<tr><td>M26.12.16 Beta</td><td>20261216.0750</td><td>16 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261216.0750/Aldfaer-M26.12.16-Beta-20261216.0750.dmg">DMG</a></td></tr>
+</tbody></table></section>
 <footer><p>Updatefeed voor de app: <a href="https://updates.aldfaer.net/mac/beta/appcast.xml">https://updates.aldfaer.net/mac/beta/appcast.xml</a>. Aldfaer Beta krijgt via deze feed alleen zijn eigen nieuwe versies; een nieuwere versie van een andere app meldt hij met een link naar de pagina van die app.</p>
 <p class="voet-statistiek"><a href="../statistieken/">Downloadstatistieken</a></p><div class="kerst-keuze" id="kerst-keuze" hidden><button type="button" class="kerst-schakel" id="kerst-knop" role="switch" aria-checked="false" aria-label="Kerstthema"><svg class="kerst-icoon" aria-hidden="true" focusable="false" viewBox="0 0 24 32"><path d="M12 1 5 11h4l-5 7h4.5L3 26h18l-5.5-8H20l-5-7h4z" fill="currentColor"/><rect x="10" y="26" width="4" height="5" fill="currentColor"/></svg><span class="kerst-tekst">Kerstthema</span><span class="kerst-baan" aria-hidden="true"><span class="kerst-knop-rond"></span></span></button></div></footer>
 </main>
