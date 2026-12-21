@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss xmlns:aldfaer="https://updates.aldfaer.net/xml-namespaces/aldfaer" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Aldfaer Beta voor Linux (x64)</title>
+        <link>https://updates.aldfaer.net/linux/</link>
+        <description>Updates van Aldfaer Beta voor Linux (x64)</description>
+        <language>nl</language>
+        <item>
+            <title>Aldfaer L26.12.21 Beta</title>
+            <link>https://updates.aldfaer.net/linux/</link>
+            <pubDate>Mon, 21 Dec 2026 16:31:22 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261221.1551</sparkle:version>
+            <sparkle:shortVersionString>L26.12.21 Beta</sparkle:shortVersionString>
+            <description sparkle:format="markdown"><![CDATA[### Nieuw
+
+- Eerste interne testversie van **Aldfaer Beta** voor Windows (x64 en ARM) en Linux (x64) met een installatieprogramma.
+- Aldfaer Beta zoekt bij het starten zelf naar nieuwe versies (uit te zetten via **Extra › Automatisch zoeken naar updates**); **Help › Controleren op updates…** zoekt meteen.
+- Deze versie leest stambomen en maakt rapporten; bewerken komt later.]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/linux-20261221.1551/Aldfaer-Beta-L26.12.21-20261221.1551-x64.tar.gz" length="48904701" type="application/octet-stream" sparkle:edSignature="MjxGRO2FrJzjxtlqWP1kahOvEhv0r8TR2P7dhycLs2slEfkLWQUTF+Nn3kESV39hDhgRUBd9lzjyoa/BAXkcDw==" />
+            <aldfaer:sha256>5be3c2602845cf8daa88eb3cdac2efd5872845dd948d6bd10d14c029e8aacaef</aldfaer:sha256>
+        </item>
+    </channel>
+</rss>
