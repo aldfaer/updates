@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss xmlns:aldfaer="https://updates.aldfaer.net/xml-namespaces/aldfaer" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Aldfaer Beta voor Windows op ARM (arm64)</title>
+        <link>https://updates.aldfaer.net/win/</link>
+        <description>Updates van Aldfaer Beta voor Windows op ARM (arm64)</description>
+        <language>nl</language>
+        <item>
+            <title>Aldfaer W26.12.21 Beta</title>
+            <link>https://updates.aldfaer.net/win/</link>
+            <pubDate>Mon, 21 Dec 2026 16:31:04 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261221.1551</sparkle:version>
+            <sparkle:shortVersionString>W26.12.21 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.0.17763</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Nieuw
+
+- Eerste interne testversie van **Aldfaer Beta** voor Windows (x64 en ARM) en Linux (x64) met een installatieprogramma.
+- Aldfaer Beta zoekt bij het starten zelf naar nieuwe versies (uit te zetten via **Extra › Automatisch zoeken naar updates**); **Help › Controleren op updates…** zoekt meteen.
+- Deze versie leest stambomen en maakt rapporten; bewerken komt later.]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/win-20261221.1551/Aldfaer-Beta-W26.12.21-20261221.1551-arm64-setup.exe" length="35252255" type="application/octet-stream" sparkle:edSignature="dD+fF1zKLZw7ct+AvUJ3I/IqBQpwTO8hG7qwMlQDazbP/8XYrFJtIat0UX7/o1U3/ddQAhoTaxgSD7YU2U7CAw==" />
+            <aldfaer:sha256>b516d91430cc31534012a8e1a549581a22247d3f5f67f1daab1b4321daa066c3</aldfaer:sha256>
+        </item>
+    </channel>
+</rss>
