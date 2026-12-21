@@ -37,11 +37,15 @@ footer { color:var(--muted); font-size:.9em; margin-top:2rem; }
 .test-warning p { margin:.15rem 0; }
 </style>
 <script>
-/* Kerstversie of updates.aldfaer.net (inlined in <head> of every generated page by scripts/appcast.py; tests: node scripts/kerst/kerst-test.js).
-   Window: START..END inclusive, Europe/Amsterdam; change the dates ONLY here (and in website/server/kerst.php for the demo site).
+/* Kerstversie (Christmas edition): the ONE source for updates.aldfaer.net and the aldfaer.net website. Tests: node scripts/kerst/kerst-test.js.
+   - updates.aldfaer.net: inlined in the head of every generated page by scripts/appcast.py.
+   - website: byte-identical copies website/kerst.js and website-modern/kerst.js, loaded by a plain script element (src="kerst.js") in
+     the head before the stylesheet (blocking, so the class is set before the first paint). After changing this file, copy it
+     to both; scripts/check-site-sync.py and kerst-test.js fail when a copy differs.
+   Window: START..END inclusive, Europe/Amsterdam; change the dates ONLY here.
    Inside the window the theme is on unless the visitor switched it off (switch in the footer; the choice "uit" is kept in
    localStorage key "aldkerst", only in this browser; nothing is sent). Outside the window: no theme, no switch, a stored
-   value is ignored. Preview parameter: docs/Updates-release-nl.md 6a. */
+   value is ignored. Preview parameter ?kerst=voorbeeld: docs/Updates-release-nl.md 6a. */
 (function (root) {
   "use strict";
   var START = [12, 15], END = [1, 6]; // [month, day]; the usual start would be [12, 24]

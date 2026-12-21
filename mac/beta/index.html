@@ -52,11 +52,15 @@ footer { color:var(--muted); font-size:.9em; margin-top:2rem; }
 .test-warning p { margin:.15rem 0; }
 </style>
 <script>
-/* Kerstversie of updates.aldfaer.net (inlined in <head> of every generated page by scripts/appcast.py; tests: node scripts/kerst/kerst-test.js).
-   Window: START..END inclusive, Europe/Amsterdam; change the dates ONLY here (and in website/server/kerst.php for the demo site).
+/* Kerstversie (Christmas edition): the ONE source for updates.aldfaer.net and the aldfaer.net website. Tests: node scripts/kerst/kerst-test.js.
+   - updates.aldfaer.net: inlined in the head of every generated page by scripts/appcast.py.
+   - website: byte-identical copies website/kerst.js and website-modern/kerst.js, loaded by a plain script element (src="kerst.js") in
+     the head before the stylesheet (blocking, so the class is set before the first paint). After changing this file, copy it
+     to both; scripts/check-site-sync.py and kerst-test.js fail when a copy differs.
+   Window: START..END inclusive, Europe/Amsterdam; change the dates ONLY here.
    Inside the window the theme is on unless the visitor switched it off (switch in the footer; the choice "uit" is kept in
    localStorage key "aldkerst", only in this browser; nothing is sent). Outside the window: no theme, no switch, a stored
-   value is ignored. Preview parameter: docs/Updates-release-nl.md 6a. */
+   value is ignored. Preview parameter ?kerst=voorbeeld: docs/Updates-release-nl.md 6a. */
 (function (root) {
   "use strict";
   var START = [12, 15], END = [1, 6]; // [month, day]; the usual start would be [12, 24]
@@ -166,44 +170,46 @@ html.kerst .kerst-deco { display:block; position:fixed; inset:0; z-index:-1; poi
 <p class="lead">Aldfaer Beta is de vroege testversie van Aldfaer voor macOS, met de nieuwste wijzigingen. Het is een aparte app naast Aldfaer, met eigen instellingen. Download de schijfkopie (DMG), open hem en sleep Aldfaer Beta naar Programma's.</p>
 <section class="release rc beta">
   <h2>Beta (testversie)</h2>
-  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261217.2110/Aldfaer-M26.12.17-Beta-20261217.2110.dmg">Download Aldfaer-M26.12.17-Beta-20261217.2110.dmg</a></p>
-  <dl><div><dt>Versie</dt><dd>M26.12.17 Beta (build 20261217.2110)</dd></div>
-<div><dt>Datum</dt><dd>18 december 2026</dd></div>
+  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261220.1839/Aldfaer-M26.12.20-Beta-20261220.1839.dmg">Download Aldfaer-M26.12.20-Beta-20261220.1839.dmg</a></p>
+  <dl><div><dt>Versie</dt><dd>M26.12.20 Beta (build 20261220.1839)</dd></div>
+<div><dt>Datum</dt><dd>21 december 2026</dd></div>
 <div><dt>Vereist</dt><dd>macOS 14.0 of nieuwer</dd></div>
-<div><dt>Grootte</dt><dd>54.6 MB</dd></div>
-<div><dt>SHA-256</dt><dd><code class="sha">af58d3422f89b249a1b83e8abccab965f5bd1b34b188715cb9cd914204dd77de</code></dd></div></dl>
+<div><dt>Grootte</dt><dd>55.2 MB</dd></div>
+<div><dt>SHA-256</dt><dd><code class="sha">0d471b1e93ea16c45f76d8703646d5354ea7221711becb3b5707d842884188f8</code></dd></div></dl>
   <details open><summary>Wat is er nieuw</summary>
-<h3>Aldfaer M26.12.17 Beta</h3>
+<h3>Aldfaer M26.12.20 Beta</h3>
 <h5><span aria-hidden="true">✨</span> Nieuw</h5>
 <ul>
-<li>Rapporten kun je staand of liggend afdrukken; de keuze wordt onthouden.</li>
-<li>In Weergave › Rapporten open je een sjabloon (.asj) in een teksteditor, zoals Ctrl+Shift in Windows: klik met <strong>⇧⌘</strong> (Shift en Command) op het sjabloon, of klik met de rechtermuisknop en kies <strong>Open in teksteditor</strong>; ⇧⌘ met Toon rapport, een dubbelklik of een rapportknop doet hetzelfde (#537).</li>
-<li>In het rapportvenster staat naast <strong>Bewaar als PDF…</strong> nu <strong>Bewaar als Word-document…</strong>: een tekstrapport (zoals Kwartierstaat, Parenteel, Stamreeks, Persoonskaart en de CBG-rapporten) wordt een .docx-bestand dat je in Word, Pages of LibreOffice verder kunt bewerken, met koppen, vet en cursief, inspringen, de tabel van de Persoonskaart en klikbare "Volgt"-verwijzingen; het privacyfilter en je rapportkeuzes gelden ook hier (#532).</li>
-<li><strong>Stamboom › Bestandscontrole en -reparatie…</strong> herstelt nu ook "Volgnummers kinderen gelijk": bij een ouder die de kinderen handmatig sorteert, krijgen kinderen met hetzelfde volgnummer oplopende nummers (#521).</li>
+<li><strong>Stamboom › Paren zoeken…</strong> (⇧⌘F), ook met de knop <strong>Paren zoeken…</strong> onderaan het venster Personenlijst: zoek relaties op de namen van beide partners (voornaam en achternaam per kant, in beide volgordes; elk woord is het begin van een naam), eventueel binnen een periode op de datum van de relatie (#554).</li>
+<li><strong>Bewaar als Word-document...</strong> neemt de foto's mee die het rapport toont (als <strong>Materiaal</strong> aanstaat in Instellingen › Rapporten), zoals Sjab2Word in Windows: in hun fototabel met onderschrift en even groot als in het rapport, eerst gewenst voor Kwartierstaat, Parenteel en Stamreeks en ook in de andere tekstrapporten (#565).</li>
+<li>Instellingen › Weergave begint met <strong>Uiterlijk</strong>: <strong>Licht</strong>, <strong>Donker</strong> of <strong>Volgt systeem</strong> (standaard).</li>
+<li><strong>Bewaar als PDF...</strong> en <strong>Bewaar als Word-document...</strong> vragen nu ook <strong>Staand</strong> of <strong>Liggend</strong>: onder in het bewaarvenster staat het keuzemenu <strong>Afdrukstand</strong>, al ingevuld met je laatste keuze (#557).</li>
 </ul>
 <h5><span aria-hidden="true">🔄</span> Gewijzigd</h5>
 <ul>
-<li>Instellingenprofielen werken nu zoals in Windows (#255).</li>
+<li>Een datum die je typt in het snelzoekveld van een datumkolom van de <strong>Personenlijst</strong> wordt gelezen zoals in een datumveld, net als in Windows: ook 28111842 (28-11-1842), mei 1850 (mei, niet januari) en -50 (50 v.Chr.) werken, net als nauwkeurigheidswoorden en "?"</li>
+<li>Interne herindeling van de programmacode, het gedrag verandert niet (geen issue).</li>
+<li>In de DMG-versie staat <strong>Automatisch zoeken naar updates</strong> (Instellingen › Updates) nu standaard aan, zoals Aldfaer voor Windows bij het starten naar een nieuwe versie zoekt: Aldfaer kijkt ongeveer één keer per dag en vraagt pas iets als er een nieuwe versie is; installeren gebeurt nooit zonder jouw klik (#10).</li>
+<li>In het informatievenster staat over de bonusrapporten nu de kortere tekst van de beheerder: "Bonus rapporten: auteurs die dezelfde, blijvende kwaliteitsnormen als Aldfaer garanderen." en "Alle invoegtoepassingen B_team: overige rapporten op verzoek van de auteur geplaatst." (#235).</li>
 </ul>
 <h5><span aria-hidden="true">🔧</span> Opgelost</h5>
 <ul>
-<li><strong>Afdrukken…</strong> in het rapportvoorbeeld (standaard en grafisch) gaf de melding "Afdrukken wordt niet door deze app ondersteund"; de app heeft nu het afdrukrecht van macOS, in de TestFlight- en de DMG-versie (#550).</li>
-<li>In Weergave › Rapporten kiest de lijst nu het rapport mee als je in de uitleg van een groep of map (bijvoorbeeld Standaard grafische rapporten) op de naam van een rapport klikt, zodat <strong>Toon rapport</strong> het rapport start dat je leest; bij een gekozen groep of map staat naast de knop "Kies een rapport in de lijst of klik op de koppeling in de tekst." (#538).</li>
-<li>Een eigen rapport in de map Invoegtoepassingen (Overige rapporten) zonder eigen uitlegpagina kon Aldfaer laten vastlopen: na het kiezen in Weergave › Rapporten deed <strong>Toon rapport</strong> niets, bleef de lijst daarna leeg, startten ook andere rapporten niet meer en kon Aldfaer onverwacht stoppen (#536).</li>
-<li>In het Word-document is de datumkolom van de Persoonskaart breed genoeg; datums zoals (18-07-1946) breken niet meer af, en ook de leeftijdskolom houdt zijn tekst op één regel (#532).</li>
-<li>De volledige padnaam als tooltip staat nu ook op de stambomen in het menu onder het pijltje naast <strong>Open stamboom</strong> in de knoppenbalk, zoals al in Archief › Open recente (#424).</li>
+<li>Snelzoeken op <strong>Gewijzigd</strong>, <strong>Geboren</strong> en <strong>Overleden</strong> gebruikt dezelfde datum als de sortering van die kolom: bij Gewijzigd de aanmaakdatum als de persoon nooit gewijzigd is, bij Geboren zo nodig de doop of het begin van het privacyfilter, bij Overleden zo nodig de begraafdatum of het einde van het privacyfilter.</li>
+<li>Op het tabblad <strong>Niet-gekoppelde bestanden</strong> van het venster Materiaal (en in de Lijst van niet-gekoppeld materiaal) stonden ook bestanden die wel aan een persoon gekoppeld zijn, als de gekozen materiaalmap anders is ingedeeld dan de materiaalmap op Windows, bijvoorbeeld als de foto's uit een submap los zijn overgezet of via een overdrachtsdienst in één map terecht zijn gekomen (#542).</li>
+<li>De tabs van de bladwijzers onder in het hoofdvenster vielen achter de statusbalk: je zag alleen de hint "Ga naar ..." als je er met de muis kwam, en een klik werkte wel (#566).</li>
 </ul>
   </details>
 </section>
 <section>
 <h2>Download controleren</h2>
 <p>Elke DMG is ondertekend met een Developer ID en door Apple genotariseerd. Controle in Terminal:</p>
-<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.17-Beta-20261217.2110.dmg
-spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.17-Beta-20261217.2110.dmg</pre>
+<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.20-Beta-20261220.1839.dmg
+spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.20-Beta-20261220.1839.dmg</pre>
 <p>Het eerste getal moet gelijk zijn aan de SHA-256 hierboven; de tweede opdracht moet <code>accepted</code> en <code>source=Notarized Developer ID</code> melden.</p>
 <p>Updates die de app zelf ophaalt, worden bovendien gecontroleerd met een eigen digitale handtekening (EdDSA) voordat ze worden geïnstalleerd.</p>
 </section>
 <section><h2>Eerdere versies</h2><table><thead><tr><th>Versie</th><th>Build</th><th>Datum</th><th></th></tr></thead><tbody>
+<tr><td>M26.12.17 Beta</td><td>20261217.2110</td><td>18 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261217.2110/Aldfaer-M26.12.17-Beta-20261217.2110.dmg">DMG</a></td></tr>
 <tr><td>M26.12.16 Beta</td><td>20261216.2204</td><td>17 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261216.2204/Aldfaer-M26.12.16-Beta-20261216.2204.dmg">DMG</a></td></tr>
 <tr><td>M26.12.16 Beta</td><td>20261216.0750</td><td>16 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261216.0750/Aldfaer-M26.12.16-Beta-20261216.0750.dmg">DMG</a></td></tr>
 </tbody></table></section>
