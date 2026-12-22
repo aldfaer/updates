@@ -7,6 +7,41 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer Beta voor Mac</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer M26.12.21 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Tue, 22 Dec 2026 04:08:43 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261221.1722</sparkle:version>
+            <sparkle:shortVersionString>M26.12.21 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.21 Beta
+
+### Nieuw
+
+- **Instellingen › Weergave › Hoofdvenster › Knoppenbalk › Kleur per groep**: de symbolen van elke groep in de knoppenbalk krijgen een eigen kleur, naar de gekleurde knoppen van Windows (Bestand groen, Overig oker, Persoon rood, Ga naar grijs, Vensters blauw, Rapport goud, Relaties blauwgroen, Zoek leigrijs, Help paars), met lichtere tinten in de donkere weergave (#614).
+- **Instellingen › Weergave › Hoofdvenster › Knoppenbalk › Grote knoppen** (standaard uit): grotere symbolen op de knoppen, voor macOS 14 en 15, die de knoppen kleiner tonen dan macOS 26 en later; op macOS 26 en later verandert er niets (#614).
+- In **Weergave › Verwantschap…** staan boven de linker- en de rechterlijst de snelzoekvelden, zoals in Windows (één per sorteerkolom, bijvoorbeeld "Snelzoeken: achternaam") (#589).
+
+### Gewijzigd
+
+- Het informatievenster heeft in de zwarte balk de regel "Werkt met bestanden en rapporten van Aldfaer 12.1", nu de versieregel de naam van de Mac-versie toont (#616).
+- De hulpprogramma's `aldf-template` en `aldf-gedcom` (voor ontwikkelaars) schrijven standaard de programmaversie (M26.12.21 Beta) in de rapportvoetregel en de GEDCOM-kop, zoals de app; met `--programmaversie=12.1` krijg je de uitvoer van Windows Aldfaer 12.1 voor vergelijkingen (#616).
+- De GEDCOM-export schrijft bij de bron Aldfaer de programmaversie (`2 VERS M26.12.21 Beta`), zoals Windows daar zijn eigen versie schrijft; de GEDCOM-versie (5.5.1 of 7.0) blijft (#616).
+- In **Paren zoeken** staat bij het openen het pijltje bij Datum (de paren staan op datum), elke kolomkop zegt in een tooltip dat een klik sorteert, en de kolommen verdelen de breedte van het venster, zodat in een smaller venster geen kolom meer rechts wegvalt (#554).
+- De tooltip van een kolomkop in elke personenlijst zegt nu ook "sleep de kop om de kolom te verplaatsen"; de handleiding beschrijft het verslepen van kolommen (de volgorde geldt voor alle personenlijsten, **Standaardkolommen (zoals Windows)** zet haar terug) (#590).
+
+### Opgelost
+
+- Onderaan een rapport stond "Gegenereerd met Aldfaer-versie 12.1"; nu staat er de programmaversie, bijvoorbeeld "Gegenereerd met Aldfaer-versie M26.12.21 Beta op ..." (#616).
+- Na een herstart door een update (of een andere start waarbij macOS het vorige venster terugzet) konden de menu-items en sneltoetsen die bij de stamboom horen grijs blijven, zoals Ga naar › Referentiepersoon (⇧⌘H) en Maak referentiepersoon, terwijl de knoppen in de knoppenbalk werkten; pas een herstart hielp (#568).
+- Een klik op een kolomkop van Verwantschap terwijl de sortering vastgezet is, gaf alleen een piepje; nu staat onder de lijsten "De sortering is vastgezet.", zoals in Windows een melding verschijnt (#589).
+- Een stamboom met een tekst die Windows ter plaatse heeft overschreven met een kortere spelling (bijvoorbeeld "AE" als "Æ"), werd geweigerd met "Het bestand is beschadigd … tekst eindigt niet op NUL" (#599).
+- GEDCOM-export met tekenset ANSI of ASCII: een naam met een letter met twee losse accenten gaf zonder melding een leeg bestand, en een letter vóór een los accent kon verdwijnen.
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261221.1722/Aldfaer-M26.12.21-Beta-20261221.1722.dmg" length="55313167" type="application/octet-stream" sparkle:edSignature="OzcVsJnAfoLrolZtBzg6yZvqeX1+3YMJ8M/imgaK3YbsrWwqjKolKngZnUhV5ffyPAqXTcmXcl1k0JkDTwfyDw=="></enclosure>
+            <aldfaer:sha256>cbc584167cf84ca2518a26f8784847d8dd6f676e7973c786b0e182fe99eef466</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer M26.12.20 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Mon, 21 Dec 2026 04:08:12 +0100</pubDate>
@@ -380,6 +415,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Tvx1uwZW04rK0wNx1tHSf4lpto7BQAhVT34Pd5JbYQz0gTHQDLppqdyCuJ97q9DL/y7nxNRfAevNqmQJhaVOBw==
-length: 42596
+edSignature: 3vyYLSiEVh1lYAqwYU1Xbi9fNA9TXGfUn6mZ2KVKFcQHZ9tk+4DeunPhyPkOYNgZQqFAUdxYJqBeopd9g8CCAw==
+length: 46753
 -->

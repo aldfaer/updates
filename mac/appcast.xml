@@ -7,6 +7,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer voor Mac</description>
         <language>nl</language>
         <item>
+            <title>Nieuwe versie van Aldfaer Beta: M26.12.21 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Tue, 22 Dec 2026 04:08:43 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261221.1722</sparkle:version>
+            <sparkle:shortVersionString>M26.12.21 Beta</sparkle:shortVersionString>
+            <description sparkle:format="markdown"><![CDATA[**Aldfaer Beta M26.12.21 Beta** is uit. Dat is een aparte app, die je naast deze app installeert. Download hem op [de pagina van Aldfaer Beta](https://updates.aldfaer.net/mac/beta/).
+]]></description>
+            <sparkle:informationalUpdate></sparkle:informationalUpdate>
+        </item>
+        <item>
             <title>Nieuwe versie van Aldfaer Beta: M26.12.20 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Mon, 21 Dec 2026 04:08:13 +0100</pubDate>
@@ -299,6 +310,6 @@ De eerste bèta met de nieuwe versienaam: de datum van de build met de fase erac
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 0IeUM2JYKH9L03D0gbO7gBZSjqkZELfvs/kuM86p/Gt6+0a5229LOPttgC2fSt17QTpxkHKYWReBx1xOucS6Aw==
-length: 28488
+edSignature: uEJKJJNIumJCMFCJxuj4DWvaEmpETwcxop9SQmkb2c92eVm+je7hBLZjW4Lpn1sLdHjlnLFgryXjcqHq0n7bDw==
+length: 29249
 -->

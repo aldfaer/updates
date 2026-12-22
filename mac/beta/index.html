@@ -170,45 +170,48 @@ html.kerst .kerst-deco { display:block; position:fixed; inset:0; z-index:-1; poi
 <p class="lead">Aldfaer Beta is de vroege testversie van Aldfaer voor macOS, met de nieuwste wijzigingen. Het is een aparte app naast Aldfaer, met eigen instellingen. Download de schijfkopie (DMG), open hem en sleep Aldfaer Beta naar Programma's.</p>
 <section class="release rc beta">
   <h2>Beta (testversie)</h2>
-  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261220.1839/Aldfaer-M26.12.20-Beta-20261220.1839.dmg">Download Aldfaer-M26.12.20-Beta-20261220.1839.dmg</a></p>
-  <dl><div><dt>Versie</dt><dd>M26.12.20 Beta (build 20261220.1839)</dd></div>
-<div><dt>Datum</dt><dd>21 december 2026</dd></div>
+  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261221.1722/Aldfaer-M26.12.21-Beta-20261221.1722.dmg">Download Aldfaer-M26.12.21-Beta-20261221.1722.dmg</a></p>
+  <dl><div><dt>Versie</dt><dd>M26.12.21 Beta (build 20261221.1722)</dd></div>
+<div><dt>Datum</dt><dd>22 december 2026</dd></div>
 <div><dt>Vereist</dt><dd>macOS 14.0 of nieuwer</dd></div>
-<div><dt>Grootte</dt><dd>55.2 MB</dd></div>
-<div><dt>SHA-256</dt><dd><code class="sha">0d471b1e93ea16c45f76d8703646d5354ea7221711becb3b5707d842884188f8</code></dd></div></dl>
+<div><dt>Grootte</dt><dd>55.3 MB</dd></div>
+<div><dt>SHA-256</dt><dd><code class="sha">cbc584167cf84ca2518a26f8784847d8dd6f676e7973c786b0e182fe99eef466</code></dd></div></dl>
   <details open><summary>Wat is er nieuw</summary>
-<h3>Aldfaer M26.12.20 Beta</h3>
+<h3>Aldfaer M26.12.21 Beta</h3>
 <h5><span aria-hidden="true">✨</span> Nieuw</h5>
 <ul>
-<li><strong>Stamboom › Paren zoeken…</strong> (⇧⌘F), ook met de knop <strong>Paren zoeken…</strong> onderaan het venster Personenlijst: zoek relaties op de namen van beide partners (voornaam en achternaam per kant, in beide volgordes; elk woord is het begin van een naam), eventueel binnen een periode op de datum van de relatie (#554).</li>
-<li><strong>Bewaar als Word-document...</strong> neemt de foto's mee die het rapport toont (als <strong>Materiaal</strong> aanstaat in Instellingen › Rapporten), zoals Sjab2Word in Windows: in hun fototabel met onderschrift en even groot als in het rapport, eerst gewenst voor Kwartierstaat, Parenteel en Stamreeks en ook in de andere tekstrapporten (#565).</li>
-<li>Instellingen › Weergave begint met <strong>Uiterlijk</strong>: <strong>Licht</strong>, <strong>Donker</strong> of <strong>Volgt systeem</strong> (standaard).</li>
-<li><strong>Bewaar als PDF...</strong> en <strong>Bewaar als Word-document...</strong> vragen nu ook <strong>Staand</strong> of <strong>Liggend</strong>: onder in het bewaarvenster staat het keuzemenu <strong>Afdrukstand</strong>, al ingevuld met je laatste keuze (#557).</li>
+<li><strong>Instellingen › Weergave › Hoofdvenster › Knoppenbalk › Kleur per groep</strong>: de symbolen van elke groep in de knoppenbalk krijgen een eigen kleur, naar de gekleurde knoppen van Windows (Bestand groen, Overig oker, Persoon rood, Ga naar grijs, Vensters blauw, Rapport goud, Relaties blauwgroen, Zoek leigrijs, Help paars), met lichtere tinten in de donkere weergave (#614).</li>
+<li><strong>Instellingen › Weergave › Hoofdvenster › Knoppenbalk › Grote knoppen</strong> (standaard uit): grotere symbolen op de knoppen, voor macOS 14 en 15, die de knoppen kleiner tonen dan macOS 26 en later; op macOS 26 en later verandert er niets (#614).</li>
+<li>In <strong>Weergave › Verwantschap…</strong> staan boven de linker- en de rechterlijst de snelzoekvelden, zoals in Windows (één per sorteerkolom, bijvoorbeeld "Snelzoeken: achternaam") (#589).</li>
 </ul>
 <h5><span aria-hidden="true">🔄</span> Gewijzigd</h5>
 <ul>
-<li>Een datum die je typt in het snelzoekveld van een datumkolom van de <strong>Personenlijst</strong> wordt gelezen zoals in een datumveld, net als in Windows: ook 28111842 (28-11-1842), mei 1850 (mei, niet januari) en -50 (50 v.Chr.) werken, net als nauwkeurigheidswoorden en "?"</li>
-<li>Interne herindeling van de programmacode, het gedrag verandert niet (geen issue).</li>
-<li>In de DMG-versie staat <strong>Automatisch zoeken naar updates</strong> (Instellingen › Updates) nu standaard aan, zoals Aldfaer voor Windows bij het starten naar een nieuwe versie zoekt: Aldfaer kijkt ongeveer één keer per dag en vraagt pas iets als er een nieuwe versie is; installeren gebeurt nooit zonder jouw klik (#10).</li>
-<li>In het informatievenster staat over de bonusrapporten nu de kortere tekst van de beheerder: "Bonus rapporten: auteurs die dezelfde, blijvende kwaliteitsnormen als Aldfaer garanderen." en "Alle invoegtoepassingen B_team: overige rapporten op verzoek van de auteur geplaatst." (#235).</li>
+<li>Het informatievenster heeft in de zwarte balk de regel "Werkt met bestanden en rapporten van Aldfaer 12.1", nu de versieregel de naam van de Mac-versie toont (#616).</li>
+<li>De hulpprogramma's <code>aldf-template</code> en <code>aldf-gedcom</code> (voor ontwikkelaars) schrijven standaard de programmaversie (M26.12.21 Beta) in de rapportvoetregel en de GEDCOM-kop, zoals de app; met <code>--programmaversie=12.1</code> krijg je de uitvoer van Windows Aldfaer 12.1 voor vergelijkingen (#616).</li>
+<li>De GEDCOM-export schrijft bij de bron Aldfaer de programmaversie (<code>2 VERS M26.12.21 Beta</code>), zoals Windows daar zijn eigen versie schrijft; de GEDCOM-versie (5.5.1 of 7.0) blijft (#616).</li>
+<li>In <strong>Paren zoeken</strong> staat bij het openen het pijltje bij Datum (de paren staan op datum), elke kolomkop zegt in een tooltip dat een klik sorteert, en de kolommen verdelen de breedte van het venster, zodat in een smaller venster geen kolom meer rechts wegvalt (#554).</li>
+<li>De tooltip van een kolomkop in elke personenlijst zegt nu ook "sleep de kop om de kolom te verplaatsen"; de handleiding beschrijft het verslepen van kolommen (de volgorde geldt voor alle personenlijsten, <strong>Standaardkolommen (zoals Windows)</strong> zet haar terug) (#590).</li>
 </ul>
 <h5><span aria-hidden="true">🔧</span> Opgelost</h5>
 <ul>
-<li>Snelzoeken op <strong>Gewijzigd</strong>, <strong>Geboren</strong> en <strong>Overleden</strong> gebruikt dezelfde datum als de sortering van die kolom: bij Gewijzigd de aanmaakdatum als de persoon nooit gewijzigd is, bij Geboren zo nodig de doop of het begin van het privacyfilter, bij Overleden zo nodig de begraafdatum of het einde van het privacyfilter.</li>
-<li>Op het tabblad <strong>Niet-gekoppelde bestanden</strong> van het venster Materiaal (en in de Lijst van niet-gekoppeld materiaal) stonden ook bestanden die wel aan een persoon gekoppeld zijn, als de gekozen materiaalmap anders is ingedeeld dan de materiaalmap op Windows, bijvoorbeeld als de foto's uit een submap los zijn overgezet of via een overdrachtsdienst in één map terecht zijn gekomen (#542).</li>
-<li>De tabs van de bladwijzers onder in het hoofdvenster vielen achter de statusbalk: je zag alleen de hint "Ga naar ..." als je er met de muis kwam, en een klik werkte wel (#566).</li>
+<li>Onderaan een rapport stond "Gegenereerd met Aldfaer-versie 12.1"; nu staat er de programmaversie, bijvoorbeeld "Gegenereerd met Aldfaer-versie M26.12.21 Beta op ..." (#616).</li>
+<li>Na een herstart door een update (of een andere start waarbij macOS het vorige venster terugzet) konden de menu-items en sneltoetsen die bij de stamboom horen grijs blijven, zoals Ga naar › Referentiepersoon (⇧⌘H) en Maak referentiepersoon, terwijl de knoppen in de knoppenbalk werkten; pas een herstart hielp (#568).</li>
+<li>Een klik op een kolomkop van Verwantschap terwijl de sortering vastgezet is, gaf alleen een piepje; nu staat onder de lijsten "De sortering is vastgezet.", zoals in Windows een melding verschijnt (#589).</li>
+<li>Een stamboom met een tekst die Windows ter plaatse heeft overschreven met een kortere spelling (bijvoorbeeld "AE" als "Æ"), werd geweigerd met "Het bestand is beschadigd … tekst eindigt niet op NUL" (#599).</li>
+<li>GEDCOM-export met tekenset ANSI of ASCII: een naam met een letter met twee losse accenten gaf zonder melding een leeg bestand, en een letter vóór een los accent kon verdwijnen.</li>
 </ul>
   </details>
 </section>
 <section>
 <h2>Download controleren</h2>
 <p>Elke DMG is ondertekend met een Developer ID en door Apple genotariseerd. Controle in Terminal:</p>
-<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.20-Beta-20261220.1839.dmg
-spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.20-Beta-20261220.1839.dmg</pre>
+<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.21-Beta-20261221.1722.dmg
+spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.21-Beta-20261221.1722.dmg</pre>
 <p>Het eerste getal moet gelijk zijn aan de SHA-256 hierboven; de tweede opdracht moet <code>accepted</code> en <code>source=Notarized Developer ID</code> melden.</p>
 <p>Updates die de app zelf ophaalt, worden bovendien gecontroleerd met een eigen digitale handtekening (EdDSA) voordat ze worden geïnstalleerd.</p>
 </section>
 <section><h2>Eerdere versies</h2><table><thead><tr><th>Versie</th><th>Build</th><th>Datum</th><th></th></tr></thead><tbody>
+<tr><td>M26.12.20 Beta</td><td>20261220.1839</td><td>21 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261220.1839/Aldfaer-M26.12.20-Beta-20261220.1839.dmg">DMG</a></td></tr>
 <tr><td>M26.12.17 Beta</td><td>20261217.2110</td><td>18 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261217.2110/Aldfaer-M26.12.17-Beta-20261217.2110.dmg">DMG</a></td></tr>
 <tr><td>M26.12.16 Beta</td><td>20261216.2204</td><td>17 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261216.2204/Aldfaer-M26.12.16-Beta-20261216.2204.dmg">DMG</a></td></tr>
 <tr><td>M26.12.16 Beta</td><td>20261216.0750</td><td>16 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261216.0750/Aldfaer-M26.12.16-Beta-20261216.0750.dmg">DMG</a></td></tr>
