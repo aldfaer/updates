@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:aldfaer="https://updates.aldfaer.net/xml-namespaces/aldfaer" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Aldfaer Beta voor Linux (AppImage)</title>
+        <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
+        <description>Updates van Aldfaer Beta voor Linux (AppImage)</description>
+        <language>nl</language>
+        <item>
+            <title>Aldfaer L26.12.23 Beta</title>
+            <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
+            <pubDate>Wed, 23 Dec 2026 15:10:02 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261223.1502</sparkle:version>
+            <sparkle:shortVersionString>L26.12.23 Beta</sparkle:shortVersionString>
+            <description sparkle:format="markdown"><![CDATA[### Nieuw
+- Linux: naast de tar.gz nu ook een AppImage (werkt zichzelf bij) en een Flatpak (als download; meldt alleen dat er een nieuwe versie is).
+- De handleiding zit in het programma (Help › Handleiding).
+- Rapporten: Rapportage wizard, "Overige rapporten" uit je eigen map Invoegtoepassingen, afdrukken, Bewaar als PDF en Bewaar als Word-document; Versiebeheer invoegtoepassingen.
+- Venster Instellingen (Extra › Instellingen…) met de rapportinstellingen.
+- Nieuwe pictogrammen in de knoppenbalk (Fluent); de oude zijn te kiezen in Extra › Pictogrammen.
+- Opschonen en Bestandscontrole/-reparatie houden de naam van de stamboom; het origineel wordt eerst met de datum bewaard.
+- Typen in naam-, plaats- en bronvelden vult aan zoals Windows 12.1.
+
+### Opgelost
+- Eerdere testversies gebruikten de map Documenten/Aldfaer; vanaf deze versie Documenten/Aldfaer beta. Oude veiligheidskopieën en rapporten staan nog in de oude map.
+- Tekst die op enkele plekken onzichtbaar was (onder meer Eerdere versies en de samenvatting van Controleer gegevens).
+- Tabblad Huwelijk zoals Windows: datum en plaats bovenaan, zonder kop met de partner.
+- Updates: de feed is nu ondertekend; een mislukte update laat de vorige versie werken.
+
+### Let op
+- Dit is een testversie voor het Aldfaer-team. Werk met een kopie van je stamboom, niet met het origineel.]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/linux-20261223.1502/Aldfaer-Beta-L26.12.23-20261223.1502-x86_64.AppImage" length="47831544" type="application/octet-stream" sparkle:edSignature="kxFnUFkSavSZxMs7RKaXk4W3FpqyIbaScVbvdI1/c7DMvYfVTOLfyPgBX7Nvlr+74p0ZjcGVv1XpPj0tM02ZAA=="></enclosure>
+            <aldfaer:sha256>78526bf095b31f84cef6ef4a3b2f7681ae09040b138bcbe0f2e9d67f8e6f28b2</aldfaer:sha256>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: g6d7/qFXpmvPnKGkLmmIoe+Mu7NOLrrwanaLQm8f/SmJnQ8MqQt3iVYysJe5IOzSToiZSw0m8cjRrKgNbzUiAw==
+length: 2993
+-->

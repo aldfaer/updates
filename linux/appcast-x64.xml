@@ -1,10 +1,38 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss xmlns:aldfaer="https://updates.aldfaer.net/xml-namespaces/aldfaer" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:aldfaer="https://updates.aldfaer.net/xml-namespaces/aldfaer" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Aldfaer Beta voor Linux (x64)</title>
         <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
         <description>Updates van Aldfaer Beta voor Linux (x64)</description>
         <language>nl</language>
+        <item>
+            <title>Aldfaer L26.12.23 Beta</title>
+            <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
+            <pubDate>Wed, 23 Dec 2026 15:10:01 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261223.1502</sparkle:version>
+            <sparkle:shortVersionString>L26.12.23 Beta</sparkle:shortVersionString>
+            <description sparkle:format="markdown"><![CDATA[### Nieuw
+- Linux: naast de tar.gz nu ook een AppImage (werkt zichzelf bij) en een Flatpak (als download; meldt alleen dat er een nieuwe versie is).
+- De handleiding zit in het programma (Help › Handleiding).
+- Rapporten: Rapportage wizard, "Overige rapporten" uit je eigen map Invoegtoepassingen, afdrukken, Bewaar als PDF en Bewaar als Word-document; Versiebeheer invoegtoepassingen.
+- Venster Instellingen (Extra › Instellingen…) met de rapportinstellingen.
+- Nieuwe pictogrammen in de knoppenbalk (Fluent); de oude zijn te kiezen in Extra › Pictogrammen.
+- Opschonen en Bestandscontrole/-reparatie houden de naam van de stamboom; het origineel wordt eerst met de datum bewaard.
+- Typen in naam-, plaats- en bronvelden vult aan zoals Windows 12.1.
+
+### Opgelost
+- Eerdere testversies gebruikten de map Documenten/Aldfaer; vanaf deze versie Documenten/Aldfaer beta. Oude veiligheidskopieën en rapporten staan nog in de oude map.
+- Tekst die op enkele plekken onzichtbaar was (onder meer Eerdere versies en de samenvatting van Controleer gegevens).
+- Tabblad Huwelijk zoals Windows: datum en plaats bovenaan, zonder kop met de partner.
+- Updates: de feed is nu ondertekend; een mislukte update laat de vorige versie werken.
+
+### Let op
+- Dit is een testversie voor het Aldfaer-team. Werk met een kopie van je stamboom, niet met het origineel.]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/linux-20261223.1502/Aldfaer-Beta-L26.12.23-20261223.1502-x64.tar.gz" length="51429765" type="application/octet-stream" sparkle:edSignature="VkWYTSHfNE83r9OMz0pkjrY009gtXyHW+16uJPopljAWrMEu/NCPr24syGkFZdSmo8nVkerBxCVetACIKz+DAw=="></enclosure>
+            <aldfaer:sha256>a0f0eedb44a31bbc2072e41187f89f601b2afa066598279c41bba8b5440fd139</aldfaer:sha256>
+        </item>
         <item>
             <title>Aldfaer L26.12.23 Beta</title>
             <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
@@ -23,7 +51,7 @@
 
 ### Let op
 - Dit is een testversie voor het Aldfaer-team. Werk met een kopie van je stamboom, niet met het origineel.]]></description>
-            <enclosure url="https://github.com/aldfaer/updates/releases/download/linux-20261223.0322/Aldfaer-Beta-L26.12.23-20261223.0322-x64.tar.gz" length="49974525" type="application/octet-stream" sparkle:edSignature="NLW9sholS9440+D76BUXc4loPxD/fuNekNlqnSK0twaT2BHOTF7yHhyR7SxpDezxso/UIHTKhy4gOoGWLUQ1CA==" />
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/linux-20261223.0322/Aldfaer-Beta-L26.12.23-20261223.0322-x64.tar.gz" length="49974525" type="application/octet-stream" sparkle:edSignature="NLW9sholS9440+D76BUXc4loPxD/fuNekNlqnSK0twaT2BHOTF7yHhyR7SxpDezxso/UIHTKhy4gOoGWLUQ1CA=="></enclosure>
             <aldfaer:sha256>7c9191cf03c726548bdd0beab1e6153688fe39ac5d584e1bfa6a4cda734196d1</aldfaer:sha256>
         </item>
         <item>
@@ -38,8 +66,11 @@
 - Eerste interne testversie van **Aldfaer Beta** voor Windows (x64 en ARM) en Linux (x64) met een installatieprogramma.
 - Aldfaer Beta zoekt bij het starten zelf naar nieuwe versies (uit te zetten via **Extra › Automatisch zoeken naar updates**); **Help › Controleren op updates…** zoekt meteen.
 - Deze versie leest stambomen en maakt rapporten; bewerken komt later.]]></description>
-            <enclosure url="https://github.com/aldfaer/updates/releases/download/linux-20261221.1551/Aldfaer-Beta-L26.12.21-20261221.1551-x64.tar.gz" length="48904701" type="application/octet-stream" sparkle:edSignature="MjxGRO2FrJzjxtlqWP1kahOvEhv0r8TR2P7dhycLs2slEfkLWQUTF+Nn3kESV39hDhgRUBd9lzjyoa/BAXkcDw==" />
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/linux-20261221.1551/Aldfaer-Beta-L26.12.21-20261221.1551-x64.tar.gz" length="48904701" type="application/octet-stream" sparkle:edSignature="MjxGRO2FrJzjxtlqWP1kahOvEhv0r8TR2P7dhycLs2slEfkLWQUTF+Nn3kESV39hDhgRUBd9lzjyoa/BAXkcDw=="></enclosure>
             <aldfaer:sha256>5be3c2602845cf8daa88eb3cdac2efd5872845dd948d6bd10d14c029e8aacaef</aldfaer:sha256>
         </item>
     </channel>
-</rss>
+</rss><!-- sparkle-signatures:
+edSignature: C2GHTqL9wOjuaxNkZaU2CzWxajftQu02U+WewTQoaODKyGOuih9EJw/Cm7/yILfXMJ1a05j0gOd8w3HK7el7Cg==
+length: 6451
+-->
