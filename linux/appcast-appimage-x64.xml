@@ -9,6 +9,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>Aldfaer L26.12.23 Beta</title>
             <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
+            <pubDate>Wed, 23 Dec 2026 20:10:26 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261223.1957</sparkle:version>
+            <sparkle:shortVersionString>L26.12.23 Beta</sparkle:shortVersionString>
+            <description sparkle:format="markdown"><![CDATA[### Nieuw
+- Rapporten: de taal van de rapporten (de vertaaltabel) kies je in Instellingen › Rapporten › Algemeen ("Vertaling voor rapporten") en in Extra › Taal; zonder keuze volgen de rapporten de taal van het programma.
+- GEDCOM exporteren vanuit het programma: Bestand › Exporteer GEDCOM… en Groepen › Bewaar als nieuw GEDCOM-bestand…, met de privacyvraag als het privacyfilter aan staat.
+- Ongedaan maken en Opnieuw kosten veel minder geheugen: een stap bewaart alleen wat er veranderde, zodat ook in een grote stamboom veel meer stappen bewaard blijven.
+
+### Opgelost
+- Bonus rapporten op Windows en Linux: rapporten die via paden in kleine letters schrijven, werden geweigerd ("Schrijven buiten de uitvoermap ..."). Ze lopen nu zoals op de Mac.
+- Een rapportpagina die een bestand wil laten bewaren, zegt nu duidelijk in het venster Rapporten dat bewaren in deze versie nog niet kan, in plaats van een knop die niets doet.
+
+### Let op
+- Dit is een testversie voor het Aldfaer-team. Werk met een kopie van je stamboom, niet met het origineel.]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/linux-20261223.1957/Aldfaer-Beta-L26.12.23-20261223.1957-x86_64.AppImage" length="47839736" type="application/octet-stream" sparkle:edSignature="oMZztgJ34Y8FFaKw3+BedWMcRuwBWjpCyQNCwcXof9DM0mw/47T0Dp4c7kuUUudIHpgHOHNNJO+XIsLZwFl7AA=="></enclosure>
+            <aldfaer:sha256>d165211383b1a5640b379a5ffd9b2e4681f08e268cba17e9695f2781b375ef3b</aldfaer:sha256>
+        </item>
+        <item>
+            <title>Aldfaer L26.12.23 Beta</title>
+            <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
             <pubDate>Wed, 23 Dec 2026 15:10:02 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261223.1502</sparkle:version>
@@ -35,6 +56,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: g6d7/qFXpmvPnKGkLmmIoe+Mu7NOLrrwanaLQm8f/SmJnQ8MqQt3iVYysJe5IOzSToiZSw0m8cjRrKgNbzUiAw==
-length: 2993
+edSignature: dZA3kXemIhym7E1MLXwu1yjeUHNjj8lD+Z+c9nvB7Q+QzcE+Z4qws7IYZ4bicRWLKfNHqrbhjxh4eWgvR6xDAw==
+length: 4979
 -->
