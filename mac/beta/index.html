@@ -170,47 +170,35 @@ html.kerst .kerst-deco { display:block; position:fixed; inset:0; z-index:-1; poi
 <p class="lead">Aldfaer Beta is de vroege testversie van Aldfaer voor macOS, met de nieuwste wijzigingen. Het is een aparte app naast Aldfaer, met eigen instellingen. Download de schijfkopie (DMG), open hem en sleep Aldfaer Beta naar Programma's.</p>
 <section class="release rc beta">
   <h2>Beta (testversie)</h2>
-  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261221.1722/Aldfaer-M26.12.21-Beta-20261221.1722.dmg">Download Aldfaer-M26.12.21-Beta-20261221.1722.dmg</a></p>
-  <dl><div><dt>Versie</dt><dd>M26.12.21 Beta (build 20261221.1722)</dd></div>
-<div><dt>Datum</dt><dd>22 december 2026</dd></div>
+  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261223.0219/Aldfaer-M26.12.23-Beta-20261223.0219.dmg">Download Aldfaer-M26.12.23-Beta-20261223.0219.dmg</a></p>
+  <dl><div><dt>Versie</dt><dd>M26.12.23 Beta (build 20261223.0219)</dd></div>
+<div><dt>Datum</dt><dd>23 december 2026</dd></div>
 <div><dt>Vereist</dt><dd>macOS 14.0 of nieuwer</dd></div>
-<div><dt>Grootte</dt><dd>55.3 MB</dd></div>
-<div><dt>SHA-256</dt><dd><code class="sha">cbc584167cf84ca2518a26f8784847d8dd6f676e7973c786b0e182fe99eef466</code></dd></div></dl>
+<div><dt>Grootte</dt><dd>55.4 MB</dd></div>
+<div><dt>SHA-256</dt><dd><code class="sha">01fbe2288d83af0b8ebbfd8277051b3056ff18f1cee29131d97da69b4d2063a8</code></dd></div></dl>
   <details open><summary>Wat is er nieuw</summary>
-<h3>Aldfaer M26.12.21 Beta</h3>
-<h5><span aria-hidden="true">✨</span> Nieuw</h5>
-<ul>
-<li><strong>Instellingen › Weergave › Hoofdvenster › Knoppenbalk › Kleur per groep</strong>: de symbolen van elke groep in de knoppenbalk krijgen een eigen kleur, naar de gekleurde knoppen van Windows (Bestand groen, Overig oker, Persoon rood, Ga naar grijs, Vensters blauw, Rapport goud, Relaties blauwgroen, Zoek leigrijs, Help paars), met lichtere tinten in de donkere weergave (#614).</li>
-<li><strong>Instellingen › Weergave › Hoofdvenster › Knoppenbalk › Grote knoppen</strong> (standaard uit): grotere symbolen op de knoppen, voor macOS 14 en 15, die de knoppen kleiner tonen dan macOS 26 en later; op macOS 26 en later verandert er niets (#614).</li>
-<li>In <strong>Weergave › Verwantschap…</strong> staan boven de linker- en de rechterlijst de snelzoekvelden, zoals in Windows (één per sorteerkolom, bijvoorbeeld "Snelzoeken: achternaam") (#589).</li>
-</ul>
-<h5><span aria-hidden="true">🔄</span> Gewijzigd</h5>
-<ul>
-<li>Het informatievenster heeft in de zwarte balk de regel "Werkt met bestanden en rapporten van Aldfaer 12.1", nu de versieregel de naam van de Mac-versie toont (#616).</li>
-<li>De hulpprogramma's <code>aldf-template</code> en <code>aldf-gedcom</code> (voor ontwikkelaars) schrijven standaard de programmaversie (M26.12.21 Beta) in de rapportvoetregel en de GEDCOM-kop, zoals de app; met <code>--programmaversie=12.1</code> krijg je de uitvoer van Windows Aldfaer 12.1 voor vergelijkingen (#616).</li>
-<li>De GEDCOM-export schrijft bij de bron Aldfaer de programmaversie (<code>2 VERS M26.12.21 Beta</code>), zoals Windows daar zijn eigen versie schrijft; de GEDCOM-versie (5.5.1 of 7.0) blijft (#616).</li>
-<li>In <strong>Paren zoeken</strong> staat bij het openen het pijltje bij Datum (de paren staan op datum), elke kolomkop zegt in een tooltip dat een klik sorteert, en de kolommen verdelen de breedte van het venster, zodat in een smaller venster geen kolom meer rechts wegvalt (#554).</li>
-<li>De tooltip van een kolomkop in elke personenlijst zegt nu ook "sleep de kop om de kolom te verplaatsen"; de handleiding beschrijft het verslepen van kolommen (de volgorde geldt voor alle personenlijsten, <strong>Standaardkolommen (zoals Windows)</strong> zet haar terug) (#590).</li>
-</ul>
+<h3>Aldfaer M26.12.23 Beta</h3>
 <h5><span aria-hidden="true">🔧</span> Opgelost</h5>
 <ul>
-<li>Onderaan een rapport stond "Gegenereerd met Aldfaer-versie 12.1"; nu staat er de programmaversie, bijvoorbeeld "Gegenereerd met Aldfaer-versie M26.12.21 Beta op ..." (#616).</li>
-<li>Na een herstart door een update (of een andere start waarbij macOS het vorige venster terugzet) konden de menu-items en sneltoetsen die bij de stamboom horen grijs blijven, zoals Ga naar › Referentiepersoon (⇧⌘H) en Maak referentiepersoon, terwijl de knoppen in de knoppenbalk werkten; pas een herstart hielp (#568).</li>
-<li>Een klik op een kolomkop van Verwantschap terwijl de sortering vastgezet is, gaf alleen een piepje; nu staat onder de lijsten "De sortering is vastgezet.", zoals in Windows een melding verschijnt (#589).</li>
-<li>Een stamboom met een tekst die Windows ter plaatse heeft overschreven met een kortere spelling (bijvoorbeeld "AE" als "Æ"), werd geweigerd met "Het bestand is beschadigd … tekst eindigt niet op NUL" (#599).</li>
-<li>GEDCOM-export met tekenset ANSI of ASCII: een naam met een letter met twee losse accenten gaf zonder melding een leeg bestand, en een letter vóór een los accent kon verdwijnen.</li>
+<li>Koppel je een kind aan een ouder zonder partner, dan neemt het de relatie over van het eerste kind van die ouder met ook maar één ouder.</li>
+<li>Werd de lijst met bladwijzers korter (een bladwijzer verwijderd, een persoon met een bladwijzer verwijderd, of een bladwijzer weggevallen bij samenvoegen), dan bleef de laatste bladwijzer in de instellingen van de stamboom (<code>file.ini</code>) staan, voorbij het aantal.</li>
+<li>Op een laag scherm of met een grote tekstgrootte liep <strong>Persoon toevoegen</strong> (Persoon › Nieuw…, en ook Partner, Kind en Ouder koppelen) onder het scherm of achter het Dock door, zodat <strong>OK</strong> en <strong>Annuleer</strong> niet te zien waren; het venster hangt aan het hoofdvenster en is niet te verschuiven (#646).</li>
+<li>In <strong>Weergave › Verwantschap</strong> zakte alleen de lijst waarboven na het typen een volgend snelzoekveld verscheen, zodat de linker- en de rechterlijst niet meer gelijk stonden (#589).</li>
+<li>Na elke wijziging in een zeer grote stamboom bevroor het venster ongeveer een halve seconde, na ongedaan maken of opnieuw zelfs ruim een seconde; nu is dat ongeveer een vijfde seconde, ook na ongedaan maken (#633).</li>
+<li>Bij snel achter elkaar wijzigen in een zeer grote stamboom liepen het bijwerken van het venster en het herstelbestand voor elke wijziging naast elkaar en zat de Mac lang te rekenen (#633).</li>
 </ul>
   </details>
 </section>
 <section>
 <h2>Download controleren</h2>
 <p>Elke DMG is ondertekend met een Developer ID en door Apple genotariseerd. Controle in Terminal:</p>
-<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.21-Beta-20261221.1722.dmg
-spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.21-Beta-20261221.1722.dmg</pre>
+<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.23-Beta-20261223.0219.dmg
+spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.23-Beta-20261223.0219.dmg</pre>
 <p>Het eerste getal moet gelijk zijn aan de SHA-256 hierboven; de tweede opdracht moet <code>accepted</code> en <code>source=Notarized Developer ID</code> melden.</p>
 <p>Updates die de app zelf ophaalt, worden bovendien gecontroleerd met een eigen digitale handtekening (EdDSA) voordat ze worden geïnstalleerd.</p>
 </section>
 <section><h2>Eerdere versies</h2><table><thead><tr><th>Versie</th><th>Build</th><th>Datum</th><th></th></tr></thead><tbody>
+<tr><td>M26.12.21 Beta</td><td>20261221.1722</td><td>22 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261221.1722/Aldfaer-M26.12.21-Beta-20261221.1722.dmg">DMG</a></td></tr>
 <tr><td>M26.12.20 Beta</td><td>20261220.1839</td><td>21 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261220.1839/Aldfaer-M26.12.20-Beta-20261220.1839.dmg">DMG</a></td></tr>
 <tr><td>M26.12.17 Beta</td><td>20261217.2110</td><td>18 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261217.2110/Aldfaer-M26.12.17-Beta-20261217.2110.dmg">DMG</a></td></tr>
 <tr><td>M26.12.16 Beta</td><td>20261216.2204</td><td>17 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261216.2204/Aldfaer-M26.12.16-Beta-20261216.2204.dmg">DMG</a></td></tr>

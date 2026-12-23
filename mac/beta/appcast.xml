@@ -7,6 +7,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer Beta voor Mac</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer M26.12.23 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Wed, 23 Dec 2026 04:10:54 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261223.0219</sparkle:version>
+            <sparkle:shortVersionString>M26.12.23 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.23 Beta
+
+### Opgelost
+
+- Koppel je een kind aan een ouder zonder partner, dan neemt het de relatie over van het eerste kind van die ouder met ook maar één ouder.
+- Werd de lijst met bladwijzers korter (een bladwijzer verwijderd, een persoon met een bladwijzer verwijderd, of een bladwijzer weggevallen bij samenvoegen), dan bleef de laatste bladwijzer in de instellingen van de stamboom (`file.ini`) staan, voorbij het aantal.
+- Op een laag scherm of met een grote tekstgrootte liep **Persoon toevoegen** (Persoon › Nieuw…, en ook Partner, Kind en Ouder koppelen) onder het scherm of achter het Dock door, zodat **OK** en **Annuleer** niet te zien waren; het venster hangt aan het hoofdvenster en is niet te verschuiven (#646).
+- In **Weergave › Verwantschap** zakte alleen de lijst waarboven na het typen een volgend snelzoekveld verscheen, zodat de linker- en de rechterlijst niet meer gelijk stonden (#589).
+- Na elke wijziging in een zeer grote stamboom bevroor het venster ongeveer een halve seconde, na ongedaan maken of opnieuw zelfs ruim een seconde; nu is dat ongeveer een vijfde seconde, ook na ongedaan maken (#633).
+- Bij snel achter elkaar wijzigen in een zeer grote stamboom liepen het bijwerken van het venster en het herstelbestand voor elke wijziging naast elkaar en zat de Mac lang te rekenen (#633).
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261223.0219/Aldfaer-M26.12.23-Beta-20261223.0219.dmg" length="55381527" type="application/octet-stream" sparkle:edSignature="SYNlcvoUa3UirqCoO2sF8Ct8Ca+0t96m2bZ/uDM4giJMhXoDF9q+sszQsGU08+i/RnjYkbHLjPPTMxIH56JFCA=="></enclosure>
+            <aldfaer:sha256>01fbe2288d83af0b8ebbfd8277051b3056ff18f1cee29131d97da69b4d2063a8</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer M26.12.21 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Tue, 22 Dec 2026 04:08:43 +0100</pubDate>
@@ -415,6 +437,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 3vyYLSiEVh1lYAqwYU1Xbi9fNA9TXGfUn6mZ2KVKFcQHZ9tk+4DeunPhyPkOYNgZQqFAUdxYJqBeopd9g8CCAw==
-length: 46753
+edSignature: xlT/Fs1hCEy8T4s07+iX9rtoNHI1kZDN2sLpMSotRnFAv/HfV2qwq60v4AumCKdK3+K6AP2tmrpEWj7xocfhBA==
+length: 49082
 -->
