@@ -2,12 +2,33 @@
 <rss xmlns:aldfaer="https://updates.aldfaer.net/xml-namespaces/aldfaer" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Aldfaer Beta voor Linux (x64)</title>
-        <link>https://updates.aldfaer.net/linux/</link>
+        <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
         <description>Updates van Aldfaer Beta voor Linux (x64)</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer L26.12.23 Beta</title>
+            <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
+            <pubDate>Wed, 23 Dec 2026 03:28:28 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261223.0322</sparkle:version>
+            <sparkle:shortVersionString>L26.12.23 Beta</sparkle:shortVersionString>
+            <description sparkle:format="markdown"><![CDATA[### Nieuw
+- Bewerken: personen, relaties, gebeurtenissen en feiten, betrokkenen, aantekeningen, materiaal, groepen en bladwijzers, in de indeling van Aldfaer 12.1.
+- Ongedaan maken en opnieuw (Ctrl+Z, Ctrl+Y), Opslaan en Opslaan als; bij sluiten de vraag "Wijzigingen opslaan?".
+- Veilig opslaan: het bestand wordt pas vervangen nadat de nieuwe versie is gecontroleerd; een reservekopie van de vorige versie blijft bewaard.
+- Herstel na een onverwachte afsluiting: niet-opgeslagen wijzigingen worden bij de volgende start aangeboden.
+- Slotbestand: een stamboom die al op een andere computer (of in Aldfaer voor Windows) open is, opent alleen-lezen, met de keuze "Open als kopie" of "Toch bewerken". In gesynchroniseerde mappen (OneDrive, Dropbox, Google Drive) wordt ook gekeken of de nieuwste versie al binnen is.
+- Bestandscontrole, Opschonen en Reparatie (schrijven een nieuw bestand), Controleer gegevens en Mogelijk dubbele personen, Personen samenvoegen.
+- Bestand › Nieuw, GEDCOM importeren in een nieuwe stamboom, oude Aldfaer 6/7-bestanden omzetten, Zoek Aldfaer-bestanden, Eerdere versies, handmatige veiligheidskopie.
+
+### Let op
+- Dit is een testversie voor het Aldfaer-team. Werk met een kopie van je stamboom, niet met het origineel.]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/linux-20261223.0322/Aldfaer-Beta-L26.12.23-20261223.0322-x64.tar.gz" length="49974525" type="application/octet-stream" sparkle:edSignature="NLW9sholS9440+D76BUXc4loPxD/fuNekNlqnSK0twaT2BHOTF7yHhyR7SxpDezxso/UIHTKhy4gOoGWLUQ1CA==" />
+            <aldfaer:sha256>7c9191cf03c726548bdd0beab1e6153688fe39ac5d584e1bfa6a4cda734196d1</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer L26.12.21 Beta</title>
-            <link>https://updates.aldfaer.net/linux/</link>
+            <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
             <pubDate>Mon, 21 Dec 2026 16:31:22 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261221.1551</sparkle:version>
