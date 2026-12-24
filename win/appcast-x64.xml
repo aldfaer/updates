@@ -9,6 +9,42 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>Aldfaer W26.12.24 Beta</title>
             <link>https://www.kubben.nl/aldfaer/beta/win/</link>
+            <pubDate>Thu, 24 Dec 2026 22:11:39 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261224.2201</sparkle:version>
+            <sparkle:shortVersionString>W26.12.24 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.0.17763</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Nieuw
+- De Kalender (Tonen › Kalender, Ctrl+Shift+K): verjaardagen, sterfdagen en feestdagen, met een overzicht en eigen instellingen.
+- Aldfaer opent de laatst geopende stamboom en zet het hoofdvenster terug waar het stond. Beide zet je uit in Instellingen › Algemeen.
+- Staat Aldfaer 12 op je computer, dan vraagt Aldfaer één keer of het de instellingen daarvan mag overnemen. Aldfaer 12 zelf verandert niet.
+- De sneltoetsen van het hoofdvenster van Aldfaer 12, zoals Ctrl+N, Ctrl+I, F9 (open vensters) en F12 (afdrukken). Shift+Alt+R (alleen lezen) werkt nog niet.
+- Instellingen werkt zoals in Windows: links een boom met pagina's, en je wijzigingen gelden pas na Opslaan. Annuleer verandert niets. Nieuw zijn Vensters (kleuren en symbolen) en Hoofdvenster (wat je ziet). Met Opslaan als… maak je een profiel.
+- Een zoekresultaat bewaar je als groep of maak je tot overzicht. Verwantschap heeft de knop Rapport.
+- In de personenlijst voeg je de geselecteerde personen toe aan een nieuwe of bestaande groep.
+- De tabbladen tonen aantallen en symbolen, met kleine afbeeldingen bij Geboorte, Huwelijk, Overlijden en Feiten.
+- Ctrl+klik op een plaats opent de kaart, op een achternaam CBG Familienamen en op een voornaam de Meertens Voornamenbank. Pas na die klik gaat de inhoud van dat veld naar de site.
+
+### Verbeterd
+- De vensters zijn ingedeeld zoals in Aldfaer 12: Instellingen, Persoon toevoegen en koppelen, Feit, Materiaal, Groepen, Verwantschap, Controleer gegevens en Eigenschappen.
+- Persoon toevoegen en koppelen: Volgende toevoegen of Volgende koppelen bewaart en geeft meteen een leeg formulier.
+- Verwantschap: kies de twee personen in twee lijsten naast elkaar, met snelzoeken en Automatisch berekenen.
+- Materiaal: rechts naast de lijst staan de foto, Publiceren, de omschrijving en de gekoppelde personen.
+- Tijdens het opslaan van een grote stamboom werk je gewoon door, en bij het openen staat Aldfaer veel korter stil. De statusbalk onderaan zegt wat er loopt.
+- Veel personen tegelijk verwijderen en werken met groepen met regels gaat sneller bij grote stambomen.
+- Deze menu-onderdelen werken nu ook: Knippen, Kopiëren en Plakken, Persoon › Bestand, Gezin ontkoppelen, Ga naar › Gezin en Online support.
+
+### Opgelost
+- Open als kopie maakt altijd een kopie van de stamboom die je zag toen je de opdracht gaf. Eerder kon het een andere stamboom zijn, als je die intussen opende.
+
+### Let op
+- Dit is een testversie voor het Aldfaer-team. Werk met een kopie van je stamboom, niet met het origineel.]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/win-20261224.2201/Aldfaer-Beta-W26.12.24-20261224.2201-x64-setup.exe" length="45491813" type="application/octet-stream" sparkle:edSignature="TW5IjMo/X8jvFaoNgrc0kBXvd1KPepmLUMGQhZZrLS9l/HEtvmT/XWfVs3MRp6rCnkKUqgJw0aSzSf2lSqmIAg=="></enclosure>
+            <aldfaer:sha256>651e3615ce4d585d043db278623958688ea0d125cd194ff5ed86442134f905fd</aldfaer:sha256>
+        </item>
+        <item>
+            <title>Aldfaer W26.12.24 Beta</title>
+            <link>https://www.kubben.nl/aldfaer/beta/win/</link>
             <pubDate>Thu, 24 Dec 2026 19:17:40 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261224.1838</sparkle:version>
@@ -148,6 +184,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 6Vn0nsDTmWzpv7dBw7HnvylKwg/Vq0av8vvZLi9y5gbNMyd37G+jDx8NOfh7QXpNOxgpLdNDOZKIuC4XNdG1CA==
-length: 14054
+edSignature: SjWBX/+cZDUR9JVQ79ACO1UGSYASE63A3WDDV+7NX6ndWuqyFDqcLmDtakywwL0ng7kLlCD5lMVTzMOi3eU4Bw==
+length: 17596
 -->
