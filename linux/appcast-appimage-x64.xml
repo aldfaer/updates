@@ -9,6 +9,29 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>Aldfaer L26.12.24 Beta</title>
             <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
+            <pubDate>Thu, 24 Dec 2026 19:17:51 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261224.1838</sparkle:version>
+            <sparkle:shortVersionString>L26.12.24 Beta</sparkle:shortVersionString>
+            <description sparkle:format="markdown"><![CDATA[### Nieuw
+- De vijf standaardrapporten (Persoon › Rapporten en de knoppen in de knoppenbalk) worden meteen gemaakt van de getoonde persoon, met het sjabloon dat je in Instellingen › Rapporten koos.
+- Instellingen › Veiligheidskopie: je kiest zelf de map, gaat terug naar de standaardmap, en laat een onthouden antwoord weer vragen.
+- Instellingen › Algemeen: Toon alle dialogen. Vragen waarbij je je antwoord liet onthouden, worden dan weer gesteld.
+
+### Verbeterd
+- De knoppen Opslaan, Instellingen, Groepen en Materiaal in de knoppenbalk werken. Opslaan kan ook terwijl je nog in een veld typt.
+- Grote stambomen: naar een andere persoon gaan, wijzigen, ongedaan maken en de personenlijst verversen gaan sneller.
+- Meldingen noemen niet meer de Mac, de Finder of het menu Archief.
+- De handleiding beschrijft alleen nog wat er in deze versie zit.
+
+### Let op
+- Dit is een testversie voor het Aldfaer-team. Werk met een kopie van je stamboom, niet met het origineel.]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/linux-20261224.1838/Aldfaer-Beta-L26.12.24-20261224.1838-x86_64.AppImage" length="58825208" type="application/octet-stream" sparkle:edSignature="MlTqwzZ0joCikumGBfCCaxRn8aZkatnyq7tdkIptMxBXf0+kfnk9WCvbtombO/23wwMRwHlIZG9T7U2lhny6DQ=="></enclosure>
+            <aldfaer:sha256>0f5371f17994786233acf8bcbb51bea92cffdcc740678878e931d2e9310ea942</aldfaer:sha256>
+        </item>
+        <item>
+            <title>Aldfaer L26.12.24 Beta</title>
+            <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
             <pubDate>Thu, 24 Dec 2026 15:38:09 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261224.1206</sparkle:version>
@@ -83,6 +106,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: i2rzOGBMR85HrM1wfSDUyiH2AXbsD1seNXQTItO9E9upo1H9fYEDnWGUIypNHsH92Cu6J8J0gs7rsoe3PtWXAQ==
-length: 8185
+edSignature: l2Yz9QIKwAmzZy4EtJT+aYZG7llmkyUKU5d/wQ/ZbAgXJ5tR0QyX9m8dqyeNic2nm9cCF+BBpCIsW0qDvqAHAw==
+length: 10085
 -->
