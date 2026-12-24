@@ -9,6 +9,42 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>Aldfaer M26.12.23 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Thu, 24 Dec 2026 04:08:55 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261223.2258</sparkle:version>
+            <sparkle:shortVersionString>M26.12.23 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.23 Beta
+
+### Nieuw
+
+- Onder de groepen van de persoon staan, zoals in Windows, onder "Personen (n)" de leden van de gekozen groep; klik op een groep om zijn leden te zien, dubbelklik op een persoon om naar die persoon te gaan (#570).
+- Rechtsklik op een kolomkop toont onderaan de aangeklikte kolom met Naar het begin, Eén plaats naar links en Eén plaats naar rechts, handig als een kolom ver buiten beeld staat (#643).
+- Persoon › Geslacht wisselen ⌃⌘G (Ctrl+G), Rapportage Wizard… ⇧⌘W (Shift+Ctrl+W) en Venster › Sluit alle vensters ⌥⌘W (Alt+Q) (#597).
+- Op het tabblad **Niet-gekoppelde bestanden** van het venster Materiaal sorteer je met een klik op een kolomkop (Pad, Naam, Type, Grootte) en zoek je met het snelzoekveld in de gesorteerde kolom; rechts staat het gekozen bestand; onderaan verplaatst **Bestand(en) verplaatsen…** de gekozen bestanden naar een map die je kiest (met een vraag als de naam daar al bestaat; het bestaande bestand gaat dan naar de prullenmand) en zet **Bestand(en) verwijderen…** ze na een vraag in de prullenmand (#650).
+
+### Gewijzigd
+
+- De lijst links begint smaller, zodat de informatiepagina meer ruimte krijgt (#642).
+- Heb je versies overgeslagen, dan staan onder de tekst van deze versie ook de wijzigingen van de eerdere versies sinds de versie die je had (tot vier) (#638).
+- Na het kiezen van het GEDCOM-bestand staat er meteen een stamboom, zoals Windows: dezelfde naam met .aldf in de map Stambomen (bestaat die naam al, dan met een nummer erachter) (#592).
+- Personen (ouders, kinderen, partners, betrokkenen) staan met hun interne nummer, bijvoorbeeld "Jan Jansen (nr. 12)" (#620).
+- De knop Wat is nieuw… (DMG-versie) en zonder de Bonus rapporten; het venster dat na een update vanzelf de wijzigingen toont, staat standaard uit (#638, #640).
+- Het logvenster volgt Windows (#628).
+- Een stap van ongedaan maken bewaart alleen nog wat er veranderde, niet meer de hele stand van ervoor.
+- Velden met aanvulling (namen, plaatsen, bronnen; in Persoon toevoegen, op het persoonsscherm en in de feitdialoog) vullen aan zoals Aldfaer voor Windows: de eerste passende tekst uit de stamboom wordt in het veld aangevuld en het aangevulde deel is geselecteerd; verder typen vervangt het, Tab neemt het over (#646).
+- **Stamboom › Bestand opschonen…** en **Stamboom › Bestandscontrole en -reparatie…** maken geen nieuw bestand met een andere naam meer (#622).
+- In `docs/Prestatie-nl.md` staat per fase waar de tijd van een geslachtswissel in een stamboom van 210.000 personen naartoe gaat (#633).
+- In het venster **Materiaal** (tabblad Gekoppelde bestanden) staan de gekoppelde personen nu in een tabel met de kolommen **Gekoppelde personen** en **Hoort bij**, zoals in Windows (#649).
+
+En 12 andere wijzigingen; zie Builds.md.
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261223.2258/Aldfaer-M26.12.23-Beta-20261223.2258.dmg" length="54354473" type="application/octet-stream" sparkle:edSignature="+hZyWWLakjqbTA3lTFzhDZhiAdp1EEnM3IqqU2atRD2iSY2KdwTyHLYTsJZdIlkuCPc1rBai5Vc5aMw9bMn9Dg=="></enclosure>
+            <aldfaer:sha256>6588c2b375b8b5ae628b0992fe1ef996a6568483aabe539039a04244a002cdb4</aldfaer:sha256>
+        </item>
+        <item>
+            <title>Aldfaer M26.12.23 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Wed, 23 Dec 2026 04:10:54 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261223.0219</sparkle:version>
@@ -437,6 +473,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: xlT/Fs1hCEy8T4s07+iX9rtoNHI1kZDN2sLpMSotRnFAv/HfV2qwq60v4AumCKdK3+K6AP2tmrpEWj7xocfhBA==
-length: 49082
+edSignature: vxo1vtIQdRQChssR/KI735d2Tvk7q+O09dYS5PTur1E1JgrBpHe8puGAjpt/+D7aYZVvVT8+hHIzqCg8wdaVDQ==
+length: 52886
 -->

@@ -170,34 +170,48 @@ html.kerst .kerst-deco { display:block; position:fixed; inset:0; z-index:-1; poi
 <p class="lead">Aldfaer Beta is de vroege testversie van Aldfaer voor macOS, met de nieuwste wijzigingen. Het is een aparte app naast Aldfaer, met eigen instellingen. Download de schijfkopie (DMG), open hem en sleep Aldfaer Beta naar Programma's.</p>
 <section class="release rc beta">
   <h2>Beta (testversie)</h2>
-  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261223.0219/Aldfaer-M26.12.23-Beta-20261223.0219.dmg">Download Aldfaer-M26.12.23-Beta-20261223.0219.dmg</a></p>
-  <dl><div><dt>Versie</dt><dd>M26.12.23 Beta (build 20261223.0219)</dd></div>
-<div><dt>Datum</dt><dd>23 december 2026</dd></div>
+  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261223.2258/Aldfaer-M26.12.23-Beta-20261223.2258.dmg">Download Aldfaer-M26.12.23-Beta-20261223.2258.dmg</a></p>
+  <dl><div><dt>Versie</dt><dd>M26.12.23 Beta (build 20261223.2258)</dd></div>
+<div><dt>Datum</dt><dd>24 december 2026</dd></div>
 <div><dt>Vereist</dt><dd>macOS 14.0 of nieuwer</dd></div>
-<div><dt>Grootte</dt><dd>55.4 MB</dd></div>
-<div><dt>SHA-256</dt><dd><code class="sha">01fbe2288d83af0b8ebbfd8277051b3056ff18f1cee29131d97da69b4d2063a8</code></dd></div></dl>
+<div><dt>Grootte</dt><dd>54.4 MB</dd></div>
+<div><dt>SHA-256</dt><dd><code class="sha">6588c2b375b8b5ae628b0992fe1ef996a6568483aabe539039a04244a002cdb4</code></dd></div></dl>
   <details open><summary>Wat is er nieuw</summary>
 <h3>Aldfaer M26.12.23 Beta</h3>
-<h5><span aria-hidden="true">🔧</span> Opgelost</h5>
+<h5><span aria-hidden="true">✨</span> Nieuw</h5>
 <ul>
-<li>Koppel je een kind aan een ouder zonder partner, dan neemt het de relatie over van het eerste kind van die ouder met ook maar één ouder.</li>
-<li>Werd de lijst met bladwijzers korter (een bladwijzer verwijderd, een persoon met een bladwijzer verwijderd, of een bladwijzer weggevallen bij samenvoegen), dan bleef de laatste bladwijzer in de instellingen van de stamboom (<code>file.ini</code>) staan, voorbij het aantal.</li>
-<li>Op een laag scherm of met een grote tekstgrootte liep <strong>Persoon toevoegen</strong> (Persoon › Nieuw…, en ook Partner, Kind en Ouder koppelen) onder het scherm of achter het Dock door, zodat <strong>OK</strong> en <strong>Annuleer</strong> niet te zien waren; het venster hangt aan het hoofdvenster en is niet te verschuiven (#646).</li>
-<li>In <strong>Weergave › Verwantschap</strong> zakte alleen de lijst waarboven na het typen een volgend snelzoekveld verscheen, zodat de linker- en de rechterlijst niet meer gelijk stonden (#589).</li>
-<li>Na elke wijziging in een zeer grote stamboom bevroor het venster ongeveer een halve seconde, na ongedaan maken of opnieuw zelfs ruim een seconde; nu is dat ongeveer een vijfde seconde, ook na ongedaan maken (#633).</li>
-<li>Bij snel achter elkaar wijzigen in een zeer grote stamboom liepen het bijwerken van het venster en het herstelbestand voor elke wijziging naast elkaar en zat de Mac lang te rekenen (#633).</li>
+<li>Onder de groepen van de persoon staan, zoals in Windows, onder "Personen (n)" de leden van de gekozen groep; klik op een groep om zijn leden te zien, dubbelklik op een persoon om naar die persoon te gaan (#570).</li>
+<li>Rechtsklik op een kolomkop toont onderaan de aangeklikte kolom met Naar het begin, Eén plaats naar links en Eén plaats naar rechts, handig als een kolom ver buiten beeld staat (#643).</li>
+<li>Persoon › Geslacht wisselen ⌃⌘G (Ctrl+G), Rapportage Wizard… ⇧⌘W (Shift+Ctrl+W) en Venster › Sluit alle vensters ⌥⌘W (Alt+Q) (#597).</li>
+<li>Op het tabblad <strong>Niet-gekoppelde bestanden</strong> van het venster Materiaal sorteer je met een klik op een kolomkop (Pad, Naam, Type, Grootte) en zoek je met het snelzoekveld in de gesorteerde kolom; rechts staat het gekozen bestand; onderaan verplaatst <strong>Bestand(en) verplaatsen…</strong> de gekozen bestanden naar een map die je kiest (met een vraag als de naam daar al bestaat; het bestaande bestand gaat dan naar de prullenmand) en zet <strong>Bestand(en) verwijderen…</strong> ze na een vraag in de prullenmand (#650).</li>
 </ul>
+<h5><span aria-hidden="true">🔄</span> Gewijzigd</h5>
+<ul>
+<li>De lijst links begint smaller, zodat de informatiepagina meer ruimte krijgt (#642).</li>
+<li>Heb je versies overgeslagen, dan staan onder de tekst van deze versie ook de wijzigingen van de eerdere versies sinds de versie die je had (tot vier) (#638).</li>
+<li>Na het kiezen van het GEDCOM-bestand staat er meteen een stamboom, zoals Windows: dezelfde naam met .aldf in de map Stambomen (bestaat die naam al, dan met een nummer erachter) (#592).</li>
+<li>Personen (ouders, kinderen, partners, betrokkenen) staan met hun interne nummer, bijvoorbeeld "Jan Jansen (nr. 12)" (#620).</li>
+<li>De knop Wat is nieuw… (DMG-versie) en zonder de Bonus rapporten; het venster dat na een update vanzelf de wijzigingen toont, staat standaard uit (#638, #640).</li>
+<li>Het logvenster volgt Windows (#628).</li>
+<li>Een stap van ongedaan maken bewaart alleen nog wat er veranderde, niet meer de hele stand van ervoor.</li>
+<li>Velden met aanvulling (namen, plaatsen, bronnen; in Persoon toevoegen, op het persoonsscherm en in de feitdialoog) vullen aan zoals Aldfaer voor Windows: de eerste passende tekst uit de stamboom wordt in het veld aangevuld en het aangevulde deel is geselecteerd; verder typen vervangt het, Tab neemt het over (#646).</li>
+<li><strong>Stamboom › Bestand opschonen…</strong> en <strong>Stamboom › Bestandscontrole en -reparatie…</strong> maken geen nieuw bestand met een andere naam meer (#622).</li>
+<li>In <code>docs/Prestatie-nl.md</code> staat per fase waar de tijd van een geslachtswissel in een stamboom van 210.000 personen naartoe gaat (#633).</li>
+<li>In het venster <strong>Materiaal</strong> (tabblad Gekoppelde bestanden) staan de gekoppelde personen nu in een tabel met de kolommen <strong>Gekoppelde personen</strong> en <strong>Hoort bij</strong>, zoals in Windows (#649).</li>
+</ul>
+<p>En 12 andere wijzigingen; zie Builds.md.</p>
   </details>
 </section>
 <section>
 <h2>Download controleren</h2>
 <p>Elke DMG is ondertekend met een Developer ID en door Apple genotariseerd. Controle in Terminal:</p>
-<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.23-Beta-20261223.0219.dmg
-spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.23-Beta-20261223.0219.dmg</pre>
+<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.23-Beta-20261223.2258.dmg
+spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.23-Beta-20261223.2258.dmg</pre>
 <p>Het eerste getal moet gelijk zijn aan de SHA-256 hierboven; de tweede opdracht moet <code>accepted</code> en <code>source=Notarized Developer ID</code> melden.</p>
 <p>Updates die de app zelf ophaalt, worden bovendien gecontroleerd met een eigen digitale handtekening (EdDSA) voordat ze worden geïnstalleerd.</p>
 </section>
 <section><h2>Eerdere versies</h2><table><thead><tr><th>Versie</th><th>Build</th><th>Datum</th><th></th></tr></thead><tbody>
+<tr><td>M26.12.23 Beta</td><td>20261223.0219</td><td>23 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261223.0219/Aldfaer-M26.12.23-Beta-20261223.0219.dmg">DMG</a></td></tr>
 <tr><td>M26.12.21 Beta</td><td>20261221.1722</td><td>22 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261221.1722/Aldfaer-M26.12.21-Beta-20261221.1722.dmg">DMG</a></td></tr>
 <tr><td>M26.12.20 Beta</td><td>20261220.1839</td><td>21 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261220.1839/Aldfaer-M26.12.20-Beta-20261220.1839.dmg">DMG</a></td></tr>
 <tr><td>M26.12.17 Beta</td><td>20261217.2110</td><td>18 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261217.2110/Aldfaer-M26.12.17-Beta-20261217.2110.dmg">DMG</a></td></tr>
