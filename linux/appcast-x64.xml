@@ -7,6 +7,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer Beta voor Linux (x64)</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer L26.12.24 Beta</title>
+            <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
+            <pubDate>Thu, 24 Dec 2026 15:38:08 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261224.1206</sparkle:version>
+            <sparkle:shortVersionString>L26.12.24 Beta</sparkle:shortVersionString>
+            <description sparkle:format="markdown"><![CDATA[### Nieuw
+- Bonus rapporten worden meegeleverd. Bij het starten zet Aldfaer de set die bij deze versie hoort in je Invoegtoepassingen (bèta: Bonus rapporten 12.04 bèta; daarnaast "Alle invoegtoepassingen B_team"). Eigen wijzigingen blijven staan en een set die je zelf hebt verwijderd, komt niet terug. Wat er veranderde, meldt Aldfaer één keer.
+- Instellingen › Rapporten › Bestanden heeft de knop "Installeer meegeleverde versie…": daarmee zet je de meegeleverde set terug of werk je hem bij als er een nieuwere of een uit een ander kanaal is meegeleverd.
+- Help › Versiebeheer Aldfaer…: een overzicht van de versies van het programma, de handleiding en de standaardrapporten, met een knop om de versiegegevens te kopiëren.
+- Na een update kan Aldfaer één keer laten zien wat er nieuw is in de nieuwe versie. Dit zet je aan in Instellingen › Updates (standaard uit).
+- GEDCOM importeren stelt meteen een vrije naam voor de nieuwe stamboom voor; een bestaande stamboom wordt nooit overschreven.
+- Nieuwe sneltoetsen: Persoon › Geslacht wisselen (Ctrl+G), Rapportage Wizard (Ctrl+Shift+W) en Onderhoud › Huidige veld (Ctrl+Shift+O) (Windows-profiel; in het Mac-profiel Ctrl+Alt+G voor Geslacht wisselen).
+- Samenvoegen toont bij elke persoon ook het interne nummer.
+
+### Opgelost
+- Meldingen van de rapporten over schrijven buiten de uitvoermap of een bestand dat niet geschreven kan worden, noemden "op de Mac"; ze zijn nu neutraal.
+- Twee keer tegelijk de meegeleverde rapporten installeren kon een onvolledige set achterlaten; installaties wachten nu op elkaar. Een fout bij de knop "Installeer meegeleverde versie…" (bijvoorbeeld een volle schijf) geeft een melding in plaats van het programma te sluiten.
+- Linux: een tweede Aldfaer (of de volgende start) kon de tijdelijke rapportmappen van een Aldfaer die nog draaide verwijderen.
+- Schrijfbeveiliging van de rapporten verder aangescherpt na een onafhankelijke review: mappen legen en verwijderen werkt op de map zoals het rapport hem noemt, Windows-namen die op een plug-inbestand uitkomen worden geweigerd, en de beveiligde stamboommap wordt ook bij andere hoofdletters herkend.
+
+### Let op
+- Dit is een testversie voor het Aldfaer-team. Werk met een kopie van je stamboom, niet met het origineel.]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/linux-20261224.1206/Aldfaer-Beta-L26.12.24-20261224.1206-x64.tar.gz" length="62426071" type="application/octet-stream" sparkle:edSignature="Dqp5vSiiBON13cuhyfcL95HyyO5x4ufd5vlLP5XlLGh8CzfSyulbHiyA4nWy1AFyJ+0V4J7LvkaPRYZ3JlKbDw=="></enclosure>
+            <aldfaer:sha256>6912e0a962baf217f2c56ed8947a4c64c49c373bd617cac1ee14a342e24561d4</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer L26.12.23 Beta</title>
             <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
             <pubDate>Wed, 23 Dec 2026 20:10:26 +0100</pubDate>
@@ -92,6 +119,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 9ItZUGOyepPDuk7PI4QewjmbpEnGAbs63r6IN/wB6IDgKW/VtiubmnTzf2AhXPh89wKyltmZS1SkSchZSudEAA==
-length: 8432
+edSignature: y2MeExienF6fBIvA5eOmcGOTc4ByzIDaQ1t3VCmg4MBpLdpPu6LMX6QeePgRwDqrAU6NNK+OYMT6V3RqszPhCg==
+length: 11633
 -->
