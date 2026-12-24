@@ -9,6 +9,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>Aldfaer W26.12.24 Beta</title>
             <link>https://www.kubben.nl/aldfaer/beta/win/</link>
+            <pubDate>Thu, 24 Dec 2026 19:17:40 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261224.1838</sparkle:version>
+            <sparkle:shortVersionString>W26.12.24 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.0.17763</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Nieuw
+- De vijf standaardrapporten (Persoon › Rapporten en de knoppen in de knoppenbalk) worden meteen gemaakt van de getoonde persoon, met het sjabloon dat je in Instellingen › Rapporten koos.
+- Instellingen › Veiligheidskopie: je kiest zelf de map, gaat terug naar de standaardmap, en laat een onthouden antwoord weer vragen.
+- Instellingen › Algemeen: Toon alle dialogen. Vragen waarbij je je antwoord liet onthouden, worden dan weer gesteld.
+
+### Verbeterd
+- De knoppen Opslaan, Instellingen, Groepen en Materiaal in de knoppenbalk werken. Opslaan kan ook terwijl je nog in een veld typt.
+- Grote stambomen: naar een andere persoon gaan, wijzigen, ongedaan maken en de personenlijst verversen gaan sneller.
+- Meldingen noemen niet meer de Mac, de Finder of het menu Archief.
+- De handleiding beschrijft alleen nog wat er in deze versie zit.
+
+### Let op
+- Dit is een testversie voor het Aldfaer-team. Werk met een kopie van je stamboom, niet met het origineel.]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/win-20261224.1838/Aldfaer-Beta-W26.12.24-20261224.1838-x64-setup.exe" length="45161752" type="application/octet-stream" sparkle:edSignature="if0pmim3rYU1gLe6n1yPx8Q9CGMjzYmFx+E8R7qd/1G48zhhKb3yGhtizY4nDucCtwd790x0fQkc31YsXDYDCQ=="></enclosure>
+            <aldfaer:sha256>b084c71adc5d88eaabdbb3c9d96f8ddef7267067d7428cab7d5ee30662c352b2</aldfaer:sha256>
+        </item>
+        <item>
+            <title>Aldfaer W26.12.24 Beta</title>
+            <link>https://www.kubben.nl/aldfaer/beta/win/</link>
             <pubDate>Thu, 24 Dec 2026 15:38:03 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261224.1206</sparkle:version>
@@ -124,6 +148,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: VrKFM+tfXh3kbw0Z9rnzjxdp07yOLGnAuBNVKZo+UVzgGYvZ6J+xGAr5KJ5SAD2v0WGY5LQ1oKFqcZcMdWwZCA==
-length: 12076
+edSignature: 6Vn0nsDTmWzpv7dBw7HnvylKwg/Vq0av8vvZLi9y5gbNMyd37G+jDx8NOfh7QXpNOxgpLdNDOZKIuC4XNdG1CA==
+length: 14054
 -->
