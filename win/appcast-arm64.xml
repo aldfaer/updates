@@ -7,6 +7,37 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer Beta voor Windows op ARM (arm64)</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer W26.12.25 Beta</title>
+            <link>https://www.kubben.nl/aldfaer/beta/win/</link>
+            <pubDate>Fri, 25 Dec 2026 18:21:30 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261225.1810</sparkle:version>
+            <sparkle:shortVersionString>W26.12.25 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.0.17763</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Nieuw
+- De personenlijst heeft de kolommen Relatie en Ouders, met een regel per partner of ouder. Trek de lijst breder of schuif naar rechts om ze te zien.
+- Met een rechtsklik op een kolomkop van de personenlijst kies je welke kolommen je ziet.
+
+### Verbeterd
+- Snelzoeken in de personenlijst gaat veel sneller bij grote stambomen en houdt je typen niet meer op.
+- Groepen, Zoekresultaat, Materiaal en Onderhoud reageren veel sneller bij grote stambomen.
+- Opslaan als…, Nieuwe stamboom, Open als kopie en het opnieuw openen na opschonen of na het terugzetten van een eerdere versie zetten het venster niet meer vast tijdens het schrijven en lezen.
+- Na het toevoegen of verwijderen van personen in een grote stamboom kun je veel meer eerdere wijzigingen ongedaan maken.
+- GEDCOM-import: een brontekst die vaker voorkomt, wordt één keer bewaard.
+- Tijdens het openen van een stamboom doen sneltoetsen niets meer, zodat je niet per ongeluk de oude stamboom wijzigt.
+
+### Opgelost
+- Neemt een andere computer de stamboom over terwijl je nog in een veld typt, dan gaat die tekst mee met "Bewaar als kopie". Eerder raakte je hem kwijt.
+- Kies je "Niet bewaren" en kan de andere stamboom daarna niet worden geopend, dan toont Aldfaer het bestand zoals het bewaard is.
+- Materiaal: in het zoekveld kun je weer doortypen. Na één letter sprong het toetsenbord naar de lijst.
+- Linux: rapporten werden niet geschreven als de uitvoermap op een schijf staat die niet op hoofdletters let, bijvoorbeeld een Windows-schijf.
+
+### Let op
+- Dit is een testversie voor het Aldfaer-team. Werk met een kopie van je stamboom, niet met het origineel.]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/win-20261225.1810/Aldfaer-Beta-W26.12.25-20261225.1810-arm64-setup.exe" length="42724052" type="application/octet-stream" sparkle:edSignature="a+n4riRYGsqqndUWaJf8KLnEit3DXMPrl0ipaTh1Q2gvCvNlLAeO9LB+uAEJfBD/8Wg8etnxUC+DSIXGXYn+DA=="></enclosure>
+            <aldfaer:sha256>b7087e84e0e997699d742e2bef79c812857cc5d7002f9003e29c1eb2c5356e53</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer W26.12.24 Beta</title>
             <link>https://www.kubben.nl/aldfaer/beta/win/</link>
             <pubDate>Thu, 24 Dec 2026 22:11:38 +0100</pubDate>
@@ -184,6 +215,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Unb3CtsWaRREeenDsqCs8i8BWEzmg9dc7yOj6Zaf+fTn7lcg3MMnf+rrNjjkH2m788+7k7LNWtRY+YFPsVCnDw==
-length: 17602
+edSignature: oioKGxE5ZhVKCaxaqm4WI5lFGXWH9YLRIoYYHxrw+rjqFAINt0JAYC5FYTWJ5fOWVxoyAXLy76XPZdYxmkJ8Bg==
+length: 20246
 -->
