@@ -7,6 +7,38 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer Beta voor Mac</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer M26.12.25 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Fri, 25 Dec 2026 08:09:49 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261225.0401</sparkle:version>
+            <sparkle:shortVersionString>M26.12.25 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.25 Beta
+
+### Gewijzigd
+
+- Het venster Materiaal reageert sneller als je een bestand kiest of iets typt in het zoekveld (gemeten met 13.000 bestanden: 0,1 tot 0,2 seconde, was minstens 0,6 seconde).
+- Groepen, Zoekresultaat en het zoekveld van Onderhoud zijn sneller bij heel veel personen of teksten (gemeten met 210.000 personen: een lijst met personen in ongeveer 0,1 seconde, was 1,5; een letter in Onderhoud met 13.000 teksten zonder merkbare wachttijd, was 0,6 seconde).
+- In heel grote stambomen zie je een wijziging sneller (gemeten in een stamboom van 210.000 personen): een nieuwe achternaam na ongeveer 0,5 seconde (was 1,0), een nieuwe persoon na ongeveer 0,65 seconde (was 1,2) en een verwijderde persoon na ongeveer 0,65 seconde (was 1,3) (#633).
+- Sneller bij heel grote stambomen (gemeten met 210.000 personen): openen en bijwerken na een persoon erbij of eraf ongeveer 0,6 seconde sneller, een wijziging in een stamboom met een groep met selectieregels ongeveer 1,3 seconde, het begin van Controleer gegevens ongeveer 3,5 seconde als je de stamboom aan het bewerken bent, en veel personen tegelijk verwijderen ruim 40%.
+- In het venster GEDCOM-Import kun je het veld Stamboom nu zelf aanpassen, zoals in Windows: typ of plak een pad, of alleen een nieuwe naam (die komt in dezelfde map) (#698).
+
+### Opgelost
+
+- Drukte je in het venster Personenlijst meteen na het typen op Return, dan opende Aldfaer de persoon die daarvoor gekozen was.
+- Bij het importeren van een GEDCOM-bestand sloeg Aldfaer dezelfde brontekst voor elke bronvermelding opnieuw op.
+- In een heel grote stamboom raakte je de oudere stappen van Ongedaan maken kwijt na het toevoegen of verwijderen van een paar personen (met 210.000 personen bleven er na 12 toegevoegde personen 6 stappen over).
+- Snelzoeken in de personenlijst kon de verkeerde persoon openen als de lijst net op dat moment opnieuw werd gesorteerd, bijvoorbeeld door meteen na het wijzigen van een achternaam te gaan zoeken.
+- Een rapport, een overzicht of een GEDCOM-export wachtte hooguit 3 seconden op je laatste wijziging en ging daarna zonder melding verder met de stamboom van vóór die wijziging.
+- Na het wijzigen van een datum (of een ander veld) en Enter verscheen in het veld even de oude waarde, en daarna pas de nieuwe (#699).
+- Beweeg je de muis langs de knoppen in de knoppenbalk, dan verscheen bij een knop eerst even de hint van de knop waar de muis net overheen ging (bijvoorbeeld "Persoonskaart" bij Nageslacht (grafisch)) en pas daarna de goede (#645).
+- De hint van de knop Rapporten bleef na het wisselen van taal (Instellingen › Algemeen) in de taal waarmee Aldfaer gestart was; nu volgt die de gekozen taal, zoals de andere knoppen (#645).
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261225.0401/Aldfaer-M26.12.25-Beta-20261225.0401.dmg" length="54706624" type="application/octet-stream" sparkle:edSignature="jncc5rB4clIAHs9QL/fancFe7gONKJFrnFc47R4iIymNxnUjWF3YZ5ayvVIhxUsgrXgEi2h51ZR2lPyw4foPBg=="></enclosure>
+            <aldfaer:sha256>f6edaaf42029536ae6f530be0b27f5315a015f30aea3bdb4055502f18e473cd0</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer M26.12.23 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Thu, 24 Dec 2026 04:08:55 +0100</pubDate>
@@ -473,6 +505,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: vxo1vtIQdRQChssR/KI735d2Tvk7q+O09dYS5PTur1E1JgrBpHe8puGAjpt/+D7aYZVvVT8+hHIzqCg8wdaVDQ==
-length: 52886
+edSignature: aqSYwB9sQLKSfL9hsexUc1R4wLJc7EKjj6NtujSDdD3pHpFxXqzCkXJc1u+PeuNU6CR9yTI5cO/eM52Wsj8QAQ==
+length: 56607
 -->
