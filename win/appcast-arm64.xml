@@ -7,6 +7,45 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer Beta voor Windows op ARM (arm64)</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer W26.12.26 Beta</title>
+            <link>https://www.kubben.nl/aldfaer/beta/win/</link>
+            <pubDate>Sat, 26 Dec 2026 04:31:23 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261226.0413</sparkle:version>
+            <sparkle:shortVersionString>W26.12.26 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.0.17763</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Nieuw
+- Voorbeeldstamboom: bij de eerste start staat Oranje.aldf in de map Stambomen, om Aldfaer mee te proberen.
+- Bonusrapporten: 80 van de 83 kun je nu starten in het venster Rapporten, onder Overige rapporten. Bij de andere drie staat "(niet beschikbaar)".
+- Tabblad Groepen: onder de groepen zie je de personen van de gekozen groep. Dubbelklik op een persoon om erheen te gaan.
+- Ctrl+klik op een plaats of naam in de personenlijst, of op een adres op het tabblad Feiten, opent de kaart of website.
+- Wil een sjabloon een bestand lezen buiten de map Aldfaer en de map van je stamboom, dan vraagt Aldfaer het eerst.
+- Biedt een bonusrapport een bestand aan, bijvoorbeeld een agenda of een tekening, dan vraagt Aldfaer wat je ermee wilt doen.
+
+### Verbeterd
+- De vensters Zoeken, Verwanten, Kalender, Rapporten, Stamboomzoeker, Koppelen en Verwantschap lijken meer op Aldfaer 12.1; in Koppelen en Verwantschap sorteer je met een klik op een kolomkop.
+- Bij het importeren van een GEDCOM-bestand laat het log nu zien wat er in het bestand staat, met tijdstippen, en op welke regels een melding slaat. Je kunt het log kopiëren.
+- Verwijder je veel personen tegelijk uit een grote stamboom, dan zie je dat Aldfaer bezig is.
+- Kies je andere kolommen in de personenlijst, dan blijven je zoektekst en selectie staan; kolommen kiezen kan nu ook met het toetsenbord.
+- Kan Aldfaer een stamboom niet sluiten omdat er steeds wijzigingen bij komen, dan zegt het dat.
+
+### Opgelost
+- Bij een leeftijd als "ouder dan 60 jaar" is de tekst naast het geslacht weer helemaal te lezen.
+- Paneel Gezin: bij een persoon zonder ouders blijft het paneel leeg, zoals in Aldfaer 12.1.
+- Iets ongedaan maken tijdens het opslaan gaat niet meer verloren als het programma dan stopt.
+- Sluiten wacht nu altijd op een nieuwe stamboom die nog wordt geschreven, en een beschrijving die je tijdens Opslaan als… typt gaat niet meer verloren.
+- Materiaal met een volledig pad, bijvoorbeeld uit een GEDCOM van een ander programma: Pad toont de map waar het bestand staat, en het bestand staat niet meer onder Niet-gekoppelde bestanden.
+- In Materiaal klopt de kolom Pad ook als een bestand naar een hogere map is verplaatst.
+- Linux, Flatpak: "Hoe bijwerken?" legt nu de manier uit die werkt: het nieuwe bestand downloaden en installeren.
+- Linux: een rapport maakt geen tweede map meer als het sjabloon andere hoofdletters gebruikt.
+- Windows: een rapportpagina kon via een omweg toch netwerkverkeer versturen. Dat kan niet meer.
+
+### Let op
+- Dit is een testversie voor het Aldfaer-team. Werk met een kopie van je stamboom, niet met het origineel.]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/win-20261226.0413/Aldfaer-Beta-W26.12.26-20261226.0413-arm64-setup.exe" length="42937985" type="application/octet-stream" sparkle:edSignature="pzmSTpLfzIXDkWLeOHXaM3XW8tGgBUktuHF8qgGnq6D4Ys3WB5BqID06H6Ebkv8j+OzIRufNjgL2te258ywDCA=="></enclosure>
+            <aldfaer:sha256>00c7be1a174785f60fe95e710b632042ccbfb0a747e7a89666fcbba356a191bd</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer W26.12.25 Beta</title>
             <link>https://www.kubben.nl/aldfaer/beta/win/</link>
             <pubDate>Fri, 25 Dec 2026 18:21:30 +0100</pubDate>
@@ -215,6 +254,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: oioKGxE5ZhVKCaxaqm4WI5lFGXWH9YLRIoYYHxrw+rjqFAINt0JAYC5FYTWJ5fOWVxoyAXLy76XPZdYxmkJ8Bg==
-length: 20246
+edSignature: yFFzLbZqRzgIYrho8GP4yeTy4wE7C/xhQ3KX4Vx5H0whVNPJRruczbIsw76kWPUcPwJCKkEgX79iTVpuOzNjAQ==
+length: 23876
 -->
