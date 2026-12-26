@@ -9,6 +9,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>Aldfaer L26.12.26 Beta</title>
             <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
+            <pubDate>Sat, 26 Dec 2026 21:30:31 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261226.2119</sparkle:version>
+            <sparkle:shortVersionString>L26.12.26 Beta</sparkle:shortVersionString>
+            <description sparkle:format="markdown"><![CDATA[### Nieuw
+- Venster Rapporten: met de knop Details lees je de meldingen van het rapport en de tekst die een sjabloon doorgeeft. Je kunt alles of een deel kopiëren.
+- Maakt een rapport geen webpagina maar bijvoorbeeld een RTF-, CSV- of SVG-bestand, dan gaat de Verkenner (Windows) of bestandsbeheer (Linux) open bij dat bestand. Het venster zegt waar het staat.
+- Tabblad Feiten: de lijn tussen de feiten en "Betrokken bij" kun je verslepen. Aldfaer onthoudt de plek.
+- Linux, Flatpak: bijwerken gaat nu met het softwarecentrum of `flatpak update`.
+
+### Gewijzigd
+- Tabblad Feiten: de feiten en "Betrokken bij" vullen samen het hele tabblad.
+- "Betrokken bij" toont de zekerheid en het geslacht als symbool, de namen in hun verwantschapskleur en de symbolen van de persoon. Bij een huwelijk staan beide partners er.
+- Bij het importeren van een GEDCOM-bestand en bij Tussenvoegsels converteren wordt een tussenvoegsel ook afgesplitst als er een vaste spatie in de naam staat. Aldfaer 12.1 doet dat niet.
+
+### Opgelost
+- Onder "Betrokken bij" (tabblad Feiten) en "Betrokkenen (o.a. Getuigen)" (tabbladen Geboorte, Huwelijk en Overlijden) waren de gekoppelde personen niet te zien. Nu wel.
+- Een rapport dat op naam sorteert, zet namen met een accent of trema op de goede plaats: Ömen staat tussen Offenbach en Oppenheim. Sorteren op geboorte-, doop-, overlijdens- of begraafplaats werkt nu ook.
+- Personenlijst en Verwantschap: het tweede en derde snelzoekveld zoeken weer goed. Het volgende veld verschijnt als je in het vorige typt, en Aldfaer vult de gevonden naam aan, zoals in Aldfaer 12.1.
+
+### Let op
+- Linux, Flatpak: heb je Aldfaer Beta al als Flatpak, stap dan één keer over. Je instellingen en stambomen blijven staan: `flatpak uninstall nl.aldfaer.Aldfaer.Beta && flatpak install --user https://updates.aldfaer.net/flatpak/aldfaer-beta.flatpakref`
+- Dit is een testversie voor het Aldfaer-team. Werk met een kopie van je stamboom, niet met het origineel.]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/linux-20261226.2119/Aldfaer-Beta-L26.12.26-20261226.2119-x64.tar.gz" length="62945054" type="application/octet-stream" sparkle:edSignature="tQKI/ODZ7clwKn/MhEl+M35uT7f1XbYEy0THYr4zaF1CncXkvucPOxUhd7uKkrL3YaAosFnr6Cj76FAT8ppPBg=="></enclosure>
+            <aldfaer:sha256>19ba9062492bcde8e5650783a800ff8c36c9f89501f5bc1104d1074e80fc5b7a</aldfaer:sha256>
+        </item>
+        <item>
+            <title>Aldfaer L26.12.26 Beta</title>
+            <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
             <pubDate>Sat, 26 Dec 2026 04:31:30 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261226.0413</sparkle:version>
@@ -245,6 +274,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 92TqEhxz7Izc/YqaE/DSSMCQJrGPjaSiTFeLCNCsHKRMKT3aCagi/yW9oBvm/lurLtXbGsMreNuKU9+MPmaiBg==
-length: 23091
+edSignature: gYp3BjXL9XKdBgLLUY+31mEDSQfZg3IV02vrkcC7tcsRNrMzY1kK/zVxuXlaYDOpKd8u8CZDbe/8kFfITQe/BA==
+length: 25979
 -->
