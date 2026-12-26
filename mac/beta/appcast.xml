@@ -9,6 +9,42 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>Aldfaer M26.12.25 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Sat, 26 Dec 2026 04:08:52 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261225.1934</sparkle:version>
+            <sparkle:shortVersionString>M26.12.25 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.25 Beta
+
+### Nieuw
+
+- Symbolen op de tabbladen laten zien waar een notitie of feiten staan, en op Diversen ook uitzoeken en publicatie, zoals in Windows.
+- Kleuren en symbolen achter personen staan nu ook in Groepen (venster en tabblad), Zoekresultaat, Verwantschap, Kalender, Materiaal, Onderhoud en Uitgesloten van controle op dubbelen.
+- Persoon › Huidige veld op internet (Google Maps of CBG) opent de plaats of de achternaam uit het veld in je browser.
+- Houd Shift ingedrukt als je een rapport met de muis start; dan opent eerst het venster Rapportinstellingen, zoals in Windows (#575).
+- Wil een rapportsjabloon een bestand lezen buiten de map Aldfaer, de map van je stamboom en de gekozen materiaalmap, dan vraagt Aldfaer eerst toestemming.
+
+### Gewijzigd
+
+- In heel grote stambomen reageert Aldfaer sneller op je eerste wijziging na het openen (gemeten met 210.000 personen: het venster staat 0,3 tot 0,5 seconde stil, was 0,9 tot 1,1).
+- Volgen je wijzigingen elkaar in een heel grote stamboom snel op, dan loopt de personenlijst tussendoor mee.
+- Het venster Rapportinstellingen (Shift bij het starten) laat zien welk rapport je start (#575).
+- Ook als een rapportsjabloon alleen wil weten of een bestand buiten de toegestane mappen bestaat, vraagt Aldfaer eerst toestemming.
+- De hint bij een webadres in een tekstveld of notitie verschijnt als de aanwijzer op het adres staat, ook tijdens het typen. ⌘-klik opent het adres onder de aanwijzer (#490).
+- De kaart met de samenvatting (Control ingedrukt boven een persoon) werkt nu ook bij Betrokkenen, Betrokken bij en het Leeftijdoverzicht (#489).
+- Verwijder je in de Personenlijst veel personen tegelijk uit een grote stamboom, dan laat een klein venster zien dat Aldfaer bezig is.
+- De snelzoekvelden boven de personenlijst staan naast elkaar op één regel, zoals in Windows (#711).
+- Doneer! opent de donatiepagina op aldfaer.net.
+- Staan er in je stamboom teksten met HTML-codes (tussen `NT` en `/NT`), dan laat het rapportvenster scripts en andere onderdelen weg die iets kunnen uitvoeren of laden, met een melding boven het rapport.
+
+En 18 andere wijzigingen; zie Builds.md.
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261225.1934/Aldfaer-M26.12.25-Beta-20261225.1934.dmg" length="51689502" type="application/octet-stream" sparkle:edSignature="8M+LJ/LWQAXUdGOQnWuQV1hEAAdTpqqyyYugl/dggzFwI72eMlL3mFshfHLUkPpNV+dukTIWyHd77F30eiviCw=="></enclosure>
+            <aldfaer:sha256>c5d7cbce5c6b0f25effdcf833774a42a407ddea68a4950bf5be9862bed11b9cb</aldfaer:sha256>
+        </item>
+        <item>
+            <title>Aldfaer M26.12.25 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Fri, 25 Dec 2026 08:09:49 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261225.0401</sparkle:version>
@@ -505,6 +541,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: aqSYwB9sQLKSfL9hsexUc1R4wLJc7EKjj6NtujSDdD3pHpFxXqzCkXJc1u+PeuNU6CR9yTI5cO/eM52Wsj8QAQ==
-length: 56607
+edSignature: X3pxvJzHW0xM+1TZ6ixObyIRc9srKPQfLnTtsB1g7G9tx76EcdV96+5xGCnQJWsAzWrl4AAe2YKqOtEVeZAACw==
+length: 59757
 -->
