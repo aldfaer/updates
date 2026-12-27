@@ -7,6 +7,45 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer Beta voor Mac</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer M26.12.27 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Sun, 27 Dec 2026 07:53:39 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261227.0627</sparkle:version>
+            <sparkle:shortVersionString>M26.12.27 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.27 Beta
+
+### Nieuw
+
+- Op het tabblad Groepen kun je de lijn tussen de groepen en de personen van de gekozen groep verslepen, zoals in Windows; Aldfaer onthoudt de plek (#570).
+- Bij "Betrokken bij" staan voor de naam de tekens voor zekerheid en geslacht, zoals in Windows (#757).
+
+### Gewijzigd
+
+- Op de tabbladen Geboorte en Overlijden kies je Doop of Besnijdenis en de vorm van de lijkbezorging in de titel zelf; de aparte regel daaronder is weg (#758).
+- Bij Betrokkenen heet de aangifte alleen nog "Aangifte", en zekerheid en geslacht staan als symbool voor de naam, zoals in Windows; de kolom Zekerheid is weg (#758).
+- Namen op het tabblad Verwanten en bij de betrokkenen staan in de naamkleur van die persoon, zoals in Windows (#761).
+- Bij "Betrokken bij" op het tabblad Feiten hebben de namen de kleur van de persoon en staan de symbolen achter de naam, zoals in Windows (#757).
+- Op het tabblad Feiten vullen de feiten en "Betrokken bij" samen de hele ruimte (#757).
+- Een vaste spatie tussen tussenvoegsel en achternaam telt nu als gewone spatie bij GEDCOM-import en bij Tussenvoegsels converteren, zodat zulke namen goed worden gesplitst; bewust anders dan Windows 12.1.
+- Kiest "Openen in browser..." in een rapportvenster voor aanwijzen in de Finder, bijvoorbeeld bij een CSV-bestand, dan staat nu boven het rapport waarom (#743).
+- Staat een rapport als RTF-, CSV- of Office-bestand geselecteerd in de Finder, dan zegt het rapportvenster er nu bij dat het bestand blijft staan tot je het zelf weggooit.
+- Is een rapport zelf een RTF-, CSV-, TSV-, Word-, Excel- of OpenDocument-bestand, dan opent Aldfaer het niet meer vanzelf.
+- Biedt een rapport een RTF- of CSV-bestand aan, dan kun je het alleen nog opslaan, net als SVG en XML sinds build ET (#111).
+- Biedt een rapport een SVG- of XML-bestand aan (zoals de Nageslachtcirkel met "SVG bestand opslaan"), dan kun je het alleen nog opslaan, niet meer meteen openen (#111).
+- De kaart met de samenvatting (Control ingedrukt boven een persoon) werkt nu ook in de kolommen Relatie en Ouders van de personenlijsten: je krijgt de partner of ouder op de regel onder de muis (#489).
+
+### Opgelost
+
+- Bij Samenvoegen hebben de namen op het tabblad "Betrokken bij" nu ook de kleur van de persoon, zoals in Windows (#761).
+
+En 19 andere wijzigingen; zie Builds.md.
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261227.0627/Aldfaer-M26.12.27-Beta-20261227.0627.dmg" length="50672327" type="application/octet-stream" sparkle:edSignature="sgX0whgQKM1MyTYsPAc36ELMMl0t7O3sZF4HA0rT/qHJB2jcYOneCati2t8l8uVjg/nuZgXzYU/kMPrxziIBAQ=="></enclosure>
+            <aldfaer:sha256>85b2fb47555a595121ba01c1b45359462bfcef91f116dc3ea19c680989dedd51</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer M26.12.25 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Sat, 26 Dec 2026 04:08:52 +0100</pubDate>
@@ -541,6 +580,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: X3pxvJzHW0xM+1TZ6ixObyIRc9srKPQfLnTtsB1g7G9tx76EcdV96+5xGCnQJWsAzWrl4AAe2YKqOtEVeZAACw==
-length: 59757
+edSignature: XwjBxtdC7IB0Kzq/uBD+vRIjKqTf/Zx5EyHiyKPh3TUFP0UtCEEzSb0nGOWsMYkWAptE9MmSl6tUnjtGye3HCA==
+length: 63079
 -->
