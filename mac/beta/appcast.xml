@@ -7,6 +7,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer Beta voor Mac</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer M26.12.28 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Mon, 28 Dec 2026 05:49:41 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261228.0407</sparkle:version>
+            <sparkle:shortVersionString>M26.12.28 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.28 Beta
+
+### Gewijzigd
+
+- De symbolen achter een persoon (notitie, feiten, materiaal, uitzoeken en publicatie) zijn kleiner en rustiger, zodat de naam weer het meest opvalt, zoals in Windows (#783).
+
+### Opgelost
+
+- De vraag na Extra › Taal zegt nu dat je keuze alleen geldt voor rapporten waarvan het sjabloon om een vertaling vraagt; andere rapporten, zoals de Persoonskaart, veranderen niet (#569).
+- Links in een rapport, in de handleiding en op een informatiepagina kunnen geen voorbeeld van de webpagina meer laden.
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261228.0407/Aldfaer-M26.12.28-Beta-20261228.0407.dmg" length="50328582" type="application/octet-stream" sparkle:edSignature="R9nip975j8TR+xnqIl0oqML4DpOD1lWFPwiMUpcUCrkMtUbQvGmwKjPDKTn+N5I+cz4UQSSFNwIeeOpWgitcCA=="></enclosure>
+            <aldfaer:sha256>1aabdc1e8dbd2a8646380a125bad9b7cce3a5d8885600e2b8d633daf6d2ca8f5</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer M26.12.27 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Sun, 27 Dec 2026 07:53:39 +0100</pubDate>
@@ -580,6 +602,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: XwjBxtdC7IB0Kzq/uBD+vRIjKqTf/Zx5EyHiyKPh3TUFP0UtCEEzSb0nGOWsMYkWAptE9MmSl6tUnjtGye3HCA==
-length: 63079
+edSignature: 5UPUjeIQum8MmRpEvB7IPMyrFgwxF3bfhngdBlJ6CkGltS1NaE2Fdw/gM2m9PO1p72N33RdmrHRSqi1amkyZAA==
+length: 64605
 -->
