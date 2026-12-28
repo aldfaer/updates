@@ -7,6 +7,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer Beta voor Linux (x64)</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer L26.12.28 Beta</title>
+            <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
+            <pubDate>Mon, 28 Dec 2026 06:06:16 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261228.0554</sparkle:version>
+            <sparkle:shortVersionString>L26.12.28 Beta</sparkle:shortVersionString>
+            <description sparkle:format="markdown"><![CDATA[### Nieuw
+- Tabblad Groepen: de lijn tussen de groepen en de personen van een groep blijft staan waar je hem naartoe sleept, ook na het opnieuw starten. Een dubbelklik op de lijn zet hem terug.
+
+### Gewijzigd
+- Tabblad Feiten: bij een gebeurtenis van een relatie staat onder "Betrokken bij" geen geslacht meer voor de namen, zoals in Aldfaer 12.1.
+- Windows: het pictogram van Aldfaer is iets groter, zodat het even groot oogt als andere pictogrammen.
+
+### Opgelost
+- De namen in de panelen Partners, Kinderen, Ouders en Gezin en bij de personen van een groep hebben nu de kleur van de verwantschap met de referentiepersoon, zoals in Aldfaer 12.1.
+- Ook in het Leeftijdoverzicht, Verwanten, Verwantschap, Kalender, Zoeken en Groepen hebben de namen de kleur van de verwantschap met de referentiepersoon, zoals in Aldfaer 12.1. Achter de naam staan daar nu ook de symbolen (notitie, feiten, materiaal, nader onderzoek).
+- Diezelfde kleur is er nu ook in Materiaal (gekoppelde personen), Uitgesloten dubbelen, Overzicht samenvattingen en Samenvoegen.
+
+### Let op
+- Dit is een testversie voor het Aldfaer-team. Werk met een kopie van je stamboom, niet met het origineel.]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/linux-20261228.0554/Aldfaer-Beta-L26.12.28-20261228.0554-x64.tar.gz" length="62988482" type="application/octet-stream" sparkle:edSignature="28rkejg1El2vmQmmNnAPG1+pXbOCvL5tSYv3XIENAtFF2Jl583UbQ2dTHPmLvCyftdQvJ3BcdGf/Hs/7YLh9AA=="></enclosure>
+            <aldfaer:sha256>662112dbcc533252d29e0b50f6b3ae9ae72874cb281eaf608f84f037e25560ae</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer L26.12.26 Beta</title>
             <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
             <pubDate>Sat, 26 Dec 2026 21:30:31 +0100</pubDate>
@@ -257,23 +281,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <enclosure url="https://github.com/aldfaer/updates/releases/download/linux-20261223.0322/Aldfaer-Beta-L26.12.23-20261223.0322-x64.tar.gz" length="49974525" type="application/octet-stream" sparkle:edSignature="NLW9sholS9440+D76BUXc4loPxD/fuNekNlqnSK0twaT2BHOTF7yHhyR7SxpDezxso/UIHTKhy4gOoGWLUQ1CA=="></enclosure>
             <aldfaer:sha256>7c9191cf03c726548bdd0beab1e6153688fe39ac5d584e1bfa6a4cda734196d1</aldfaer:sha256>
         </item>
-        <item>
-            <title>Aldfaer L26.12.21 Beta</title>
-            <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
-            <pubDate>Mon, 21 Dec 2026 16:31:22 +0100</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>20261221.1551</sparkle:version>
-            <sparkle:shortVersionString>L26.12.21 Beta</sparkle:shortVersionString>
-            <description sparkle:format="markdown"><![CDATA[### Nieuw
-
-- Eerste interne testversie van **Aldfaer Beta** voor Windows (x64 en ARM) en Linux (x64) met een installatieprogramma.
-- Aldfaer Beta zoekt bij het starten zelf naar nieuwe versies (uit te zetten via **Extra › Automatisch zoeken naar updates**); **Help › Controleren op updates…** zoekt meteen.
-- Deze versie leest stambomen en maakt rapporten; bewerken komt later.]]></description>
-            <enclosure url="https://github.com/aldfaer/updates/releases/download/linux-20261221.1551/Aldfaer-Beta-L26.12.21-20261221.1551-x64.tar.gz" length="48904701" type="application/octet-stream" sparkle:edSignature="MjxGRO2FrJzjxtlqWP1kahOvEhv0r8TR2P7dhycLs2slEfkLWQUTF+Nn3kESV39hDhgRUBd9lzjyoa/BAXkcDw=="></enclosure>
-            <aldfaer:sha256>5be3c2602845cf8daa88eb3cdac2efd5872845dd948d6bd10d14c029e8aacaef</aldfaer:sha256>
-        </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: gYp3BjXL9XKdBgLLUY+31mEDSQfZg3IV02vrkcC7tcsRNrMzY1kK/zVxuXlaYDOpKd8u8CZDbe/8kFfITQe/BA==
-length: 25979
+edSignature: YNS2dLzjSPuUu/rokmzDJpIESJt80Nx6cRAojok3g5LtiUthmsemRnlsrElcaAt8FICoE9ZqaqZOQi9NBNmnBA==
+length: 26763
 -->

@@ -7,6 +7,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer Beta voor Linux (AppImage)</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer L26.12.28 Beta</title>
+            <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
+            <pubDate>Mon, 28 Dec 2026 06:06:17 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261228.0554</sparkle:version>
+            <sparkle:shortVersionString>L26.12.28 Beta</sparkle:shortVersionString>
+            <description sparkle:format="markdown"><![CDATA[### Nieuw
+- Tabblad Groepen: de lijn tussen de groepen en de personen van een groep blijft staan waar je hem naartoe sleept, ook na het opnieuw starten. Een dubbelklik op de lijn zet hem terug.
+
+### Gewijzigd
+- Tabblad Feiten: bij een gebeurtenis van een relatie staat onder "Betrokken bij" geen geslacht meer voor de namen, zoals in Aldfaer 12.1.
+- Windows: het pictogram van Aldfaer is iets groter, zodat het even groot oogt als andere pictogrammen.
+
+### Opgelost
+- De namen in de panelen Partners, Kinderen, Ouders en Gezin en bij de personen van een groep hebben nu de kleur van de verwantschap met de referentiepersoon, zoals in Aldfaer 12.1.
+- Ook in het Leeftijdoverzicht, Verwanten, Verwantschap, Kalender, Zoeken en Groepen hebben de namen de kleur van de verwantschap met de referentiepersoon, zoals in Aldfaer 12.1. Achter de naam staan daar nu ook de symbolen (notitie, feiten, materiaal, nader onderzoek).
+- Diezelfde kleur is er nu ook in Materiaal (gekoppelde personen), Uitgesloten dubbelen, Overzicht samenvattingen en Samenvoegen.
+
+### Let op
+- Dit is een testversie voor het Aldfaer-team. Werk met een kopie van je stamboom, niet met het origineel.]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/linux-20261228.0554/Aldfaer-Beta-L26.12.28-20261228.0554-x86_64.AppImage" length="59333112" type="application/octet-stream" sparkle:edSignature="5yNwHoStrV1UCTFycRhGqrIegEiPM1/TlgdFQJFm44TWStCM5ix2HV+fry8sw2fMYswqZagDU/AjUIASnkBFBA=="></enclosure>
+            <aldfaer:sha256>6053df2a4e4b17bca5502f945ecd0355a98b37addf494b612574eb1ba65686c6</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer L26.12.26 Beta</title>
             <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
             <pubDate>Sat, 26 Dec 2026 21:30:32 +0100</pubDate>
@@ -238,6 +262,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: btxi35WhxcUNTZWre34Q2osaIagoS2QE3fI15gNx09B3S1a2sAZH9TqQIkC3ZfQdhOzuXNX0PWea+Ikrw+QQBQ==
-length: 22556
+edSignature: FWK4jYF3ylWLXmG56iLRp+2JnurHP37jGXrowyfNWL5+psJpqkpmTOwUMm1ytruJu9WMOhg4XoZ7emjKlOC+Bw==
+length: 24648
 -->
