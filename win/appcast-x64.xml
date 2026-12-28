@@ -7,6 +7,31 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer Beta voor Windows op Intel/AMD (x64)</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer W26.12.28 Beta</title>
+            <link>https://www.kubben.nl/aldfaer/beta/win/</link>
+            <pubDate>Mon, 28 Dec 2026 06:06:06 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261228.0554</sparkle:version>
+            <sparkle:shortVersionString>W26.12.28 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.0.17763</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[### Nieuw
+- Tabblad Groepen: de lijn tussen de groepen en de personen van een groep blijft staan waar je hem naartoe sleept, ook na het opnieuw starten. Een dubbelklik op de lijn zet hem terug.
+
+### Gewijzigd
+- Tabblad Feiten: bij een gebeurtenis van een relatie staat onder "Betrokken bij" geen geslacht meer voor de namen, zoals in Aldfaer 12.1.
+- Windows: het pictogram van Aldfaer is iets groter, zodat het even groot oogt als andere pictogrammen.
+
+### Opgelost
+- De namen in de panelen Partners, Kinderen, Ouders en Gezin en bij de personen van een groep hebben nu de kleur van de verwantschap met de referentiepersoon, zoals in Aldfaer 12.1.
+- Ook in het Leeftijdoverzicht, Verwanten, Verwantschap, Kalender, Zoeken en Groepen hebben de namen de kleur van de verwantschap met de referentiepersoon, zoals in Aldfaer 12.1. Achter de naam staan daar nu ook de symbolen (notitie, feiten, materiaal, nader onderzoek).
+- Diezelfde kleur is er nu ook in Materiaal (gekoppelde personen), Uitgesloten dubbelen, Overzicht samenvattingen en Samenvoegen.
+
+### Let op
+- Dit is een testversie voor het Aldfaer-team. Werk met een kopie van je stamboom, niet met het origineel.]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/win-20261228.0554/Aldfaer-Beta-W26.12.28-20261228.0554-x64-setup.exe" length="45787025" type="application/octet-stream" sparkle:edSignature="fRJ5K9v8lloV8hHwuR+b1UwA2RM/wWy7hsX7G5Uw7eXA1PCDB6crwA5T0POXJ0/4QS4DjuZQ7EAqUExnFXq1Bw=="></enclosure>
+            <aldfaer:sha256>197153272025388d5999474bddc1bfc47cd9da8b2a716991d91fc737458e72b5</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer W26.12.26 Beta</title>
             <link>https://www.kubben.nl/aldfaer/beta/win/</link>
             <pubDate>Sat, 26 Dec 2026 21:30:25 +0100</pubDate>
@@ -266,24 +291,8 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <enclosure url="https://github.com/aldfaer/updates/releases/download/win-20261223.0322/Aldfaer-Beta-W26.12.23-20261223.0322-x64-setup.exe" length="38755383" type="application/octet-stream" sparkle:edSignature="RDYGykknEGBp9d1wRJZsKWyOBKoOELdurJsG0ttvYE8/QG7k8y5nQTCl1UfFHr2Gr3iw8a7lMTB4VQV1twjuDQ=="></enclosure>
             <aldfaer:sha256>93897623b8fd44a7cba2b5080ac07853b3f9ad17c45720b5b1849aa8dfb98f46</aldfaer:sha256>
         </item>
-        <item>
-            <title>Aldfaer W26.12.21 Beta</title>
-            <link>https://www.kubben.nl/aldfaer/beta/win/</link>
-            <pubDate>Mon, 21 Dec 2026 16:31:11 +0100</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>20261221.1551</sparkle:version>
-            <sparkle:shortVersionString>W26.12.21 Beta</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.0.17763</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[### Nieuw
-
-- Eerste interne testversie van **Aldfaer Beta** voor Windows (x64 en ARM) en Linux (x64) met een installatieprogramma.
-- Aldfaer Beta zoekt bij het starten zelf naar nieuwe versies (uit te zetten via **Extra › Automatisch zoeken naar updates**); **Help › Controleren op updates…** zoekt meteen.
-- Deze versie leest stambomen en maakt rapporten; bewerken komt later.]]></description>
-            <enclosure url="https://github.com/aldfaer/updates/releases/download/win-20261221.1551/Aldfaer-Beta-W26.12.21-20261221.1551-x64-setup.exe" length="38040796" type="application/octet-stream" sparkle:edSignature="hDIDrD+RRRW/+S0j8ymUUZaMH5KX7ylxb/pePddTQmo7ZMlAoZdE9urCtAbrEsvcQkOMD1REpY+pDQ2r8PGKAg=="></enclosure>
-            <aldfaer:sha256>b089b68ab6d20ccca50d275d2122829ea2aa0b9419b856afbd83661db7f22f50</aldfaer:sha256>
-        </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: LBhY//OaZr6cCkey5s5AhZqFV+Spj83+xkfUXXiyt6FO4wPjjbB6ag8b3NZa1XL3BThGsCCWMKJY/Vk5ocXSBA==
-length: 26837
+edSignature: p871Tdg170DOfXtoe6rnTbEApcvQcJJQ/HDTH1ez2et2V0NHuLaCZxJwgUJZgVk679a6NbwCWRsAETx7GJ/EDw==
+length: 27621
 -->
