@@ -7,6 +7,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer Beta voor Linux (AppImage)</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer L26.12.29 Beta</title>
+            <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
+            <pubDate>Tue, 29 Dec 2026 05:47:06 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261229.0521</sparkle:version>
+            <sparkle:shortVersionString>L26.12.29 Beta</sparkle:shortVersionString>
+            <description sparkle:format="markdown"><![CDATA[### Gewijzigd
+
+- De symbolen bij personen en op de tabbladen hebben dezelfde onderwerpen als in Aldfaer 12.1: een rood bolletje met een streepje (uitgesloten van publicatie), een groen bolletje met een vinkje (toestemming voor publicatie), een vergrootglas (uitzoeken), een potlood (notitie), een speld (feiten) en een paperclip (bestand). In Instellingen › Vensters staan ze achter de naam.
+- Na het koppelen of ontkoppelen van een bestand en na een wijziging bij de volgorde of Publiceren komt er geen melding meer die het hoofdvenster naar beneden schuift, zoals in Aldfaer 12.1. Meldingen als er iets niet lukt, en over een origineel dat naar de Prullenbak gaat, blijven.
+
+### Let op
+
+- Dit is een testversie voor het Aldfaer-team. Werk met een kopie van je stamboom, niet met het origineel.]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/linux-20261229.0521/Aldfaer-Beta-L26.12.29-20261229.0521-x86_64.AppImage" length="59423224" type="application/octet-stream" sparkle:edSignature="yW0mXSNGgJ+Su0Oy5EHVUaTe24QCBjzKqoVlXpq1j8Yfy2DVTHrU86blFwcS5wkOxkcKUOokabYEoMGnKJ3cDg=="></enclosure>
+            <aldfaer:sha256>f685712a70f1600f8b8478f9f06a5dddbf82429b0633ac091d23a35411cfb7cc</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer L26.12.28 Beta</title>
             <link>https://www.kubben.nl/aldfaer/beta/linux/</link>
             <pubDate>Mon, 28 Dec 2026 06:06:17 +0100</pubDate>
@@ -262,6 +280,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FWK4jYF3ylWLXmG56iLRp+2JnurHP37jGXrowyfNWL5+psJpqkpmTOwUMm1ytruJu9WMOhg4XoZ7emjKlOC+Bw==
-length: 24648
+edSignature: KZH9f622xPWkD/BRFbM1F4e2NfAUPe7vRmGKHCEbDL2cKYUWYck1XIE+XxGPh7a82PLwwS95ModgXJjhfgkNAA==
+length: 26370
 -->
