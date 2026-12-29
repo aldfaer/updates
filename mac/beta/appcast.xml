@@ -7,6 +7,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer Beta voor Mac</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer M26.12.29 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Tue, 29 Dec 2026 04:09:39 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261229.0121</sparkle:version>
+            <sparkle:shortVersionString>M26.12.29 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.29 Beta
+
+### Nieuw
+
+- Laat het rapportvenster bij een eigen sjabloon of bonusrapport scripts weg, dan toon je het rapport met **Toon met scripts...** toch met scripts, na een waarschuwing (#798).
+
+### Gewijzigd
+
+- De symbolen bij personen hebben dezelfde onderwerpen als in Aldfaer voor Windows: een rood bolletje (uitgesloten van publicatie), een groen bolletje (toestemming voor publicatie), een vergrootglas (uitzoeken), een potlood (notitie), een speld (feiten) en een paperclip (materiaal) (#783).
+- Na het koppelen of ontkoppelen van een bestand en na een wijziging bij Hoort bij, Publiceren of de volgorde komt er geen melding meer die het hoofdvenster naar beneden schuift; je ziet het resultaat al in het mediapaneel (#813).
+
+### Opgelost
+
+- In een bonusrapport of eigen sjabloon kon een naam met HTML-codes in het rapportvenster iets uitvoeren, ook zonder `NT`, en in elk rapport als zulke codes met een verwijzingstag of de markering van geheime tekst waren geschreven (#798).
+- Een meegeleverd bonusrapport met een eigen tekening, zoals de Voorouderwaaier, NageslachtCirkel en FotoStamboom, bleef in het rapportvenster leeg als er in de stamboom tekst met HTML-codes staat (#798).
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261229.0121/Aldfaer-M26.12.29-Beta-20261229.0121.dmg" length="51049549" type="application/octet-stream" sparkle:edSignature="g61r0BjRhB+DQ9oBaXKb13wESLj8JklGBSj3xjdgcsxriyohS/NR1hU0cVrmnMVfOMGJxzLx0O3UHV+B47SnDQ=="></enclosure>
+            <aldfaer:sha256>a05616f5b6e642dfd601ba320d0e8b01dc04576374b290d6b37cc6fb6cd506dc</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer M26.12.28 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Mon, 28 Dec 2026 05:49:41 +0100</pubDate>
@@ -602,6 +629,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 5UPUjeIQum8MmRpEvB7IPMyrFgwxF3bfhngdBlJ6CkGltS1NaE2Fdw/gM2m9PO1p72N33RdmrHRSqi1amkyZAA==
-length: 64605
+edSignature: hY8egQUPg4OjhviU6QathLWKFa8cxGA9elTMrgyDl54fE3SicDSzJVUIvp8kgNyDZC0giiBnD8f2njkyq3vrCg==
+length: 66800
 -->

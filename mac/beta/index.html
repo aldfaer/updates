@@ -170,34 +170,40 @@ html.kerst .kerst-deco { display:block; position:fixed; inset:0; z-index:-1; poi
 <p class="lead">Aldfaer Beta is de vroege testversie van Aldfaer voor macOS, met de nieuwste wijzigingen. Het is een aparte app naast Aldfaer, met eigen instellingen. Download de schijfkopie (DMG), open hem en sleep Aldfaer Beta naar Programma's.</p>
 <section class="release rc beta">
   <h2>Beta (testversie)</h2>
-  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261228.0407/Aldfaer-M26.12.28-Beta-20261228.0407.dmg">Download Aldfaer-M26.12.28-Beta-20261228.0407.dmg</a></p>
-  <dl><div><dt>Versie</dt><dd>M26.12.28 Beta (build 20261228.0407)</dd></div>
-<div><dt>Datum</dt><dd>28 december 2026</dd></div>
+  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261229.0121/Aldfaer-M26.12.29-Beta-20261229.0121.dmg">Download Aldfaer-M26.12.29-Beta-20261229.0121.dmg</a></p>
+  <dl><div><dt>Versie</dt><dd>M26.12.29 Beta (build 20261229.0121)</dd></div>
+<div><dt>Datum</dt><dd>29 december 2026</dd></div>
 <div><dt>Vereist</dt><dd>macOS 14.0 of nieuwer</dd></div>
-<div><dt>Grootte</dt><dd>50.3 MB</dd></div>
-<div><dt>SHA-256</dt><dd><code class="sha">1aabdc1e8dbd2a8646380a125bad9b7cce3a5d8885600e2b8d633daf6d2ca8f5</code></dd></div></dl>
+<div><dt>Grootte</dt><dd>51.0 MB</dd></div>
+<div><dt>SHA-256</dt><dd><code class="sha">a05616f5b6e642dfd601ba320d0e8b01dc04576374b290d6b37cc6fb6cd506dc</code></dd></div></dl>
   <details open><summary>Wat is er nieuw</summary>
-<h3>Aldfaer M26.12.28 Beta</h3>
+<h3>Aldfaer M26.12.29 Beta</h3>
+<h5><span aria-hidden="true">✨</span> Nieuw</h5>
+<ul>
+<li>Laat het rapportvenster bij een eigen sjabloon of bonusrapport scripts weg, dan toon je het rapport met <strong>Toon met scripts...</strong> toch met scripts, na een waarschuwing (#798).</li>
+</ul>
 <h5><span aria-hidden="true">🔄</span> Gewijzigd</h5>
 <ul>
-<li>De symbolen achter een persoon (notitie, feiten, materiaal, uitzoeken en publicatie) zijn kleiner en rustiger, zodat de naam weer het meest opvalt, zoals in Windows (#783).</li>
+<li>De symbolen bij personen hebben dezelfde onderwerpen als in Aldfaer voor Windows: een rood bolletje (uitgesloten van publicatie), een groen bolletje (toestemming voor publicatie), een vergrootglas (uitzoeken), een potlood (notitie), een speld (feiten) en een paperclip (materiaal) (#783).</li>
+<li>Na het koppelen of ontkoppelen van een bestand en na een wijziging bij Hoort bij, Publiceren of de volgorde komt er geen melding meer die het hoofdvenster naar beneden schuift; je ziet het resultaat al in het mediapaneel (#813).</li>
 </ul>
 <h5><span aria-hidden="true">🔧</span> Opgelost</h5>
 <ul>
-<li>De vraag na Extra › Taal zegt nu dat je keuze alleen geldt voor rapporten waarvan het sjabloon om een vertaling vraagt; andere rapporten, zoals de Persoonskaart, veranderen niet (#569).</li>
-<li>Links in een rapport, in de handleiding en op een informatiepagina kunnen geen voorbeeld van de webpagina meer laden.</li>
+<li>In een bonusrapport of eigen sjabloon kon een naam met HTML-codes in het rapportvenster iets uitvoeren, ook zonder <code>NT</code>, en in elk rapport als zulke codes met een verwijzingstag of de markering van geheime tekst waren geschreven (#798).</li>
+<li>Een meegeleverd bonusrapport met een eigen tekening, zoals de Voorouderwaaier, NageslachtCirkel en FotoStamboom, bleef in het rapportvenster leeg als er in de stamboom tekst met HTML-codes staat (#798).</li>
 </ul>
   </details>
 </section>
 <section>
 <h2>Download controleren</h2>
 <p>Elke DMG is ondertekend met een Developer ID en door Apple genotariseerd. Controle in Terminal:</p>
-<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.28-Beta-20261228.0407.dmg
-spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.28-Beta-20261228.0407.dmg</pre>
+<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.29-Beta-20261229.0121.dmg
+spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.29-Beta-20261229.0121.dmg</pre>
 <p>Het eerste getal moet gelijk zijn aan de SHA-256 hierboven; de tweede opdracht moet <code>accepted</code> en <code>source=Notarized Developer ID</code> melden.</p>
 <p>Updates die de app zelf ophaalt, worden bovendien gecontroleerd met een eigen digitale handtekening (EdDSA) voordat ze worden geïnstalleerd.</p>
 </section>
 <section><h2>Eerdere versies</h2><table><thead><tr><th>Versie</th><th>Build</th><th>Datum</th><th></th></tr></thead><tbody>
+<tr><td>M26.12.28 Beta</td><td>20261228.0407</td><td>28 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261228.0407/Aldfaer-M26.12.28-Beta-20261228.0407.dmg">DMG</a></td></tr>
 <tr><td>M26.12.27 Beta</td><td>20261227.0627</td><td>27 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261227.0627/Aldfaer-M26.12.27-Beta-20261227.0627.dmg">DMG</a></td></tr>
 <tr><td>M26.12.25 Beta</td><td>20261225.1934</td><td>26 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261225.1934/Aldfaer-M26.12.25-Beta-20261225.1934.dmg">DMG</a></td></tr>
 <tr><td>M26.12.25 Beta</td><td>20261225.0401</td><td>25 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261225.0401/Aldfaer-M26.12.25-Beta-20261225.0401.dmg">DMG</a></td></tr>
