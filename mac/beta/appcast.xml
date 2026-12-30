@@ -9,6 +9,37 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>Aldfaer M26.12.29 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Wed, 30 Dec 2026 04:10:02 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261229.1952</sparkle:version>
+            <sparkle:shortVersionString>M26.12.29 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.29 Beta
+
+### Nieuw
+
+- In Instellingen › GEDCOM-Export kies je onder **Importeer** of een vaste spatie als gewone spatie telt bij het afsplitsen van tussenvoegsels, ook bij Tussenvoegsels converteren (#759).
+
+### Gewijzigd
+
+- Lees je een stamboom alleen, dan zijn datum, tijd, lengte en gewicht op de tabbladen Geboorte en Overlijden smaller.
+- Bij Persoon toevoegen en Kind koppelen staat het vinkje Levenloos achter de plaats van geboorte, vóór gedoopt en overleden, zoals in Windows (#646).
+- Het groene bolletje (toestemming voor publicatie) is donkerder in de lichte weergave, zodat het beter te zien is.
+
+### Opgelost
+
+- Zet je bij Persoon toevoegen of Kind koppelen Levenloos aan, dan gaat ook het vinkje van overleden aan en neemt Aldfaer datum en plaats van geboorte over bij overleden, en andersom, voor zover die leeg zijn (#646).
+- In Help › Versiebeheer invoegtoepassingen… opent de Engelse vlag (Version) nu de Engelse informatiepagina, en Versie weer de Nederlandse (#642).
+- Een rapport met foto's stopt niet meer als een foto niet te lezen is (#821).
+- Volgden twee wijzigingen elkaar heel snel op, dan nam één keer Herstel ze soms allebei terug.
+- Aldfaer kon vragen een slotbestand zelf weg te gooien dat het zelf had gemaakt, en die vraag kwam terug.
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261229.1952/Aldfaer-M26.12.29-Beta-20261229.1952.dmg" length="51125715" type="application/octet-stream" sparkle:edSignature="rnnxvUVZGOKnyoaC6umIQ2n3Bu1SvfK778igIdCaUbJzyebHj+qiahG6fJ4YrOx7xjueLxlq1B/DXF0ID9PZAA=="></enclosure>
+            <aldfaer:sha256>80fc7178e04bec7f533e37c253e4364de772cc1436611cfa52c8cf1358f5bf0e</aldfaer:sha256>
+        </item>
+        <item>
+            <title>Aldfaer M26.12.29 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Tue, 29 Dec 2026 04:09:39 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261229.0121</sparkle:version>
@@ -629,6 +660,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: hY8egQUPg4OjhviU6QathLWKFa8cxGA9elTMrgyDl54fE3SicDSzJVUIvp8kgNyDZC0giiBnD8f2njkyq3vrCg==
-length: 66800
+edSignature: mKnGAnRZkerFP/QSfs+H9OSSD4f1ZZxDKbeeenETz2Z8nFuRRzY/PgnLKjHSEPOhpS92O5X75iRO1GIfe7FrBw==
+length: 69082
 -->
