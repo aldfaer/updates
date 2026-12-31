@@ -7,6 +7,42 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer Beta voor Mac</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer M26.12.31 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Thu, 31 Dec 2026 04:09:46 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261231.0117</sparkle:version>
+            <sparkle:shortVersionString>M26.12.31 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.31 Beta
+
+### Nieuw
+
+- **GEDCOM-import** neemt meer over uit andere programma's, zoals Reunion en iFamily: het kerkelijk huwelijk, verloving, huwelijkse voorwaarden, hobby's, vormsel of belijdenis, foto's van een gezin (bij beide partners), scans bij een bron (bij de personen met een gebeurtenis die de bron noemt) en, bij Reunion, de archiefgegevens van een bron en de straat uit de notitie bij een adres (#860).
+- Het venster **Personenlijst** heeft een knop **Groep…**: alle personen kiezen, of de gekozen personen in een nieuwe of bestaande groep zetten (#875).
+- In de tabel Gekoppelde personen van het venster **Materiaal** laat een vinkje vooraan zien of het bestand bij die persoon gepubliceerd wordt (#869).
+- In het Windows-profiel komen waarschuwingen en foutmeldingen op het hoofdvenster in een los venstertje dat je met OK wegklikt; het hoofdvenster verschuift niet meer (#813).
+- In Help › Versiebeheer invoegtoepassingen… installeer je nu elke invoegtoepassing uit de lijst op aldfaer.net, ook als ze op de website van haar maker staat (#491).
+
+### Gewijzigd
+
+- In een rapport met scripts kan een link uit een notitie met codes zoals `%22` (aanhalingsteken) of `%26` (&) nu een ander adres openen; `%20` en `%C3%A9` werken gewoon (#798).
+- Onbekende gegevens die je bij de import in de notitie laat opnemen, staan daar als één leesbare regel per onderdeel (#860).
+- De omschrijving onder een foto staat in het midden, zoals in Windows (#652).
+- In het venster **Materiaal** houden de kolommen van de lijst hun breedte als je het venster smaller maakt; de lijst schuift dan opzij (#868).
+- Op Geboorte, Huwelijk en Overlijden blijven de velden staan en schuift alleen de lijst met betrokkenen; de tweede schuifbalk is weg (#758).
+- Elke pagina van Instellingen past zonder te scrollen in het venster, zoals in Windows; de lange uitleg staat achter een knop ⓘ naast de instelling (#867).
+- Scripts in een rapportsjabloon worden uitgevoerd, ook in een sjabloon van een ander; dat is op eigen risico (#798).
+- Tekst uit je stamboom wordt in een rapport nooit uitgevoerd, ook niet in het bestand dat je bewaart of in je browser opent (#798).
+- Overzicht… in het venster Paren zoeken is nu een tabel met de kolommen Persoon, Partner, Relatievorm, Datum en Plaats (#554).
+- Berichten van Aldfaer staan voortaan altijd aan, ook als je ze eerder had uitgezet (#301).
+
+En 9 andere wijzigingen; zie Builds.md.
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261231.0117/Aldfaer-M26.12.31-Beta-20261231.0117.dmg" length="50426272" type="application/octet-stream" sparkle:edSignature="bDGreQU6MqRfWgFJnKSwlbXFEMU0ovyMpn5RqHg4HAuOGDRioUPR5eAu1TjGgEOSxVdgbyRq33ImScuL22Y6DQ=="></enclosure>
+            <aldfaer:sha256>14cbfd6501f203a9fb541a3f65e7f4af66df556c3ff2b4c9b98aaace188eade7</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer M26.12.29 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Wed, 30 Dec 2026 04:10:02 +0100</pubDate>
@@ -660,6 +696,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: mKnGAnRZkerFP/QSfs+H9OSSD4f1ZZxDKbeeenETz2Z8nFuRRzY/PgnLKjHSEPOhpS92O5X75iRO1GIfe7FrBw==
-length: 69082
+edSignature: NhrWE89iLpcl/e2kjCwkjgXzX/HGA0xMTks2A02y+9EJ3PnoCki0YVeRqnzsgGmnTrOlq+JDhYWzt6mQ/hlfCA==
+length: 72510
 -->

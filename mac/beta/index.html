@@ -170,43 +170,48 @@ html.kerst .kerst-deco { display:block; position:fixed; inset:0; z-index:-1; poi
 <p class="lead">Aldfaer Beta is de vroege testversie van Aldfaer voor macOS, met de nieuwste wijzigingen. Het is een aparte app naast Aldfaer, met eigen instellingen. Download de schijfkopie (DMG), open hem en sleep Aldfaer Beta naar Programma's.</p>
 <section class="release rc beta">
   <h2>Beta (testversie)</h2>
-  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261229.1952/Aldfaer-M26.12.29-Beta-20261229.1952.dmg">Download Aldfaer-M26.12.29-Beta-20261229.1952.dmg</a></p>
-  <dl><div><dt>Versie</dt><dd>M26.12.29 Beta (build 20261229.1952)</dd></div>
-<div><dt>Datum</dt><dd>30 december 2026</dd></div>
+  <p><a class="button" href="https://github.com/aldfaer/updates/releases/download/mac-20261231.0117/Aldfaer-M26.12.31-Beta-20261231.0117.dmg">Download Aldfaer-M26.12.31-Beta-20261231.0117.dmg</a></p>
+  <dl><div><dt>Versie</dt><dd>M26.12.31 Beta (build 20261231.0117)</dd></div>
+<div><dt>Datum</dt><dd>31 december 2026</dd></div>
 <div><dt>Vereist</dt><dd>macOS 14.0 of nieuwer</dd></div>
-<div><dt>Grootte</dt><dd>51.1 MB</dd></div>
-<div><dt>SHA-256</dt><dd><code class="sha">80fc7178e04bec7f533e37c253e4364de772cc1436611cfa52c8cf1358f5bf0e</code></dd></div></dl>
+<div><dt>Grootte</dt><dd>50.4 MB</dd></div>
+<div><dt>SHA-256</dt><dd><code class="sha">14cbfd6501f203a9fb541a3f65e7f4af66df556c3ff2b4c9b98aaace188eade7</code></dd></div></dl>
   <details open><summary>Wat is er nieuw</summary>
-<h3>Aldfaer M26.12.29 Beta</h3>
+<h3>Aldfaer M26.12.31 Beta</h3>
 <h5><span aria-hidden="true">✨</span> Nieuw</h5>
 <ul>
-<li>In Instellingen › GEDCOM-Export kies je onder <strong>Importeer</strong> of een vaste spatie als gewone spatie telt bij het afsplitsen van tussenvoegsels, ook bij Tussenvoegsels converteren (#759).</li>
+<li><strong>GEDCOM-import</strong> neemt meer over uit andere programma's, zoals Reunion en iFamily: het kerkelijk huwelijk, verloving, huwelijkse voorwaarden, hobby's, vormsel of belijdenis, foto's van een gezin (bij beide partners), scans bij een bron (bij de personen met een gebeurtenis die de bron noemt) en, bij Reunion, de archiefgegevens van een bron en de straat uit de notitie bij een adres (#860).</li>
+<li>Het venster <strong>Personenlijst</strong> heeft een knop <strong>Groep…</strong>: alle personen kiezen, of de gekozen personen in een nieuwe of bestaande groep zetten (#875).</li>
+<li>In de tabel Gekoppelde personen van het venster <strong>Materiaal</strong> laat een vinkje vooraan zien of het bestand bij die persoon gepubliceerd wordt (#869).</li>
+<li>In het Windows-profiel komen waarschuwingen en foutmeldingen op het hoofdvenster in een los venstertje dat je met OK wegklikt; het hoofdvenster verschuift niet meer (#813).</li>
+<li>In Help › Versiebeheer invoegtoepassingen… installeer je nu elke invoegtoepassing uit de lijst op aldfaer.net, ook als ze op de website van haar maker staat (#491).</li>
 </ul>
 <h5><span aria-hidden="true">🔄</span> Gewijzigd</h5>
 <ul>
-<li>Lees je een stamboom alleen, dan zijn datum, tijd, lengte en gewicht op de tabbladen Geboorte en Overlijden smaller.</li>
-<li>Bij Persoon toevoegen en Kind koppelen staat het vinkje Levenloos achter de plaats van geboorte, vóór gedoopt en overleden, zoals in Windows (#646).</li>
-<li>Het groene bolletje (toestemming voor publicatie) is donkerder in de lichte weergave, zodat het beter te zien is.</li>
+<li>In een rapport met scripts kan een link uit een notitie met codes zoals <code>%22</code> (aanhalingsteken) of <code>%26</code> (&amp;) nu een ander adres openen; <code>%20</code> en <code>%C3%A9</code> werken gewoon (#798).</li>
+<li>Onbekende gegevens die je bij de import in de notitie laat opnemen, staan daar als één leesbare regel per onderdeel (#860).</li>
+<li>De omschrijving onder een foto staat in het midden, zoals in Windows (#652).</li>
+<li>In het venster <strong>Materiaal</strong> houden de kolommen van de lijst hun breedte als je het venster smaller maakt; de lijst schuift dan opzij (#868).</li>
+<li>Op Geboorte, Huwelijk en Overlijden blijven de velden staan en schuift alleen de lijst met betrokkenen; de tweede schuifbalk is weg (#758).</li>
+<li>Elke pagina van Instellingen past zonder te scrollen in het venster, zoals in Windows; de lange uitleg staat achter een knop ⓘ naast de instelling (#867).</li>
+<li>Scripts in een rapportsjabloon worden uitgevoerd, ook in een sjabloon van een ander; dat is op eigen risico (#798).</li>
+<li>Tekst uit je stamboom wordt in een rapport nooit uitgevoerd, ook niet in het bestand dat je bewaart of in je browser opent (#798).</li>
+<li>Overzicht… in het venster Paren zoeken is nu een tabel met de kolommen Persoon, Partner, Relatievorm, Datum en Plaats (#554).</li>
+<li>Berichten van Aldfaer staan voortaan altijd aan, ook als je ze eerder had uitgezet (#301).</li>
 </ul>
-<h5><span aria-hidden="true">🔧</span> Opgelost</h5>
-<ul>
-<li>Zet je bij Persoon toevoegen of Kind koppelen Levenloos aan, dan gaat ook het vinkje van overleden aan en neemt Aldfaer datum en plaats van geboorte over bij overleden, en andersom, voor zover die leeg zijn (#646).</li>
-<li>In Help › Versiebeheer invoegtoepassingen… opent de Engelse vlag (Version) nu de Engelse informatiepagina, en Versie weer de Nederlandse (#642).</li>
-<li>Een rapport met foto's stopt niet meer als een foto niet te lezen is (#821).</li>
-<li>Volgden twee wijzigingen elkaar heel snel op, dan nam één keer Herstel ze soms allebei terug.</li>
-<li>Aldfaer kon vragen een slotbestand zelf weg te gooien dat het zelf had gemaakt, en die vraag kwam terug.</li>
-</ul>
+<p>En 9 andere wijzigingen; zie Builds.md.</p>
   </details>
 </section>
 <section>
 <h2>Download controleren</h2>
 <p>Elke DMG is ondertekend met een Developer ID en door Apple genotariseerd. Controle in Terminal:</p>
-<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.29-Beta-20261229.1952.dmg
-spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.29-Beta-20261229.1952.dmg</pre>
+<pre>shasum -a 256 ~/Downloads/Aldfaer-M26.12.31-Beta-20261231.0117.dmg
+spctl --assess --type open --context context:primary-signature -v ~/Downloads/Aldfaer-M26.12.31-Beta-20261231.0117.dmg</pre>
 <p>Het eerste getal moet gelijk zijn aan de SHA-256 hierboven; de tweede opdracht moet <code>accepted</code> en <code>source=Notarized Developer ID</code> melden.</p>
 <p>Updates die de app zelf ophaalt, worden bovendien gecontroleerd met een eigen digitale handtekening (EdDSA) voordat ze worden geïnstalleerd.</p>
 </section>
 <section><h2>Eerdere versies</h2><table><thead><tr><th>Versie</th><th>Build</th><th>Datum</th><th></th></tr></thead><tbody>
+<tr><td>M26.12.29 Beta</td><td>20261229.1952</td><td>30 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261229.1952/Aldfaer-M26.12.29-Beta-20261229.1952.dmg">DMG</a></td></tr>
 <tr><td>M26.12.29 Beta</td><td>20261229.0121</td><td>29 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261229.0121/Aldfaer-M26.12.29-Beta-20261229.0121.dmg">DMG</a></td></tr>
 <tr><td>M26.12.28 Beta</td><td>20261228.0407</td><td>28 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261228.0407/Aldfaer-M26.12.28-Beta-20261228.0407.dmg">DMG</a></td></tr>
 <tr><td>M26.12.27 Beta</td><td>20261227.0627</td><td>27 december 2026</td><td><a href="https://github.com/aldfaer/updates/releases/download/mac-20261227.0627/Aldfaer-M26.12.27-Beta-20261227.0627.dmg">DMG</a></td></tr>
