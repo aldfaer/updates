@@ -9,6 +9,39 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <item>
             <title>Aldfaer M26.12.31 Beta</title>
             <link>https://updates.aldfaer.net/mac/beta/</link>
+            <pubDate>Fri, 01 Jan 2027 04:11:38 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20261231.1053</sparkle:version>
+            <sparkle:shortVersionString>M26.12.31 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# Aldfaer M26.12.31 Beta
+
+### Nieuw
+
+- Het rapport **Persoonskaart** toont in de tabel "Leeftijd bij belangrijke gebeurtenissen" ook de feiten van de persoon, als het Leeftijdoverzicht op het scherm ze toont (Instellingen › Weergave › Hoofdvenster › Feiten in het Leeftijdoverzicht, standaard aan) (#109).
+
+### Gewijzigd
+
+- Bewaar je een **rapport** als PDF of Word-document of met Opslaan, dan stelt Aldfaer een naam voor die zegt wat het is, zoals "Kwartierstaat van Jan Jansen", en niet meer "index".
+- Na een GEDCOM-import heeft de scan van een bron bij een persoon een omschrijving die begint met "Bron:" (#860).
+- Een GEDCOM-bestand met veel foto's en scans wordt veel sneller geïmporteerd (#860).
+- In een rapport met scripts opent een link uit een notitie met codes voor aanhalingstekens of & (`%22`, `%27`, `%60`, `%26`), zoals een zoekopdracht in een krantenarchief, weer het juiste adres (#798).
+
+### Opgelost
+
+- **GEDCOM-import** uit andere programma's leest een periode als "tussen 3 en 5 mei 1890" nu goed: de eerste datum krijgt de maand en het jaar van de tweede (#860).
+- Bij een import uit Reunion wordt een notitie als "Folio 123" of "Leeftijd 23" geen straat meer, en wist de straat uit een notitie de postcode niet (#860).
+- Gegevens en bestanden van een gezin zonder partners en bestanden zonder naam staan nu in het logvenster; eerst vielen ze zonder melding weg (#860).
+- Bij een GEDCOM-import komt een tussenvoegsel niet meer dubbel als het bestand het apart vermeldt (`SPFX`) (#860).
+- Kan Aldfaer een bestand niet openen (bijvoorbeeld van versie 5 of ouder, of beschadigd), dan zegt een melding met **OK** waarom, en daarna ga je verder in de stamboom die al open was, ook met wijzigingen die nog niet bewaard zijn, of in het startvenster (#887).
+- Op een Mac die in het Engels staat, was Aldfaer bij de allereerste start Engels; nu is het programma meteen Nederlands (of de taal die je in Aldfaer kiest) (#887).
+]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/mac-20261231.1053/Aldfaer-M26.12.31-Beta-20261231.1053.dmg" length="50510102" type="application/octet-stream" sparkle:edSignature="VbkmjrgsMBqY535fPm9vwyk/IreRx86itEfc0zorPb9O7dqhwQ8e2XQSubSocQyMptULZUNILlrQJeTuCq3ZBA=="></enclosure>
+            <aldfaer:sha256>bf9b626b5595216ed81aa3736f093a5fcf1e7dc56e701a4e6f9d17630ce01553</aldfaer:sha256>
+        </item>
+        <item>
+            <title>Aldfaer M26.12.31 Beta</title>
+            <link>https://updates.aldfaer.net/mac/beta/</link>
             <pubDate>Thu, 31 Dec 2026 04:09:46 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>20261231.0117</sparkle:version>
@@ -696,6 +729,6 @@ En 13 andere wijzigingen; zie Builds.md.
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: NhrWE89iLpcl/e2kjCwkjgXzX/HGA0xMTks2A02y+9EJ3PnoCki0YVeRqnzsgGmnTrOlq+JDhYWzt6mQ/hlfCA==
-length: 72510
+edSignature: XI2dSC5BigKAhQZ7E8st2hYc2PRMR8BRnQQmjtCSXMzswhNh6tb/xQZFmBHHBOzCeo7N4Lr28EHK3ev2T1+BBQ==
+length: 75442
 -->
