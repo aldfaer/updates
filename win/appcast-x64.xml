@@ -7,6 +7,203 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <description>Updates van Aldfaer Beta voor Windows op Intel/AMD (x64)</description>
         <language>nl</language>
         <item>
+            <title>Aldfaer W27.01.01 Beta</title>
+            <link>https://www.kubben.nl/aldfaer/beta/win/</link>
+            <pubDate>Fri, 01 Jan 2027 04:24:59 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>20270101.0413</sparkle:version>
+            <sparkle:shortVersionString>W27.01.01 Beta</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>10.0.17763</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Let op: dit is een testversie voor het Aldfaer-team. Werk met een kopie van je stamboom, niet met het origineel.
+
+[!] hoofdreden van de update, [+] toegevoegd, [*] gewijzigd of verbeterd, [-] fout opgelost
+
+### 1. Wijzigingen sinds de vorige testversie (W26.12.31 / L26.12.31, 20261231.0412)
+
+- [+] Instellingen: Feiten in het Leeftijdoverzicht zet je aan of uit bij Vensters › Hoofdvenster. Het venster Leeftijdoverzicht onthoudt de keuze.
+- [+] Persoonskaart: De tabel met leeftijden bij belangrijke gebeurtenissen toont ook de feiten van de persoon, als het Leeftijdoverzicht op het scherm ze toont.
+- [*] GEDCOM-Import: Wat niet overgenomen kan worden, zoals gegevens van een gezin zonder partners of een half gelezen periode, staat in het logboek.
+- [*] Rapporten: Bewaar je een rapport als PDF of Word-document, dan stelt het programma een naam voor die zegt wat het is, zoals Kwartierstaat van Jan Jansen, en niet meer index.
+- [-] GEDCOM-Import: Een periode als "tussen 3 en 5 mei 1890" krijgt bij beide datums de juiste maand en het juiste jaar.
+- [-] GEDCOM-Import: Een notitie als "Folio 123" bij een adres wordt geen straat meer.
+- [-] Openen: Kan een bestand niet geopend worden, dan blijft de open stamboom staan met de wijzigingen die nog niet bewaard zijn. Voorheen kwam de vraag over bewaren al voor de melding.
+- [-] Rapporten: Een zoeklink uit een notitie met aanhalingstekens of een & in het adres (zoals %22 of %26) opent in een rapport met scripts weer het juiste adres.
+
+### 2. Alle wijzigingen sinds de vorige releaseversie
+
+Er is nog geen releaseversie voor Windows en Linux. Dit deel loopt daarom over alle testversies tot nu toe.
+
+- [!] Algemeen: Eerste testversie van Aldfaer Beta voor Windows (x64 en ARM) en Linux (x64), met een installatieprogramma.
+- [!] Bewerken: Personen, relaties, gebeurtenissen, feiten, betrokkenen, aantekeningen, materiaal, groepen en bladwijzers.
+- [!] GEDCOM-Import: Uit bestanden van andere programma's, zoals Reunion en iFamily, komt meer mee: het kerkelijk huwelijk, verloving, huwelijkse voorwaarden, hobby's, vormsel of belijdenis, foto's van een gezin en scans bij een bron.
+- [!] Instellingen: Instellingen van Aldfaer 12 overnemen neemt nu alle profielen mee, elk met dezelfde naam. Het profiel dat je in Aldfaer 12 gebruikte, is daarna ook hier in gebruik.
+- [!] Kalender: Verjaardagen, sterfdagen en feestdagen, met een overzicht en eigen instellingen (Tonen › Kalender).
+- [!] Rapporten: Scripts in een rapportsjabloon worden uitgevoerd, ook in een sjabloon van een ander. Dat is op eigen risico; het staat in de gebruiksvoorwaarden. De melding en de knop "Toon met scripts..." zijn weg.
+- [!] Rapporten: Rapportage wizard, Overige rapporten, afdrukken, en bewaren als PDF of Word-document.
+- [!] Vensters: Vensters zoals Kalender, Materiaal, Groepen en Verwantschap onthouden hun grootte en plaats. Wat openstond, komt terug als je de volgende keer een stamboom opent.
+- [+] Berichten: Aldfaer maakt voortaan hooguit één keer per dag bij het opstarten een nieuwe verbinding, met updates.aldfaer.net (bij GitHub), om te zien of er een belangrijk bericht van Stichting Aldfaer is, bijvoorbeeld over een ernstige fout in jouw versie. De server ziet je IP-adres; er gaat niets over jou of je stamboom mee. Je ziet elk bericht één keer. Je kunt dit niet uitzetten; in Instellingen › Updates staat waarom.
+- [+] Bestand: Nieuwe stamboom, bestanden van Aldfaer 6 en 7 omzetten, Zoek Aldfaer-bestanden, Eerdere versies en een veiligheidskopie maken.
+- [+] Bewerken: Typen in velden voor naam, plaats en bron vult aan, zoals in Aldfaer 12.1.
+- [+] Bewerken: Ongedaan maken en Opnieuw (Ctrl+Z, Ctrl+Y).
+- [+] Bonusrapporten: 80 van de 83 bonusrapporten start je in het venster Rapporten, onder Overige rapporten.
+- [+] Bonusrapporten: Biedt een rapport een bestand aan, zoals een agenda of een tekening, dan vraagt Aldfaer wat je ermee wilt doen.
+- [+] Bonusrapporten: Bonusrapporten worden meegeleverd. Eigen wijzigingen blijven staan, en een set die je hebt verwijderd, komt niet terug.
+- [+] Bonusrapporten: Met "Installeer meegeleverde versie…" in Instellingen zet je de meegeleverde set terug of werk je hem bij.
+- [+] Feiten: De lijn tussen de feiten en "Betrokken bij" kun je verslepen. Aldfaer onthoudt de plek.
+- [+] Flatpak: Bijwerken gaat met het softwarecentrum of `flatpak update`.
+- [+] GEDCOM-Export: Exporteren met Bestand › Exporteer GEDCOM… en vanuit Groepen, met een privacyvraag als het privacyfilter aan staat.
+- [+] GEDCOM-Import: In Instellingen › GEDCOM-Export kies je onder Importeer of een vaste spatie als spatie telt bij het afsplitsen van tussenvoegsels. Standaard aan.
+- [+] GEDCOM-Import: Aldfaer stelt een vrije naam voor de nieuwe stamboom voor. Een bestaande stamboom wordt nooit overschreven.
+- [+] GEDCOM-Import: Een GEDCOM-bestand importeren in een nieuwe stamboom.
+- [+] Groepen: De lijn tussen de groepen en de personen van een groep blijft staan waar je hem naartoe sleept. Een dubbelklik zet hem terug.
+- [+] Groepen: Onder de groepen zie je de personen van de gekozen groep. Dubbelklik op een persoon om erheen te gaan.
+- [+] Handleiding: De handleiding zit in het programma (Help › Handleiding).
+- [+] Herstel: Na een onverwachte afsluiting biedt Aldfaer de niet-opgeslagen wijzigingen aan.
+- [+] Hoofdvenster: Heeft een persoon meer relaties, dan staat in de panelen Partners en Kinderen voor elke naam het nummer van de relatie, zoals (1).
+- [+] Hoofdvenster: Aldfaer opent de laatst geopende stamboom en zet het hoofdvenster terug waar het stond. Beide kun je uitzetten.
+- [+] Hoofdvenster: De tabbladen tonen aantallen en symbolen.
+- [+] Hoofdvenster: Stambomen openen en bekijken, en rapporten maken.
+- [+] Instellingen: Feiten in het Leeftijdoverzicht zet je aan of uit bij Vensters › Hoofdvenster. Het venster Leeftijdoverzicht onthoudt de keuze.
+- [+] Instellingen: Staat Aldfaer 12 op je computer, dan kan Aldfaer de instellingen daarvan overnemen. Aldfaer 12 zelf verandert niet.
+- [+] Instellingen: De pagina's Vensters (kleuren en symbolen) en Hoofdvenster (wat je ziet), en profielen met Opslaan als….
+- [+] Instellingen: Met Toon alle dialogen worden vragen waarvan je het antwoord liet onthouden, weer gesteld.
+- [+] Instellingen: Het venster Instellingen (Extra › Instellingen…).
+- [+] Internet: Ctrl+klik op een plaats of naam in de personenlijst, of op een adres op het tabblad Feiten, opent de kaart of website.
+- [+] Internet: Ctrl+klik op een plaats opent de kaart, op een achternaam CBG Familienamen en op een voornaam de Meertens Voornamenbank.
+- [+] Invoegtoepassingen: Je installeert elke invoegtoepassing uit de lijst op aldfaer.net, ook als die op de website van de maker staat. De vraag vooraf noemt de auteur en de website.
+- [+] Invoegtoepassingen: In Versiebeheer invoegtoepassingen staan ook de verwijzingen naar een andere informatiepagina, zoals de Engelse.
+- [+] Invoegtoepassingen: Versiebeheer invoegtoepassingen.
+- [+] Knoppenbalk: Nieuwe pictogrammen. De oude kies je in Extra › Pictogrammen.
+- [+] Linux: Naast de tar.gz een AppImage, die zichzelf bijwerkt, en een Flatpak.
+- [+] Materiaal: Een vinkje voor elke gekoppelde persoon laat zien of het bestand bij die persoon gepubliceerd wordt.
+- [+] Materiaal: Onder het gekozen bestand staan de gekoppelde personen in een tabel met Gekoppelde personen en Hoort bij. Dubbelklik op een persoon om erheen te gaan.
+- [+] Onderhoud: Bestandscontrole, Reparatie, Opschonen, Controleer gegevens en Mogelijk dubbele personen.
+- [+] Opslaan: Opslaan en Opslaan als, en bij sluiten de vraag "Wijzigingen opslaan?".
+- [+] Opslaan: Een bestand wordt pas vervangen als de nieuwe versie is gecontroleerd. Een kopie van de vorige versie blijft bewaard.
+- [+] Personenlijst: Een knop boven de lijst kiest alle personen of zet de gekozen personen in een nieuwe of bestaande groep.
+- [+] Personenlijst: De kolommen Relatie en Ouders, met een regel per partner of ouder.
+- [+] Personenlijst: Met een rechtsklik op een kolomkop kies je welke kolommen je ziet.
+- [+] Personenlijst: Geselecteerde personen voeg je toe aan een nieuwe of bestaande groep.
+- [+] Persoonskaart: De tabel met leeftijden bij belangrijke gebeurtenissen toont ook de feiten van de persoon, als het Leeftijdoverzicht op het scherm ze toont.
+- [+] Rapporten: Met de knop Details lees je de meldingen van het rapport en de tekst die een sjabloon doorgeeft. Je kunt die kopiëren.
+- [+] Rapporten: Maakt een rapport geen webpagina maar bijvoorbeeld een RTF- of CSV-bestand, dan opent de map met dat bestand.
+- [+] Rapporten: Wil een sjabloon een bestand lezen buiten de map Aldfaer en de map van je stamboom, dan vraagt Aldfaer het eerst.
+- [+] Rapporten: De vijf standaardrapporten worden meteen gemaakt van de getoonde persoon, met het sjabloon dat je in Instellingen koos.
+- [+] Rapporten: De taal van de rapporten kies je in Instellingen › Rapporten › Algemeen en in Extra › Taal.
+- [+] Samenvoegen: Bij elke persoon staat ook het interne nummer.
+- [+] Samenvoegen: Personen samenvoegen.
+- [+] Slotbestand: Een stamboom die al ergens anders open is, opent alleen-lezen, met de keuze "Open als kopie" of "Toch bewerken".
+- [+] Sneltoetsen: De sneltoetsen van het hoofdvenster van Aldfaer 12, zoals Ctrl+N, Ctrl+I, F9 en F12.
+- [+] Sneltoetsen: Geslacht wisselen (Ctrl+G), Rapportage Wizard (Ctrl+Shift+W) en Onderhoud › Huidige veld (Ctrl+Shift+O).
+- [+] Updates: Na een update kan Aldfaer één keer laten zien wat er nieuw is. Dat zet je aan in Instellingen › Updates.
+- [+] Updates: Aldfaer Beta zoekt bij het starten zelf naar een nieuwe versie. Help › Controleren op updates… zoekt meteen.
+- [+] Veiligheidskopie: In Instellingen kies je zelf de map, en laat je een onthouden antwoord weer vragen.
+- [+] Versiebeheer: Help › Versiebeheer Aldfaer… toont de versies van het programma, de handleiding en de standaardrapporten.
+- [+] Verwantschap: De knop Rapport.
+- [+] Voorbeeldstamboom: Bij de eerste start staat Oranje.aldf in de map Stambomen, om Aldfaer mee te proberen.
+- [+] Zoeken: Een zoekresultaat bewaar je als groep of maak je tot overzicht.
+- [*] Bewerken: Na het toevoegen of verwijderen van personen in een grote stamboom kun je veel meer wijzigingen ongedaan maken.
+- [*] Bewerken: Volgende toevoegen en Volgende koppelen bewaren en geven meteen een leeg formulier.
+- [*] Bewerken: Ongedaan maken en Opnieuw kosten veel minder geheugen, zodat ook in een grote stamboom meer stappen bewaard blijven.
+- [*] Feiten: Bij een gebeurtenis van een relatie staat onder "Betrokken bij" geen geslacht meer voor de namen, zoals in Aldfaer 12.1.
+- [*] Feiten: De feiten en "Betrokken bij" vullen samen het hele tabblad.
+- [*] Feiten: "Betrokken bij" toont de zekerheid, de kleur van de verwantschap en de symbolen. Bij een huwelijk staan beide partners er.
+- [*] Geboorte: De velden voor datum, tijd, lengte en gewicht zijn smaller. Bron en Plaats krijgen de ruimte die vrijkomt.
+- [*] GEDCOM-Import: Wat niet overgenomen kan worden, zoals gegevens van een gezin zonder partners of een half gelezen periode, staat in het logboek.
+- [*] GEDCOM-Import: Onbekende gegevens die je in de notitie laat opnemen, staan daar als één leesbare regel per onderdeel.
+- [*] GEDCOM-Import: Een tussenvoegsel wordt ook afgesplitst als er een vaste spatie in de naam staat. Dat geldt ook voor Tussenvoegsels converteren.
+- [*] GEDCOM-Import: Het log laat zien wat er in het bestand staat en op welke regels een melding slaat. Je kunt het kopiëren.
+- [*] GEDCOM-Import: Een brontekst die vaker voorkomt, wordt één keer bewaard.
+- [*] Groepen: Veel personen verwijderen en werken met groepen met regels gaat sneller bij grote stambomen.
+- [*] Handleiding: De handleiding beschrijft alleen wat er in deze versie zit.
+- [*] Hoofdvenster: Een waarschuwing of foutmelding komt in een los venstertje dat je met OK wegklikt. Eerst kwam ze in een balk, waardoor de inhoud van het venster naar beneden schoof. Wil je de balk houden, kies die dan in Instellingen › Vensters › Hoofdvenster, onder Meldingen.
+- [*] Hoofdvenster: Op Geboorte, Huwelijk en Overlijden blijven de velden staan en schuift alleen de lijst met betrokkenen. De tweede schuifbalk is weg.
+- [*] Hoofdvenster: Verwijder je veel personen tegelijk uit een grote stamboom, dan zie je dat Aldfaer bezig is.
+- [*] Hoofdvenster: Kan Aldfaer een stamboom niet sluiten omdat er steeds wijzigingen bij komen, dan zegt het dat.
+- [*] Hoofdvenster: Tijdens het openen van een stamboom doen sneltoetsen niets, zodat je niet per ongeluk de oude stamboom wijzigt.
+- [*] Hoofdvenster: Naar een andere persoon gaan, wijzigen en ongedaan maken gaan sneller bij grote stambomen.
+- [*] Huwelijk: Datum en plaats staan bovenaan, zonder kop met de partner, zoals in Windows.
+- [*] Instellingen: De lange uitleg staat achter een knop met een i naast de instelling. Een klik toont de tekst, Escape sluit hem weer.
+- [*] Instellingen: Links een boom met pagina's, en je wijzigingen gelden pas na Opslaan, zoals in Windows.
+- [*] Knoppenbalk: De knoppen hebben per groep een kleur.
+- [*] Knoppenbalk: De knoppen Opslaan, Instellingen, Groepen en Materiaal werken. Opslaan kan ook terwijl je nog typt.
+- [*] Lijsten: Schuifbalken staan naast de tekst en blijven zichtbaar.
+- [*] Lijsten: In Koppelen en Verwantschap sorteer je met een klik op een kolomkop.
+- [*] Mappen: Aldfaer Beta gebruikt de map Documenten/Aldfaer beta in plaats van Documenten/Aldfaer.
+- [*] Materiaal: De omschrijving onder de foto staat in het midden.
+- [*] Materiaal: Een programma of snelkoppeling opent Aldfaer nooit vanuit een stamboom.
+- [*] Materiaal: Na het koppelen of ontkoppelen van een bestand schuift geen melding het hoofdvenster meer naar beneden. Meldingen als er iets niet lukt, blijven.
+- [*] Materiaal: Naast de lijst staan de foto, Publiceren, de omschrijving en de gekoppelde personen.
+- [*] Meldingen: Teksten noemen niet meer de Mac, de Finder of het menu Archief.
+- [*] Menu's: Knippen, Kopiëren, Plakken, Persoon › Bestand, Gezin ontkoppelen, Ga naar › Gezin en Online support werken.
+- [*] Onderhoud: Opschonen en Bestandscontrole houden de naam van de stamboom. Het origineel wordt eerst met de datum bewaard.
+- [*] Opslaan: Opslaan als…, Nieuwe stamboom en Open als kopie zetten het venster niet meer vast tijdens het schrijven en lezen.
+- [*] Opslaan: Tijdens het opslaan van een grote stamboom werk je gewoon door. De statusbalk zegt wat er loopt.
+- [*] Overlijden: De velden voor datum en tijd zijn smaller. Bron, Plaats en Oorzaak krijgen de ruimte die vrijkomt.
+- [*] Personenlijst: Kies je andere kolommen, dan blijven je zoektekst en selectie staan. Kolommen kiezen kan ook met het toetsenbord.
+- [*] Personenlijst: Snelzoeken gaat veel sneller bij grote stambomen en houdt je typen niet meer op.
+- [*] Persoon: Dubbelklik op de foto toont hem groot, Shift+klik toont het pad en Ctrl+klik opent het bestand in het standaardprogramma. Eén klik doet niets meer.
+- [*] Persoon: Onder de foto staat geen veld met de bestandsnaam meer. Je ziet de naam als je de muis op de foto houdt.
+- [*] Rapporten: Bewaar je een rapport als PDF of Word-document, dan stelt het programma een naam voor die zegt wat het is, zoals Kwartierstaat van Jan Jansen, en niet meer index.
+- [*] Rapporten: Codes in tekst uit je stamboom voert een rapport niet uit. Gewone opmaak, zoals vet, blijft; andere codes staan als tekst in het rapport.
+- [*] Rapporten: Een woord in een notitie dat toevallig een sjablooncode is, blijft gewone tekst, ook als het rapport teksten vertaalt.
+- [*] Rapporten: Een link uit een naam of notitie werkt alleen met http, https en mailto.
+- [*] Samenvatting: Het venster opent linksboven in het hoofdvenster, is zo hoog als de tekst en onthoudt zijn plaats.
+- [*] Symbolen: De symbolen bij personen en op de tabbladen hebben dezelfde onderwerpen als in Aldfaer 12.1, zoals een potlood voor een notitie en een paperclip voor een bestand. In Instellingen › Vensters staan ze achter de naam.
+- [*] Updates: De lijst met updates is ondertekend. Mislukt een update, dan blijft de vorige versie werken.
+- [*] Veiligheidskopie: Aldfaer Beta zet veiligheidskopieën nu in Documenten/Aldfaer beta/Veiligheidskopieën. Eerdere kopieën blijven staan in Documenten/Aldfaer/Veiligheidskopieën. Een map die je zelf koos, blijft gelden.
+- [*] Vensters: Kalender en het venster om een persoon te kiezen openen de eerste keer 600 bij 600 groot, zoals in Aldfaer 12.1.
+- [*] Vensters: Zoeken, Verwanten, Kalender, Rapporten, Stamboomzoeker, Koppelen en Verwantschap lijken meer op Aldfaer 12.1.
+- [*] Vensters: Groepen, Zoekresultaat, Materiaal en Onderhoud reageren veel sneller bij grote stambomen.
+- [*] Vensters: Onder meer Persoon toevoegen, Feit, Materiaal, Groepen, Verwantschap en Eigenschappen zijn ingedeeld zoals in Aldfaer 12.
+- [*] Verwantschap: Je kiest de twee personen in twee lijsten naast elkaar, met snelzoeken en Automatisch berekenen.
+- [*] Windows: Het pictogram van Aldfaer is iets groter.
+- [-] Betrokkenen: De gekoppelde personen zijn te zien op de tabbladen Geboorte, Huwelijk, Overlijden en Feiten.
+- [-] Bewerken: Zet je bij Persoon toevoegen of Kind koppelen het vinkje Levenloos aan, dan neemt Aldfaer datum en plaats van geboorte over bij overleden, en andersom, als die nog leeg zijn.
+- [-] Bonusrapporten: Twee keer tegelijk installeren laat geen onvolledige set meer achter, en een fout geeft een melding.
+- [-] Bonusrapporten: Rapporten die paden in kleine letters gebruiken, worden niet meer geweigerd.
+- [-] Geboorte: Levenloos geboren staat er niet meer dubbel.
+- [-] GEDCOM-Import: Een periode als "tussen 3 en 5 mei 1890" krijgt bij beide datums de juiste maand en het juiste jaar.
+- [-] GEDCOM-Import: Een notitie als "Folio 123" bij een adres wordt geen straat meer.
+- [-] GEDCOM-Import: Een tussenvoegsel dat het andere programma ook bij de achternaam schrijft, staat niet meer dubbel.
+- [-] GEDCOM-Import: Een bestand bij een huwelijk, ondertrouw of scheiding komt bij beide partners, zoals in Aldfaer 12 voor Windows.
+- [-] Hoofdvenster: Namen in de panelen Partners, Kinderen, Ouders en Gezin hebben de kleur van de verwantschap met de referentiepersoon.
+- [-] Hoofdvenster: Bij een leeftijd als "ouder dan 60 jaar" is de tekst naast het geslacht weer helemaal te lezen.
+- [-] Hoofdvenster: Bij een persoon zonder ouders blijft het paneel Gezin leeg, zoals in Aldfaer 12.1.
+- [-] Hoofdvenster: Kies je "Niet bewaren" en opent de andere stamboom niet, dan toont Aldfaer het bestand zoals het bewaard is.
+- [-] Instellingen: Rapporten › Bestanden toont de mappen en sjablonen die Aldfaer gebruikt. Eerst waren die velden leeg zolang je niets had gekozen.
+- [-] Invoegtoepassingen: Kies je na het installeren een andere invoegtoepassing in de lijst, dan verdwijnen het adres en de melding onderin het venster.
+- [-] Invoegtoepassingen: De handleiding bij het schrijven van sjablonen (Handleiding sjablonen) opent in het rapportvenster, en de links erin werken.
+- [-] Lijsten: Enter op een persoon in de panelen, het Leeftijdoverzicht, Verwanten en Groepen gaat naar die persoon, net als een dubbelklik.
+- [-] Lijsten: Ook in vensters als Verwanten, Kalender, Zoeken, Groepen, Materiaal en Samenvoegen hebben namen de kleur van de verwantschap.
+- [-] Lijsten: In vensters als Verwanten, Kalender en Zoeken staan achter de naam de symbolen van de persoon.
+- [-] Linux: Een rapport maakt geen tweede map meer als het sjabloon andere hoofdletters gebruikt.
+- [-] Linux: Rapporten worden ook geschreven op een schijf die niet op hoofdletters let, zoals een Windows-schijf.
+- [-] Linux: Een tweede Aldfaer verwijdert niet meer de tijdelijke rapportmappen van een Aldfaer die nog draait.
+- [-] Materiaal: Bij materiaal met een volledig pad toont Pad de goede map, en het bestand staat niet meer onder Niet-gekoppelde bestanden.
+- [-] Materiaal: De kolom Pad klopt ook als een bestand naar een hogere map is verplaatst.
+- [-] Materiaal: In het zoekveld kun je weer doortypen.
+- [-] Openen: Kan een bestand niet geopend worden, dan blijft de open stamboom staan met de wijzigingen die nog niet bewaard zijn. Voorheen kwam de vraag over bewaren al voor de melding.
+- [-] Opslaan: Iets ongedaan maken tijdens het opslaan gaat niet meer verloren als het programma dan stopt.
+- [-] Opslaan: Sluiten wacht op een nieuwe stamboom die nog wordt geschreven. Een beschrijving die je bij Opslaan als… typt, blijft bewaard.
+- [-] Opslaan: Neemt een andere computer de stamboom over terwijl je nog typt, dan gaat die tekst mee met "Bewaar als kopie".
+- [-] Opslaan: Open als kopie maakt altijd een kopie van de stamboom die je zag toen je de opdracht gaf.
+- [-] Personenlijst: Het tweede en derde snelzoekveld zoeken goed, en Aldfaer vult de gevonden naam aan. Dat geldt ook in Verwantschap.
+- [-] Rapporten: Een zoeklink uit een notitie met aanhalingstekens of een & in het adres (zoals %22 of %26) opent in een rapport met scripts weer het juiste adres.
+- [-] Rapporten: Een notitie waarin een webadres als stijlcode staat, houdt het tonen van een rapport niet meer tegen.
+- [-] Rapporten: De tekens < en > uit je stamboom staan ook goed in een rapport met scripts als het sjabloon geen tekenset noemt.
+- [-] Rapporten: Een rapport stopt niet meer als een foto niet te lezen is. Aldfaer slaat die foto over en zegt om welk bestand het gaat en waarom.
+- [-] Rapporten: Sorteren op naam zet namen met een accent of trema op de goede plaats. Sorteren op plaats werkt ook.
+- [-] Rapporten: Meldingen over schrijven buiten de uitvoermap noemen niet meer de Mac.
+- [-] Rapporten: Een rapport kan niet meer via een omweg schrijven in de map van je stamboom of over bestanden van een invoegtoepassing.
+- [-] Vensters: Standaardinstelling alle vensters (Shift+F11) en Ctrl+F11 zetten elk venster terug, ook Materiaal, Groepen en Onderhoud.
+- [-] Vensters: Tekst was op enkele plekken onzichtbaar, onder meer in Eerdere versies en Controleer gegevens.
+- [-] Versiebeheer: Het venster Wat is nieuw toont na een update alle wijzigingen. Een lange tekst werd eerst halverwege afgekapt.
+- [-] Windows: Een rapportpagina kan niet meer via een omweg netwerkverkeer versturen.]]></description>
+            <enclosure url="https://github.com/aldfaer/updates/releases/download/win-20270101.0413/Aldfaer-Beta-W27.01.01-20270101.0413-x64-setup.exe" length="45882622" type="application/octet-stream" sparkle:edSignature="bw5CyB75fOHIt00eIOCEntd+6YiSn7Bzz9rhETzJCqK3czUUvKwub2CIglkt+xHrEJBxkgWn88qKwQYbFm4ZAg=="></enclosure>
+            <aldfaer:sha256>9d3ba670dd3bee446369ba1f172eb89a092138e82a4b07da729b40b141868609</aldfaer:sha256>
+        </item>
+        <item>
             <title>Aldfaer W26.12.31 Beta</title>
             <link>https://www.kubben.nl/aldfaer/beta/win/</link>
             <pubDate>Thu, 31 Dec 2026 04:24:15 +0100</pubDate>
@@ -597,36 +794,8 @@ Er is nog geen releaseversie voor Windows en Linux. Dit deel loopt daarom over a
             <enclosure url="https://github.com/aldfaer/updates/releases/download/win-20261224.1838/Aldfaer-Beta-W26.12.24-20261224.1838-x64-setup.exe" length="45161752" type="application/octet-stream" sparkle:edSignature="if0pmim3rYU1gLe6n1yPx8Q9CGMjzYmFx+E8R7qd/1G48zhhKb3yGhtizY4nDucCtwd790x0fQkc31YsXDYDCQ=="></enclosure>
             <aldfaer:sha256>b084c71adc5d88eaabdbb3c9d96f8ddef7267067d7428cab7d5ee30662c352b2</aldfaer:sha256>
         </item>
-        <item>
-            <title>Aldfaer W26.12.24 Beta</title>
-            <link>https://www.kubben.nl/aldfaer/beta/win/</link>
-            <pubDate>Thu, 24 Dec 2026 15:38:03 +0100</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>20261224.1206</sparkle:version>
-            <sparkle:shortVersionString>W26.12.24 Beta</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>10.0.17763</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[### Nieuw
-- Bonus rapporten worden meegeleverd. Bij het starten zet Aldfaer de set die bij deze versie hoort in je Invoegtoepassingen (bèta: Bonus rapporten 12.04 bèta; daarnaast "Alle invoegtoepassingen B_team"). Eigen wijzigingen blijven staan en een set die je zelf hebt verwijderd, komt niet terug. Wat er veranderde, meldt Aldfaer één keer.
-- Instellingen › Rapporten › Bestanden heeft de knop "Installeer meegeleverde versie…": daarmee zet je de meegeleverde set terug of werk je hem bij als er een nieuwere of een uit een ander kanaal is meegeleverd.
-- Help › Versiebeheer Aldfaer…: een overzicht van de versies van het programma, de handleiding en de standaardrapporten, met een knop om de versiegegevens te kopiëren.
-- Na een update kan Aldfaer één keer laten zien wat er nieuw is in de nieuwe versie. Dit zet je aan in Instellingen › Updates (standaard uit).
-- GEDCOM importeren stelt meteen een vrije naam voor de nieuwe stamboom voor; een bestaande stamboom wordt nooit overschreven.
-- Nieuwe sneltoetsen: Persoon › Geslacht wisselen (Ctrl+G), Rapportage Wizard (Ctrl+Shift+W) en Onderhoud › Huidige veld (Ctrl+Shift+O) (Windows-profiel; in het Mac-profiel Ctrl+Alt+G voor Geslacht wisselen).
-- Samenvoegen toont bij elke persoon ook het interne nummer.
-
-### Opgelost
-- Meldingen van de rapporten over schrijven buiten de uitvoermap of een bestand dat niet geschreven kan worden, noemden "op de Mac"; ze zijn nu neutraal.
-- Twee keer tegelijk de meegeleverde rapporten installeren kon een onvolledige set achterlaten; installaties wachten nu op elkaar. Een fout bij de knop "Installeer meegeleverde versie…" (bijvoorbeeld een volle schijf) geeft een melding in plaats van het programma te sluiten.
-- Linux: een tweede Aldfaer (of de volgende start) kon de tijdelijke rapportmappen van een Aldfaer die nog draaide verwijderen.
-- Schrijfbeveiliging van de rapporten verder aangescherpt na een onafhankelijke review: mappen legen en verwijderen werkt op de map zoals het rapport hem noemt, Windows-namen die op een plug-inbestand uitkomen worden geweigerd, en de beveiligde stamboommap wordt ook bij andere hoofdletters herkend.
-
-### Let op
-- Dit is een testversie voor het Aldfaer-team. Werk met een kopie van je stamboom, niet met het origineel.]]></description>
-            <enclosure url="https://github.com/aldfaer/updates/releases/download/win-20261224.1206/Aldfaer-Beta-W26.12.24-20261224.1206-x64-setup.exe" length="45144399" type="application/octet-stream" sparkle:edSignature="EsKUitRHts+z5WFcdD5dEeFeeaHSmTBQB9H95dW2o6Xf534G/Yp9HUBSoaO4JSSNqICLBKR3HAOORbLCkIXMDg=="></enclosure>
-            <aldfaer:sha256>c1211b29591d58242128576e51d86b17a1f9fe1e4871171feaa5737890d9b45a</aldfaer:sha256>
-        </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: hrdarZrG9km2Kb0lqG/uFVhlXwf6/F+mMqiFZw+g/Ps5s/vsM8gIUyCxFHZcFADSstC2Hl6bYQSG21sKzSaKAQ==
-length: 68045
+edSignature: TqIuMLZ/y9yMvr5JAzVigynpD/Ka42/OQcGpA3Oro5Q/JUZoffpR/gTYJH5ucPhF66f7Bv8tOz6IdTibzUUrAA==
+length: 87978
 -->
