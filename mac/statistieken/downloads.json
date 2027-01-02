@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-01T04:27:55+01:00",
+ "generated_at": "2027-01-02T03:47:40+01:00",
  "vanaf": "20261216.0750",
  "bron": "GitHub: download_count van de DMG-bijlage van elke release in aldfaer/updates",
  "uitleg": "Downloads via de browser en updates via de app (Sparkle) halen hetzelfde bestand op en worden samen geteld. Alleen totalen per bestand; geen persoonsgegevens.",
- "totaal": 450,
+ "totaal": 475,
  "per_fase": {
-  "beta": 450
+  "beta": 475
  },
  "releases": [
   {
@@ -14,7 +14,7 @@
    "build": "20261231.1053",
    "fase": "beta",
    "datum": "2027-01-01",
-   "downloads": 4
+   "downloads": 28
   },
   {
    "tag": "mac-20261231.0117",
@@ -126,7 +126,7 @@
    "build": "20261216.0750",
    "fase": "beta",
    "datum": "2026-12-16",
-   "downloads": 27
+   "downloads": 28
   }
  ]
 }
